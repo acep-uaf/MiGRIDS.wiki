@@ -73,18 +73,18 @@ Describes the maximum reactive power the component can deliver to the grid. This
 ### `gridForm` tag
 Defines if this unit can form a grid independently. That is, can act as a voltage and frequency reference for other units. While it is generally understood that these kind of units are capable of load following this is further described in a separate tag. 
 
-** Attributes: **
+**Attributes: **
 
 `value`: TRUE if grid forming capable. FALSE otherwise (default). 
 
 ### `loadFollow` tag
 Defines if the unit can follow demand within its envelope of nameplate real/reactive power capabilities. Note that sinks may also be able to load follow, e.g. a frequency aware secondary load controller. Thus, not all load following units may be grid forming. 
 
-** Attributes: **
+**Attributes: **
 `value`: TRUE if load following capable. FALSE otherwise (default). 
 
 ### `curtailable` tag
 Defines if the output/input of the component can be clamped to a maximum value that is less than the respective nameplate maximum regardless of resource availability. 
 
-** Attributes: **
+**Attributes: **
 `value`: TRUE is curtailment capable. FALSE otherwise (default).
