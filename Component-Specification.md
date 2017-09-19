@@ -71,20 +71,22 @@ Describes the maximum reactive power the component can deliver to the grid. This
 `units`: units of the `value` attribute. This is a string. Default is kvar. 
 
 ### `gridForm` tag
-Defines if this unit can form a grid independently. That is, can act as a voltage and frequency reference for other units. While it is generally understood that these kind of units are capable of load following this is further described in a separate tag. 
+Defines if this unit can form a grid independently. That is, can act as a voltage and frequency reference for other units. While it is generally understood that these kind of units are capable of load following this is further described in a separate tag. Also, it is understood that grid forming capability may not be available from a particular unit in all system configurations. This tag is only to be understood to describe grid forming capability in principal while stable system operation will require the definition of a 'permissible states' matrix. 
 
 **Attributes:**
 
 `value`: TRUE if grid forming capable. FALSE otherwise (default). 
 
 ### `loadFollow` tag
-Defines if the unit can follow demand within its envelope of nameplate real/reactive power capabilities. Note that sinks may also be able to load follow, e.g. a frequency aware secondary load controller. Thus, not all load following units may be grid forming. 
+Defines if the unit can follow demand within its envelope of nameplate real/reactive power capabilities. Note that sinks may also be able to load follow, e.g. a frequency aware secondary load controller. Thus, not all load following units may be grid forming. Load following generally is expected to be an autonomous function of local controls based on frequency or voltage measurements. 
 
 **Attributes:**
+
 `value`: TRUE if load following capable. FALSE otherwise (default). 
 
 ### `curtailable` tag
 Defines if the output/input of the component can be clamped to a maximum value that is less than the respective nameplate maximum regardless of resource availability. 
 
 **Attributes:**
+
 `value`: TRUE is curtailment capable. FALSE otherwise (default).
