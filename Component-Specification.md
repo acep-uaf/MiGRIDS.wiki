@@ -70,23 +70,49 @@ Describes the maximum reactive power the component can deliver to the grid. This
 
 `units`: units of the `value` attribute. This is a string. Default is kvar. 
 
-### `gridForm` tag
-Defines if this unit can form a grid independently. That is, can act as a voltage and frequency reference for other units. While it is generally understood that these kind of units are capable of load following this is further described in a separate tag. Also, it is understood that grid forming capability may not be available from a particular unit in all system configurations. This tag is only to be understood to describe grid forming capability in principal while stable system operation will require the definition of a 'permissible states' matrix. 
+### `isVoltageSource` tag
+Defines if this unit can provide var-control. That is, can act as a voltage reference for other units.
 
 **Attributes:**
 
-`value`: TRUE if grid forming capable. FALSE otherwise (default). 
+`value`: TRUE if voltage source. FALSE otherwise (default). 
 
-### `loadFollow` tag
+### `isFrequencyReference` tag
+Defines if this unit can provide a frequency reference for the grid. Together with the `isVoltageSource` and `isLoadFollowing` tag (all three have to be true) this comprises a 'grid forming' service to the grid. 
+
+**Attributes:**
+
+`value`: TRUE if the unit can provide reference frequency. FALSE otherwise (default). 
+
+### `isLoadFollowing` tag
 Defines if the unit can follow demand within its envelope of nameplate real/reactive power capabilities. Note that sinks may also be able to load follow, e.g. a frequency aware secondary load controller. Thus, not all load following units may be grid forming. Load following generally is expected to be an autonomous function of local controls based on frequency or voltage measurements. 
 
 **Attributes:**
 
 `value`: TRUE if load following capable. FALSE otherwise (default). 
 
-### `curtailable` tag
+### `isCurtailable` tag
 Defines if the output/input of the component can be clamped to a maximum value that is less than the respective nameplate maximum regardless of resource availability. 
 
 **Attributes:**
 
 `value`: TRUE is curtailment capable. FALSE otherwise (default).
+
+### `isThreePhase` tag
+Describes if the unit is three phase (either 3 or 4 wire). 
+
+**Attributes:**
+
+`value`: TRUE if three phase (default). FALSE otherwise. 
+
+### `isDelta` tag
+Describes if the unit is delta connected. 
+
+**Attributes:**
+`value`: TRUE if delta connected (default). FALSE if wye connected. 
+
+### `connectionType` tag
+Describes which phases are connected, if a neutral is present, etc. 
+
+**Attribute:**
+`value`: default is 0, which has no meaning and always requires to be changed to one of the following. 1: phase A and neutral; 2: phase B and neutral; 3: phase C and neutral; 4: phase A and B and neutral; 5: phase A and C and neutral; 6: phase B and C and neutral; 7: phase A, B, C, and neutral without ground bonding; 8: phase A, B, C, and bonded neutral. 
