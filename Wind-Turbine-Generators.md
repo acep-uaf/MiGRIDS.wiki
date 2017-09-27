@@ -5,13 +5,16 @@ Tags denoted by \* in their header are inherited without change from the [`compo
 ## Root tag - `component`\*
 The root tag has to be present in any component description. 
 
-**Attributes**:
+**Attributes:**
+
 `name`: the name under which the particular component is known.
 
 ### `type` tag \#
 Wind turbine generators are generally classified as a source. 
 
-**`source`**: this is a component that provides electric energy to the grid. A source may be connected to a form of energy storage that cannot be replenished by the grid, e.g., a fuel tank, or may use a 'fleeting' resource to provide power, e.g., wind or solar power. 
+**Attributes:**
+
+`value`: this is a component that provides electric energy to the grid. A source may be connected to a form of energy storage that cannot be replenished by the grid, e.g., a fuel tank, or may use a 'fleeting' resource to provide power, e.g., wind or solar power. 
 
 
 ### `PInMaxPa` tag \*
