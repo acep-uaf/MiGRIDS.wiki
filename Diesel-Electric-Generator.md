@@ -1,4 +1,4 @@
-The file `wtgDescriptor.xml` implements a generic wind turbine generator description. 
+The file `degDescriptor.xml` implements a generic diesel generator description. 
 
 Tags denoted by \* in their header are inherited without change from the [`componentDescriptorInterface.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/Component-Specification) or intermediate parents if applicable. Tags denoted with \# in their header are inherited with modification from the parent interface. All other tags are additions specific to this implementation. 
 
