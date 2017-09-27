@@ -103,12 +103,12 @@ Describes which phases are connected, if a neutral is present, etc.
 ### `fuelCurve` 
 Describes the fuel consumption of the diesel generator as per its power output. 
 
-**Attribute**
+**Attributes:**
 'p': a tuple of power values in P.U. of nameplate capacity.
  
 'fc': is a tuple of fuel consumption values corresponding to the power output in L/hr.
 
-### 'heatRecovery'
+### `heatRecovery`
 Describes the amount of usable heat that comes off the engine per power output for thermal loads. 
 
 **Attribute**
@@ -116,7 +116,7 @@ Describes the amount of usable heat that comes off the engine per power output f
 
 'ho': is a tuple of heat output values corresponding to the power output value in 'p', Units: btu/hr. 
 
-### 'MOL'
+### `MOL`
 Defines the minimum optimal loading of the generator. 
 
 **Attributes**
@@ -124,13 +124,56 @@ Defines the minimum optimal loading of the generator.
 
 'unit': units of the `value` attribute. This is a string. Default is P.U. 
 
-### 'faultCurrent'
+### `faultCurrent`
 Describes the fault current available from the diesel generator
 
 **Attributes**
 'c': a tuple describing the number of cycles the fault current can be sustained for. Default value is one data point at 5.
 
 'fac': is the available fault current corresponding to the number of cycles in 'c'. Units are in P.U. of nameplate capacity.  Default value is one data point at 1, i.e. no fault current capability.  
+
+### `overLoad`
+Describes the overload capability of the diesel generator. 
+
+**Attributes:**
+'t': a tuple describing the time that it is overloaded for in hours. Default is one value of 1 hr. 
+
+'ol': is the overload capability corresponding to the duration in 't'. It is defined in P.U. of nameplate capacity. Default is one value of 1 pu, i.e. no overload capability. 
+
+###`loadFactor24Hr`
+Is the maximum average loading that the diesel generator is rated for in a 24 hour period. This will differ depending on if it is rated as a Prime, Standby or Continuous generator and by manufacturer. 
+
+**Attributes:**
+'value': the maximum average loading over a 24 hour period. The default is 1 pu. 
+
+'unit': units of the `value` attribute. This is a string. Default is 'P.U.'. 
+
+### `minRunTime`
+Describes the minimum amount of time that a diesel generator should run online for before being turned off. This will be followed except in situations which require the unit to be brought offline earlier to avoid a critical situation. 
+
+**Attributes:**
+'value': the minimum amount of time the diesel generator should run online for before being turned off. Default value is 1 hour.
+
+'unit': units of the 'value' attribute. This is a string. Default is 'hr'. 
+
+### `startTime`
+Describes the amount of time it takes a hot diesel generator to be brought online. This means cranking,
+synchronizing, connecting and ramping to full load capability. Units: seconds. Default is 30.
+
+**Attributes:**
+'value': the time it takes to bring a hot engine online. Default is 30 min. 
+
+'unit': units of the 'value' attribute. This is a string. Default is 's'
+
+### `heatingFuelConsumption`
+Describes the fuel that is consumed to keep the engine hot. This is only used when it is offline and hot. It is described by two tuples: 'temp' is the ambient temperature in Celsius. 'hfc' is the heating fuel consumption in L/hr. Default is one data point at 0 degree Celsius of 0 L/hr. 
+
+**Attributes:**
+'temp': the ambient temperature. This is a tuple of numbers. Units are in degrees Celsius. 
+
+'hfc': the heating fuel consumption corresponding to the ambient temperature. This is a tuple of numbers. Units are L/hr. 
+ 
+
 
 
 
