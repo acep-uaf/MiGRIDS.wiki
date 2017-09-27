@@ -100,10 +100,37 @@ Describes which phases are connected, if a neutral is present, etc.
 **Attribute:**
 `value`: default is 0, which has no meaning and always requires to be changed to one of the following. 1: phase A and neutral; 2: phase B and neutral; 3: phase C and neutral; 4: phase A and B and neutral; 5: phase A and C and neutral; 6: phase B and C and neutral; 7: phase A, B, C, and neutral without ground bonding; 8: phase A, B, C, and bonded neutral. 
 
-### `fuelCurve` tag 
-describes the fuel consumption of the diesel generator as per its power output. 
+### `fuelCurve` 
+Describes the fuel consumption of the diesel generator as per its power output. 
 
 **Attribute**
-'p': a tuple of power values in P.U. of nameplate capacity. 
+'p': a tuple of power values in P.U. of nameplate capacity.
+ 
 'fc': is a tuple of fuel consumption values corresponding to the power output in L/hr.
+
+### 'heatRecovery'
+Describes the amount of usable heat that comes off the engine per power output for thermal loads. 
+
+**Attribute**
+'p': is a tuple of power values in P.U. of nameplate capacity.
+
+'ho': is a tuple of heat output values corresponding to the power output value in 'p', Units: btu/hr. 
+
+### 'MOL'
+Defines the minimum optimal loading of the generator. 
+
+**Attributes**
+'value': the minimal optimal loading. Use a decimal number between 0 and 1. Default value is 0.4. 
+
+'unit': units of the `value` attribute. This is a string. Default is P.U. 
+
+### 'faultCurrent'
+Describes the fault current available from the diesel generator
+
+**Attributes**
+'c': a tuple describing the number of cycles the fault current can be sustained for. Default value is one data point at 5.
+
+'fac': is the available fault current corresponding to the number of cycles in 'c'. Units are in P.U. of nameplate capacity.  Default value is one data point at 1, i.e. no fault current capability.  
+
+
 
