@@ -2,4 +2,4 @@
 File and variable naming follows camel case rules and uses the abbreviations defined in the general naming convention developed by ACEP. A copy of the convention can be found [here](https://github.com/mmuellerstoffels/GBSTools/blob/master/netCDF%20Naming%20Conventions.pdf).
 
 # Format of netCDF files
-netCDF files shall be formatted following ACEP netCDF guidelines where ever practical. Omission of some information may be allowable. However, all data files should contain the tags requested by the convention for consistency. A copy of the convention can be found [here](GBSTools/netCDF convention.xlsx).
+netCDF files shall be formatted following ACEP netCDF guidelines where ever practical. Omission of some information may be allowable. However, all data files should contain the tags requested by the convention for consistency. A copy of the convention can be found [here](GBSTools/netCDF%20convention.xlsx).
