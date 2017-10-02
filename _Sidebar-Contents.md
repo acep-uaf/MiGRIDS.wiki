@@ -2,4 +2,4 @@
 - [GBSInputHandler Package](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSInputHandler-Package)
 - [GBSModel Package](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package)
 +[Resources](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resources-Package)
---- 
+*[Components](https://github.com/mmuellerstoffels/GBSTools/wiki/GBS-Model-Resource-Components-Package)
