@@ -2,5 +2,6 @@
 - [GBSInputHandler Package](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSInputHandler-Package)
 - [GBSModel Package](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package)
 +[Resources](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resources-Package)
-*[Components](https://github.com/mmuellerstoffels/GBSTools/wiki/GBS-Model-Resource-Components-Package)
++[Components](https://github.com/mmuellerstoffels/GBSTools/wiki/GBS-Model-Resource-Components-Package)
 - [GBSAnalyzer Package](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-Package)
++[CurveAssemblers](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-CurveAssemblers-Package)
