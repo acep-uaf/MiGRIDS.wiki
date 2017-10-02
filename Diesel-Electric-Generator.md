@@ -1,4 +1,4 @@
-The file `degDescriptor.xml` implements a generic diesel generator description. 
+The file `genDescriptor.xml` implements a generic diesel generator description. 
 
 Tags denoted by \* in their header are inherited without change from the [`componentDescriptorInterface.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/Component-Specification) or intermediate parents if applicable. Tags denoted with \# in their header are inherited with modification from the parent interface. All other tags are additions specific to this implementation. 
 
@@ -118,32 +118,23 @@ Describes the amount of usable heat that comes off the engine per power output f
 
 `p`: is a tuple of power values in P.U. of nameplate capacity.
 
-`ho`: is a tuple of heat output values corresponding to the power output value in 'p', Units: btu/hr. 
+`ho`: is a tuple of heat output values corresponding to the power output value in 'p', Units are thermal kW (not electrical). 
 
-### `MOL`
-Defines the minimum optimal loading of the generator. 
-
-**Attributes:**
-
-`value`: the minimal optimal loading. Use a decimal number between 0 and 1. Default value is 0.4. 
-
-`unit`: units of the `value` attribute. This is a string. Default is P.U. 
-
-### `faultCurrent`
-Describes the fault current available from the diesel generator.
+### `faultPower`
+Describes the fault power available from the diesel generator.
 
 **Attributes:**
 
 `c`: a tuple describing the number of cycles the fault current can be sustained for. Default value is one data point at 5.
 
-`fac`: is the available fault current corresponding to the number of cycles in 'c'. Units are in P.U. of nameplate capacity.  Default value is one data point at 1, i.e. no fault current capability.  
+`p`: is the available fault power corresponding to the number of cycles in 'c'. Units are in P.U. of nameplate capacity.  Default value is one data point at 1, i.e. no fault power capability.  
 
 ### `overLoad`
 Describes the overload capability of the diesel generator. 
 
 **Attributes:**
 
-`t`: a tuple describing the time that it is overloaded for in hours. Default is one value of 1 hr. 
+`t`: a tuple describing the time that it is overloaded for in seconds. Default is one value of 1 sec. 
 
 `ol`: is the overload capability corresponding to the duration in 't'. It is defined in P.U. of nameplate capacity. Default is one value of 1 pu, i.e. no overload capability. 
 
@@ -152,9 +143,9 @@ Is the maximum average loading that the diesel generator is rated for in a 24 ho
 
 **Attributes:**
 
-`value`: the maximum average loading over a 24 hour period. The default is 1 pu. 
+`value`: the maximum average loading over a 24 hour period. The default is 0.7 pu, which is the ISO-8528-1 specification for a Prime generator.
 
-`unit`: units of the `value` attribute. This is a string. Default is 'P.U.'. 
+`unit`: units of the `value` attribute. This is a string. Default is 'pu'. 
 
 ### `minRunTime`
 Describes the minimum amount of time that a diesel generator should run online for before being turned off. This will be followed except in situations which require the unit to be brought offline earlier to avoid a critical situation. 
@@ -171,12 +162,12 @@ synchronizing, connecting and ramping to full load capability. Units: seconds. D
 
 **Attributes:**
 
-`value`: the time it takes to bring a hot engine online. Default is 30 min. 
+`value`: the time it takes to bring a hot engine online. Default is 30 sec. 
 
-`unit`: units of the 'value' attribute. This is a string. Default is 's'
+`unit`: units of the 'value' attribute. This is a string. Default is 's'.
 
-### `heatingFuelConsumption`
-Describes the fuel that is consumed to keep the engine hot. This is only used when it is offline and hot. It is described by two tuples: 'temp' is the ambient temperature in Celsius. 'hfc' is the heating fuel consumption in L/hr. Default is one data point at 0 degree Celsius of 0 L/hr. 
+### `hotStandbyPowerRequirement`
+Describes the thermal power that is required to keep the engine hot. This is only used when it is offline and hot. It is described by two tuples: 'temp' is the ambient temperature in Celsius. 'hfc' is the heating fuel consumption in L/hr. Default is one data point at 0 degree Celsius of 0 L/hr. 
 
 **Attributes:**
 
