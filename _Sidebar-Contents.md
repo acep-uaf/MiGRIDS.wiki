@@ -3,3 +3,4 @@
 - [GBSModel Package](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package)
 +[Resources](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resources-Package)
 *[Components](https://github.com/mmuellerstoffels/GBSTools/wiki/GBS-Model-Resource-Components-Package)
+- [GBSAnalyzer Package](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-Package)
