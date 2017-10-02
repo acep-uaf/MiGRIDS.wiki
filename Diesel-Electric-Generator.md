@@ -152,7 +152,7 @@ Describes the thermal power that is required to keep the engine hot. This is onl
 
 **Attributes:**
 
-`temp`: the ambient temperature. This is a tuple of numbers. Units are in degrees Celsius. 
+`T`: the ambient temperature. This is a tuple of numbers. Units are in degrees Celsius. 
 
 `pt`: the thermal power required corresponding to the ambient temperature. This is a tuple of numbers. Units are kW_t. 
  
