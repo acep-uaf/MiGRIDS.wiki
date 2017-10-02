@@ -118,7 +118,7 @@ Describes the amount of usable heat that comes off the engine per power output f
 
 `p`: is a tuple of power values in P.U. of nameplate capacity.
 
-`ho`: is a tuple of heat output values corresponding to the power output value in 'p', Units are thermal kW (not electrical). 
+`pt`: is a tuple of heat output values corresponding to the power output value in 'p', Units are thermal kW (not electrical). 
 
 ### `faultPower`
 Describes the fault power available from the diesel generator.
@@ -136,7 +136,7 @@ Describes the overload capability of the diesel generator.
 
 `t`: a tuple describing the time that it is overloaded for in seconds. Default is one value of 1 sec. 
 
-`ol`: is the overload capability corresponding to the duration in 't'. It is defined in P.U. of nameplate capacity. Default is one value of 1 pu, i.e. no overload capability. 
+`p`: is the overload capability corresponding to the duration in 't'. It is defined in P.U. of nameplate power capacity. Default is one value of 1 pu, i.e. no overload capability. 
 
 ###`loadFactor24Hr`
 Is the maximum average loading that the diesel generator is rated for in a 24 hour period. This will differ depending on if it is rated as a Prime, Standby or Continuous generator and by manufacturer. 
@@ -147,33 +147,14 @@ Is the maximum average loading that the diesel generator is rated for in a 24 ho
 
 `unit`: units of the `value` attribute. This is a string. Default is 'pu'. 
 
-### `minRunTime`
-Describes the minimum amount of time that a diesel generator should run online for before being turned off. This will be followed except in situations which require the unit to be brought offline earlier to avoid a critical situation. 
-
-**Attributes:**
-
-`value`: the minimum amount of time the diesel generator should run online for before being turned off. Default value is 1 hour.
-
-`unit`: units of the 'value' attribute. This is a string. Default is 'hr'. 
-
-### `startTime`
-Describes the amount of time it takes a hot diesel generator to be brought online. This means cranking,
-synchronizing, connecting and ramping to full load capability. Units: seconds. Default is 30.
-
-**Attributes:**
-
-`value`: the time it takes to bring a hot engine online. Default is 30 sec. 
-
-`unit`: units of the 'value' attribute. This is a string. Default is 's'.
-
 ### `hotStandbyPowerRequirement`
-Describes the thermal power that is required to keep the engine hot. This is only used when it is offline and hot. It is described by two tuples: 'temp' is the ambient temperature in Celsius. 'hfc' is the heating fuel consumption in L/hr. Default is one data point at 0 degree Celsius of 0 L/hr. 
+Describes the thermal power that is required to keep the engine hot. This is only used when it is offline and hot. It is described by two tuples: 'temp' is the ambient temperature in Celsius. 'pt' is the thermal power required, in kW_t. Default is one data point at 0 degree Celsius of 0 kW_t. 
 
 **Attributes:**
 
 `temp`: the ambient temperature. This is a tuple of numbers. Units are in degrees Celsius. 
 
-`hfc`: the heating fuel consumption corresponding to the ambient temperature. This is a tuple of numbers. Units are L/hr. 
+`pt`: the thermal power required corresponding to the ambient temperature. This is a tuple of numbers. Units are kW_t. 
  
 
 
