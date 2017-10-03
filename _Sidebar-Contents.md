@@ -6,3 +6,5 @@
 - [**GBSAnalyzer Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-Package)
 +[CurveAssemblers](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-CurveAssemblers-Package)
 - [**GBSOptimizer Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSOptimizer-Package)
+- [**GBSUserInterface Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSUserInterface-Package)
+- [**GBSController Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSController-Package)
