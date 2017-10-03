@@ -16,5 +16,8 @@ The following lists implementations of the root interface. Generally, a generic 
 ### `genDescriptor.xml` : Diesel Electric Generator
 The [`genDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) file implements a generic diesel electric generator.
 
+### `wtgDescriptor.xml` : Wind Turbine Generator
+The [`wtgDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/wtgDescriptor.xml-:-Wind-Turbine-Generator) file implements a generic wind turbine generator.
+
 
 
