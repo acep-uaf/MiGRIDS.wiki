@@ -116,13 +116,13 @@ Describes the available load levels if `isDiscrete` is set to TRUE. It is descri
   
 **Attributes:**
 
-####`p`: 
+#### `p`
 
 `value`: discrete real power levels. Default is 0. 
 
 `unit`: kW
 
-####`q`: 
+#### `q`
 
 `value`: discrete reactive power levels. Default is 0. 
 
