@@ -103,7 +103,7 @@ Describes which phases are connected, if a neutral is present, etc.
 `value`: default is 0, which has no meaning and always requires to be changed to one of the following. 1: phase A and neutral; 2: phase B and neutral; 3: phase C and neutral; 4: phase A and B and neutral; 5: phase A and C and neutral; 6: phase B and C and neutral; 7: phase A, B, C, and neutral without ground bonding; 8: phase A, B, C, and bonded neutral. 
 
 ### `isDiscrete` 
-Describes if the available load levels of the thermal storage are discrete load levels. If this is set to 'TRUE' parameter 'discreteLoadLevels' must be set indicating the available load levels. If there is only one available load level, set the value to 'TRUE' and set 'discreteLoadLevels' to the one level.
+Describes if the available load levels of the thermal storage are discrete load levels. If this is set to 'TRUE' parameter `discreteLoadLevels` must be set indicating the available load levels. If there is only one available load level, set the value to 'TRUE' and set `discreteLoadLevels` to the one level.
  
 **Attributes:**
 
@@ -112,41 +112,41 @@ Describes if the available load levels of the thermal storage are discrete load 
 `unit`: there are no units. 
 
 ### `DiscreteLoadLevels`
-Describes the available load levels if 'isDiscrete' is set to TRUE. It is described by the tuples 'p' and 'q' for real and reactive power. 
+Describes the available load levels if `isDiscrete` is set to TRUE. It is described by the tuples `p` and `q` for real and reactive power. 
   
 **Attributes:**
 
-'p': 'value': discrete real power levels. Default is 0. 'unit': kW
-'q': 'value': discrete reactive power levels. Default is 0. 'unit': kvar
+`p`: `value`: discrete real power levels. Default is 0. `unit`: kW
+`q`: `value`: discrete reactive power levels. Default is 0. `unit`: kvar
 
 ### `thermalCapacity`
 Is the thermal capacity of the thermal storage. 
 
 **Attributes:**
 
-'value': Default is 0. 
-'unit': J/K. 
+`value`: Default is 0. 
+`unit`: J/K. 
 
 ### `thermalConductance`
 Describes the thermal conductance of the thermal storage. Thermal convection and radiation will be assumed to be 10% of the calculated conductance loss and will be accounted for by adding 10% to the calculated thermal losses (http://www.process-heating.com/articles/87988-calculating-heat-loss).
  
 **Attributes:**
 
-'value': Default is 0. 
-'unit': W/K. 
+`value`: Default is 0. 
+`unit`: W/K. 
 
 ### `conversionEfficiency`
 Describes the efficiency of converting electrical to thermal energy. There are no units. It is expressed as a decimal between 0 and 1.
  
 **Attributes:**
 
-'value': Default is 1, i.e. 100% efficient. 
-'unit': NONE. 
+`value`: Default is 1, i.e. 100% efficient. 
+`unit`: NONE. 
 
 ### `amdbientTemperature`
 Describes the ambient temperature around the thermal storage. If 'useAmbientTemperatureProfile' is a set to FALSE, then the temperature listed here will be used as the ambient temperature to calculate heat loss. If it is set to TRUE, this value is not used. 
  
 **Attributes:**
 
-'value': Default is 289. 
-'unit': K. 
+`value`: Default is 289. 
+`unit`: K. 
