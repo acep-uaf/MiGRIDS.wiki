@@ -134,6 +134,7 @@ Is the thermal capacity of the thermal storage.
 **Attributes:**
 
 `value`: Default is 0. 
+
 `unit`: J/K. 
 
 ### `thermalConductance`
@@ -142,6 +143,7 @@ Describes the thermal conductance of the thermal storage. Thermal convection and
 **Attributes:**
 
 `value`: Default is 0. 
+
 `unit`: W/K. 
 
 ### `conversionEfficiency`
@@ -150,6 +152,7 @@ Describes the efficiency of converting electrical to thermal energy. There are n
 **Attributes:**
 
 `value`: Default is 1, i.e. 100% efficient. 
+
 `unit`: NONE. 
 
 ### `amdbientTemperature`
@@ -158,4 +161,5 @@ Describes the ambient temperature around the thermal storage. If 'useAmbientTemp
 **Attributes:**
 
 `value`: Default is 289. 
+
 `unit`: K. 
