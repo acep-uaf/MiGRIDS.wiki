@@ -116,8 +116,17 @@ Describes the available load levels if `isDiscrete` is set to TRUE. It is descri
   
 **Attributes:**
 
-`p`: `value`: discrete real power levels. Default is 0. `unit`: kW
-`q`: `value`: discrete reactive power levels. Default is 0. `unit`: kvar
+####`p`: 
+
+`value`: discrete real power levels. Default is 0. 
+
+`unit`: kW
+
+####`q`: 
+
+`value`: discrete reactive power levels. Default is 0. 
+
+`unit`: kvar
 
 ### `thermalCapacity`
 Is the thermal capacity of the thermal storage. 
