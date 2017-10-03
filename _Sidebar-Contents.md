@@ -5,7 +5,7 @@ bulleted list for major packages; + for first level subpackages; * for second le
 - [**GBSInputHandler Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSInputHandler-Package)
 - [**GBSModel Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package)
 +[Resources](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resources-Package)
-*[Components](https://github.com/mmuellerstoffels/GBSTools/wiki/GBS-Model-Resource-Components-Package)
+*[Components](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resource-Components-Package)
 *[Controllers](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resource-Controllers-Package)
 - [**GBSAnalyzer Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-Package)
 +[CurveAssemblers](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-CurveAssemblers-Package)
