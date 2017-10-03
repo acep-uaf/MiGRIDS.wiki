@@ -1,6 +1,6 @@
 The Grid Bridging System (GBS) is envisioned to be a small energy storage system intended to provide sufficient power and energy to allow for starting a larger diesel in the event of a drop in renewable power output. The main advantage of the GBS is that it will allow to operate with smaller DEG online and higher load factors, which should result in direct cost savings. 
 
-The file `essDescriptor.xml` implements a generic energy storage description. 
+The file `eesDescriptor.xml` implements a generic energy storage description. 
 
 Tags denoted by \* in their header are inherited without change from the [`componentDescriptorInterface.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/Component-Specification) or intermediate parents if applicable. Tags denoted with \# in their header are inherited with modification from the parent interface. All other tags are additions specific to this implementation. 
 
