@@ -107,29 +107,56 @@ lossMap' describes the loss experienced by the energy storage system for each st
 
 **Attributes:**
 
-`p`: a tuple of power values in P.U. of nameplate capacity.
+#### `p` 
  
-`e`: is a tuple of the state of charge in P.U. of nameplate energy capacity. 
 
-'loss' is a tuple of loss rates in kW. 
+`value`: A tuple of power values in P.U. of nameplate capacity. Default values are data points at -1, 0 and 1 pu. 
+
+`unit`: Per unit nameplate power capacity. 
+ 
+#### `e` 
+`value`: A tuple of the state of charge in P.U. of nameplate energy capacity. Default values are 0 and 1 pu. 
+
+`unit`: Per unit nameplate energy capacity. 
+
+#### 'loss' 
+
+`value`: A tuple of loss rates in kW. Default is 0 for all values of `p` and `e`. 
+
+`unit`: kW. 
 
 ### `faultCurrent`
 Describes the fault current available from the ESS.
 
 **Attributes:**
 
-`c`: a tuple describing the number of cycles the fault current can be sustained for. Default value is one data point at 5.
+#### `c` 
 
-`fac`: is the available fault current corresponding to the number of cycles in 'c'. Units are in P.U. of nameplate capacity.  Default value is one data point at 1, i.e. no fault current capability.  
+`value`: A tuple describing the number of cycles the fault current can be sustained for. Default value is one data point at 5.
+
+`unit`: cycles. 
+
+#### `fac` 
+`value`: The available fault current corresponding to the number of cycles in 'c'. Default value is one data point at 1, i.e. no fault current capability.
+
+`unit`: P.U. of nameplate capacity.    
 
 ### `overLoad`
 Describes the overload capability of the ESS. 
 
 **Attributes:**
 
-`t`: a tuple describing the time that it is overloaded for in hours. Default is one value of 1 hr. 
+### `t` 
 
-`ol`: is the overload capability corresponding to the duration in 't'. It is defined in P.U. of nameplate capacity. Default is one value of 1 pu, i.e. no overload capability. 
+`unit`: A tuple describing the time that it is overloaded for in seconds. Default is one value of 1 sec.
+
+`unit`: Seconds.  
+
+#### `p` 
+
+`value`: The overload capability corresponding to the duration in `t`. Default is one value of 1 pu, i.e. no overload capability. 
+
+`unit`: P.U. of nameplate power capacity. 
 
 ###`loadFactor24Hr`
 Is the maximum average loading that the ESS is rated for in a 24 hour period.  
@@ -140,14 +167,22 @@ Is the maximum average loading that the ESS is rated for in a 24 hour period.
 
 `unit`: units of the `value` attribute. This is a string. Default is 'P.U.'. 
 
-### `heatingFuelConsumption`
-Describes the fuel that is consumed to keep the ess warm. It is described by two tuples: 'temp' is the ambient temperature in Celsius. 'hfc' is the heating fuel consumption in L/hr. Default is one data point at 0 degree Celsius of 0 L/hr. 
+### `heatingPowerRequirement`
+is the thermal power required to keep the EESwarm, if required. It is described by two tuples: 'T' is the ambient (outdoor) temperature in Kelvin. 'pt' is the thermal power consumption in kW_t. Default is one data point at 298 degree K of 0 kW_t.
 
 **Attributes:**
 
-`temp`: the ambient temperature. This is a tuple of numbers. Units are in degrees Celsius. 
+#### `T`
 
-`hfc`: the heating fuel consumption corresponding to the ambient temperature. This is a tuple of numbers. Units are L/hr. 
+'value`: The ambient temperature. This is a tuple of numbers.  Default is one data point at 298 degree K. 
+
+`unit`: Kelvin. 
+
+#### `pt`
+
+`value`: the heating fuel consumption corresponding to the ambient temperature. This is a tuple of numbers. Default is one data point of 0 kW_t. 
+
+`unit`: kW_t. 
  
 ### `chargeRate`
 Describes the fraction of power that it would take to fully charge or discharge the ESS that the ESS is limited to charging or discharging at. This creates charging and discharging curves that exponentially approach full and zero charge. 'value' should be between 0 and 1. Default value is 0.1.  -->
