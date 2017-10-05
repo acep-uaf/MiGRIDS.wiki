@@ -22,6 +22,9 @@ The [`esDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/esDes
 ### `genDescriptor.xml` : Diesel Electric Generator
 The [`genDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) file implements a generic diesel electric generator.
 
+### `loadDescriptor.xml` : Generic Load
+The [`loadDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/loadDescriptor.xml-:-Generic-Load) file implements a generic non-controlled load. 
+
 ### `wtgDescriptor.xml` : Wind Turbine Generator
 The [`wtgDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/wtgDescriptor.xml-:-Wind-Turbine-Generator) file implements a generic wind turbine generator.
 
