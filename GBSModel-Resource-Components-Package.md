@@ -3,6 +3,10 @@ All component features relevant to the model and analysis are collected in **des
 
 Where tuples of triples are concerned, each member of the multiple shall be assigned a dedicated tag, again with `value` and `unit` attribute as needed. 
 
+The entity-relational-diagram below gives and overview of tags and inheritance.
+
+![ERD of Descriptor files](https://github.com/mmuellerstoffels/GBSTools/blob/master/GBSTool/Resources/documentationImages/ERD%20for%20GBSTool%20Component%20Descriptors.png)
+
 The following lists and links the available **descriptor** files.
 
 ## Interfaces
