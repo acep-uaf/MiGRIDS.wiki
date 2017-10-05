@@ -11,13 +11,22 @@ The following lists and links the available **descriptor** files.
 The root interface for all components is described in [`componentDescriptorInterface.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/componentDescriptorInterface.xml). 
 
 ## Implementations
-The following lists implementations of the root interface. Generally, a generic implementation for a particular component exists. Note though that for specific model runs, it is desirable to update these generic descriptors as much as possible with specifics. 
+The following lists, in alphabetical order, implementations of the root interface. Generally, a generic implementation for a particular component exists. Note though that for specific model runs, it is desirable to update these generic descriptors as much as possible with specifics. 
+
+### `eesDescriptor.xml` : Electrical Energy Storage System 
+The [`eesDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/eesDescriptor.xml-:-Electrical-Energy-Storage-System) file implements a generic electrical energy storage system.
+
+### `esDescriptor.xml` : Energy Storage System 
+The [`esDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/esDescriptor.xml-:-Energy-Storage-System) file implements a generic energy storage system. It has two children that are more specific for electrical and thermal energy storage respectively. 
 
 ### `genDescriptor.xml` : Diesel Electric Generator
 The [`genDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) file implements a generic diesel electric generator.
 
 ### `wtgDescriptor.xml` : Wind Turbine Generator
 The [`wtgDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/wtgDescriptor.xml-:-Wind-Turbine-Generator) file implements a generic wind turbine generator.
+
+### `tesDescriptor.xml` : Thermal Energy Storage System
+The [`tesDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/eesDescriptor.xml-:-Thermal-Energy-Storage-System) file implements a generic thermal energy storage system.
 
 
 
