@@ -1,3 +1,9 @@
+# NOTICE
+***This site is deprecated. See the description in [GBSModel->Resources->Components](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resource-Components-Package) for a maintained version.***
+
+
+
+
 # Introduction
 This section will provide specifications for each component as it is represented in the model. The specification for each component will include the minimum data streams and meta-data requirements to make the model work. 
 
