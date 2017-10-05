@@ -31,6 +31,7 @@ This tag describes the typical time it takes for the unit to switch to the comma
 ***Attributes:***
 
 `value`: the switching time. Default is 1000.
+
 `unit`: the units are milliseconds (ms). 
 
 ### `switchTimeDev` tag
@@ -39,4 +40,5 @@ This tag describes the typical deviation around the switch time (see `switchTime
 ***Attributes:***
 
 `value`: the typical time deviation. Default is 500.
+
 `unit`: the units are milliseconds (ms).
