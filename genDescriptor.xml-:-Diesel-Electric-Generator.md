@@ -5,7 +5,7 @@ If a tag is inherited, but has been modified or limited in its use it is denoted
 ### `childOf` tag*
 The `childOf` tag names the direct parent. For the `wtgDescriptor` implementation this is `componentDescriptorInterface`. 
 
-### `type` tag \#
+### `type` tag*
 Diesel generators are generally classified as a source. 
 
 **Attributes:**
