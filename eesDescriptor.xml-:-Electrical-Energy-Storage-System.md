@@ -1,0 +1,101 @@
+For inherited tags that have not been modified please see the [`esDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/esDescriptor.xml-:-Energy-Storage-System) documentation. 
+
+If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
+
+### `childOf` tag*
+The `childOf` tag names the direct parent. For the `eesDescriptor` implementation this is `esDescriptor`implementation. 
+
+### `isDCBus` tag
+This tag describes if the connection interface for this EESS is a DC or AC bus. Normally this would be a DC bus except for some kinetic energy storage systems. 
+
+***Attributes:***
+
+`value`: boolean. TRUE if system has DC bus. Default is TRUE. 
+
+### `buildingBlockVNom` tag
+This tag describes the nominal voltage of the smallest practical building block of the EESS. 
+
+***Attributes:***
+
+`value`: the nominal voltage. Default is 500 V. 
+
+`unit`: units are V. Check 'isDCBus' to ascertain if AC or DC. 
+
+### `buildingBlockVMax` tag
+This tag describes the maximum non-destructive voltage possible for the building block. 
+
+***Attributes:***
+
+`value`: the maximum possible voltage. Default is 500 V. 
+
+`unit`: units are V. Check 'isDCBus' to ascertain if AC or DC.
+
+### `buildingBlockVMinOp` tag
+This tag describes the lowest voltage at which the unit is still operational, i.e., can still deliver power. There is an important distinction between `buildingBlockVMinOp` and `buildingBlockVMin`, where the latter is the lowest voltage the unit can be taken to without destruction. This can have implications regarding the requirement for a pre-charge circuit on the power electronics. 
+
+***Attributes:***
+
+`value`: the minimum operating voltage. Default is 500 V. 
+
+`unit`: units are V. Check 'isDCBus' to ascertain if AC or DC.
+
+### `buildingBlockVMin` tag
+This tag describes the lowest voltage the unit can be taken to with destruction. This is different from the lowest voltage at which the unit remains operational (`buildingBlockVMinOp`). 
+
+***Attributes:***
+
+`value`: the absolute minimum voltage. Default is 500 V. 
+
+`unit`: units are V. Check 'isDCBus' to ascertain if AC or DC.
+
+### `buildingBlockIMax` tag
+This tag describes the maximum current available from the unit. 
+
+***Attributes:***
+
+`value`: the maximum current. Default is 0 A. 
+
+`unit`: units are A. 
+
+### `isSerializable` tag
+This boolean tag describes if multiple units may be put in series. 
+
+***Attributes:***
+
+`value`: boolean. TRUE if units can be put in series. Default is TRUE. 
+
+### `seriesUnitsMax` tag
+This tag describes the maximum number of units that may be put in series. 
+
+***Attributes:***
+
+`value`: the maximum number of units that could be arranged in series. Default is 5. 
+
+### `seriesUnitsAct` tag
+This tag describes the actual number of units that are in series. 
+
+***Attributes:***
+
+`value`: the actual number of units that could be arranged in series. Default is 1.
+
+### `isParallelizable` tag
+This boolean tag describes if multiple units may be put in parallel. 
+
+***Attributes:***
+
+`value`: boolean. TRUE if units can be put in parallel. Default is TRUE. 
+
+### `parallelUnitsMax` tag
+This tag describes the maximum number of units that may be put in parallel. 
+
+***Attributes:***
+
+`value`: the maximum number of units that could be arranged in parallel. Default is 5. 
+
+### `parallelUnitsAct` tag
+This tag describes the actual number of units that are in parallel. 
+
+***Attributes:***
+
+`value`: the actual number of units that could be arranged in parallel. Default is 1.
+
