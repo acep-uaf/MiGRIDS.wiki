@@ -13,6 +13,9 @@ The root interface for all component dispatch controls is described in [`compone
 ## Implementations
 The following lists, in alphabetical order, implementations of the root interface. Generally, a generic implementation for a particular component exists. Note though that for specific model runs, it is desirable to update these generic descriptors as much as possible with specifics. 
 
+### `eesDispatchControlDescriptor.xml`
+The [`eesDispatchControlDescriptor`](https://github.com/mmuellerstoffels/GBSTools/wiki/eesDispatchControlDescriptor.xml-:-Electrical-Energy-Storage-System-Dispatch-Control) file implements a generic electrical energy storage system dispatch control. 
+
 ### `esDispatchControlDescriptor.xml`
 The [`esDispatchControlDescriptor`](https://github.com/mmuellerstoffels/GBSTools/wiki/esDispatchControlDescriptor.xml-:-Energy-Storage-System-Dispatch-Control) file implements a generic energy storage system dispatch control. It has two children that are more specific for electrical and thermal energy storage respectively.
 
