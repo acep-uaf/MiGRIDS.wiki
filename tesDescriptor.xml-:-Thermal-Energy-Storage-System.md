@@ -163,3 +163,12 @@ Describes the ambient temperature around the thermal storage. If 'useAmbientTemp
 `value`: Default is 289. 
 
 `unit`: K. 
+
+### `useAmbientTemperatureProfile`
+The `useAmbientTemperatureProfile` tag is a bool value that indicates whether or not to use a temperature profile for ambient temperatures. If set to TRUE, a temperature profile saved at ..... will be used. Default is FALSE.
+ 
+**Attributes:**
+
+`value`: Default is FALSE. 
+
+`unit`: NONE. 
