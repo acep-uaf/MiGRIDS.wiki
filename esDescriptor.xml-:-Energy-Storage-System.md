@@ -15,7 +15,7 @@ Electrical energy storage systems are "sink-source".
  ### `lossMap` tag
 The `lossMap` tag describes the loss experienced by the energy storage system for each state of power, energy and ambient temperature. They are described by the tuples 'pPu' for power, 'ePu' for the state of charge, 'tempAmb' for the ambient (outside) temperature and 'lossRate' for the loss. 
 
-***Attributes***
+***Attributes:***
 
 #### `pPu`
 
@@ -44,7 +44,7 @@ The `lossMap` tag describes the loss experienced by the energy storage system fo
 ### `chargeRate` tag
 The `chargeRate` tag is the fraction of power that it would take to fully charge or discharge the ESS that is the maximum charge or discharge power. This creates charging and discharging curves that exponentially approach full and zero charge. 'value' should be between 0 and 1.
 
-*** Attributes***
+***Attributes:***
 
 `value`: A fraction between 0 and 1. The default value is 0.1. 
 
