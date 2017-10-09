@@ -36,7 +36,7 @@ The [`loadDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/loa
 The [`wtgDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/wtgDescriptor.xml-:-Wind-Turbine-Generator) file implements a generic wind turbine generator.
 
 ### `tesDescriptor.xml` : Thermal Energy Storage System
-The [`tesDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/eesDescriptor.xml-:-Thermal-Energy-Storage-System) file implements a generic thermal energy storage system.
+The [`tesDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/tesDescriptor.xml-:-Thermal-Energy-Storage-System) file implements a generic thermal energy storage system.
 
 
 
