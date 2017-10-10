@@ -19,6 +19,9 @@ The [`eesDispatchControlDescriptor`](https://github.com/mmuellerstoffels/GBSTool
 ### `esDispatchControlDescriptor.xml`
 The [`esDispatchControlDescriptor`](https://github.com/mmuellerstoffels/GBSTools/wiki/esDispatchControlDescriptor.xml-:-Energy-Storage-System-Dispatch-Control) file implements a generic energy storage system dispatch control. It has two children that are more specific for electrical and thermal energy storage respectively.
 
+### `genDispatchControlDescriptor.xml`
+The [`genDispatchControlDescriptor`](https://github.com/mmuellerstoffels/GBSTools/wiki/genDispatchControlDescriptor.xml-:-Diesel-Generator-Dispatch-Control) file implements a generic diesel generator dispatch control. 
+
 
 
 
