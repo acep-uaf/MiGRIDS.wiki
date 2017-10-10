@@ -22,6 +22,9 @@ The [`esDispatchControlDescriptor`](https://github.com/mmuellerstoffels/GBSTools
 ### `genDispatchControlDescriptor.xml`
 The [`genDispatchControlDescriptor`](https://github.com/mmuellerstoffels/GBSTools/wiki/genDispatchControlDescriptor.xml-:-Diesel-Generator-Dispatch-Control) file implements a generic diesel generator dispatch control. 
 
+### `generalParametersDispatchControlDescriptor.xml`
+The [`generalParametersDispatchControlDescriptor`](https://github.com/mmuellerstoffels/GBSTools/wiki/generalParameterDispatchControlDescriptor.xml-:-General-Parameters-for-Running-Dispatch-Control) file describes general control parameters. 
+
 ### `wtgDispatchControlDescriptor.xml`
 The [`wtgDispatchControlDescriptor`](https://github.com/mmuellerstoffels/GBSTools/wiki/wtgDispatchControlDescriptor.xml-:-Wind-Turbine-Dispatch-Control) file implements a generic wind turbine dispatch control. 
 
