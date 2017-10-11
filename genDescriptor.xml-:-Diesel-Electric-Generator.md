@@ -73,5 +73,13 @@ The `startCost` tag is the equivalent of the cost associated with starting the d
 
 `unit`: Liters. 
 
+### `ntaps` tag
+The `ntaps` tag describes the number of FIR filter taps to smooth the loading on the component using energy storage. This is used in conjunction with FIR filter parameters specified in `SmoothLoadingDispatchDescriptor`. A value of 0 indicates no filtering.
+
+***Attributes:***
+
+`value`: The number of taps. Default is 0.
+
+`unit`: NONE. 
 
 
