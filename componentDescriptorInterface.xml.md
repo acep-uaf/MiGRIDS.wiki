@@ -94,16 +94,28 @@ Describes if the unit is delta connected.
 **Attributes:**
 `value`: TRUE if delta connected (default). FALSE if wye connected. 
 
-### `connectionType` tag
+### `acConnectionType` tag
 Describes which phases are connected, if a neutral is present, etc. 
 
 **Attribute:**
-`value`: default is 0, which has no meaning and always requires to be changed to one of the following. 1: phase A and neutral; 2: phase B and neutral; 3: phase C and neutral; 4: phase A and B and neutral; 5: phase A and C and neutral; 6: phase B and C and neutral; 7: phase A, B, C, and neutral without ground bonding; 8: phase A, B, C, and bonded neutral; 9: DC connection. 
+
+`value`: default is 0, which means that no AC connection exists (DC system that requires an inverter to grid connect). 1: phase A and neutral; 2: phase B and neutral; 3: phase C and neutral; 4: phase A and B and neutral; 5: phase A and C and neutral; 6: phase B and C and neutral; 7: phase A, B, C, and neutral without ground bonding; 8: phase A, B, C, and bonded neutral; 9: DC connection. 
+
+`unit`: NONE.
+
+### `dcConnectionType` tag
+Describes the type of DC connection of the component, if any. 
+
+**Attributes:**
+
+`value`: default is 0, which means no DC connection exists. 1: zero potential reference at negative pole; 2: zero potential reference centered between positive and negative pole; 3: floating system (only potential difference between poles matters). 
+
+`unit`: NONE.
 
 ### `VAcNom` tag
 Describes the nominal AC connection voltage to the grid. In three-phase systems use P-P voltages. 
 
-***Attributes:***
+**Attributes:**
 
 `value`: the nominal AC connection voltage. Default is 480 VAC. 
 
