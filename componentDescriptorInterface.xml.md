@@ -120,3 +120,94 @@ Describes the nominal AC connection voltage to the grid. In three-phase systems 
 `value`: the nominal AC connection voltage. Default is 480 VAC. 
 
 `unit`: Units are V. 
+
+### `faultCurrent` tag
+Describes the amount of fault current that can be supplied  per ms. Fault current units are in P.U. of nameplate current and are described by the tuple 'iPu'. Fault current values are defined for the number of ms they can be sustained, described by the tuple 'ms' (16.7 ms per 60 Hz cycle). 
+
+**Attributes:**
+
+#### `ms`: 
+
+`value`: The number of ms that the fault current can be sustained for. Default is 5 ms. 
+
+`unit`: Units are ms. 
+
+#### `iPu`
+
+`value`: The fault current. Default is 1 pu. 
+
+`unit`: Units are per unit of nameplate current capacity, pu. 
+
+### `overLoad` tag
+Describes the amount of over load that can be supplied per hour. Over load units are in P.U. of nameplate power and are specified by the number of hours they can operate at. It is described by the tuples 'hr' (time with units hours) and 'pPu' (P.U. of nameplate capacity).
+
+**Attributes:**
+
+#### `hr`: 
+
+`value`: The number of hours that the over load can be sustained for. Default is 1 hr. 
+
+`unit`: Units are hr. 
+
+#### `pPu`
+
+`value`: The over load. Default is 1 pu. 
+
+`unit`: Units are per unit of nameplate power capacity, pu. 
+
+### `maxMeanLoad24HrPu` tag
+Is the the maximum average loading the component is rated for in a 24 hour period. For example, for diesel generators, this rating is different for Prime, Standby and Continuous rated engines and between manufacturers. The ISO-8528-1 specification for a Prime generator is 0.7.
+
+**Attributes:**
+
+`value`: Default is 1 pu. 
+
+`unit`: Units are in per unit of nameplate power capacity, pu. 
+
+### `heatingPowerRequirement` tag
+Describes the thermal power required to keep the component warm, if required. For example diesel generators in hot standby need to be heated. It is described by three tuples: 'tempAmb' is the ambient (outdoor) temperature in Kelvin. 'tempHeatingMin' is the minimum temperature required for the heating fluid used to heat the component. 'pt' is the thermal power consumption in kW. This will be supplied by whatever excess heat is available. 
+
+**Attributes:**
+
+#### `tempAmb`: 
+
+`value`: Default is 298 K. 
+
+`unit`: Units are K. 
+
+#### `tempHeatingMin`
+
+`value`: Default is 298 K. 
+
+`unit`: Units are K.
+
+#### `pt`:
+
+`value`: The thermal power consumption. Default is 0 kW. 
+
+`unit`: Units are kW.
+
+### `heatRecovery` tag
+Describes the usable heat that comes off of the component per power output.  It is described by the tuples 'pPu' (power), 'pt' (thermal power) and 'temp' (the temperature of the heat exchange fluid) Units for power are P.U. of nameplate power capacity, for heat output are thermal kW (not electric) and for temperature are Kelvin. Default is to have a data point at 0 and 1 P.U. power output of no heat recovery and at room temperature.
+**Attributes:**
+
+#### `pPu`: 
+
+`value`: Default is 0 and 1 pu. 
+
+`unit`: Units are in per unit of nameplate power capacity. 
+
+#### `pt`
+
+`value`: Default is 0 and 0 kW. 
+
+`unit`: Units are kW.
+
+#### `temp`:
+
+`value`: Default is 298 K.
+
+`unit`: Units are K.
+
+
+
