@@ -38,7 +38,7 @@ This function reads the xml component descriptor files and converts them to netC
 
 ### Output
 
-## `checkData`
+## `fixBadData`
 
 ### Description
 
@@ -48,7 +48,7 @@ This function compares the data that was read in the input files with the compon
 
 ### Output
 
-## `upSampleData`
+## `fixDataInterval`
 
 ### Description
 
