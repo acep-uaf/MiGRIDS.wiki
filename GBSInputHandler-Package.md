@@ -28,4 +28,38 @@ Figure 1 shows the general flow of the input handler.
 
 `df`: A pandas dataframe with the data read from the input files. 
 
+## `getComponentDescriptor`
 
+### Description
+
+This function reads the xml component descriptor files and converts them to netCDF format
+
+### Inputs
+
+### Output
+
+## `checkData`
+
+### Description
+
+This function compares the data that was read in the input files with the component parameters specified in the xml componentDescriptor files. 
+
+### Inputs
+
+### Output
+
+## `upSampleData`
+
+### Description
+
+This function upsamples the data to the desired measurement frequency. 
+
+### Inputs
+
+### Output
+
+## `dataframe2netcdf` 
+
+### Description
+
+This function converts the dataframe to a netCDF format, including meta data from the componentDescriptor files. 
