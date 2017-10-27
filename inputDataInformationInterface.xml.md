@@ -21,4 +21,85 @@ Describes the file types of the input data files. For example '.CSV'.
 
 `value`: the file type. Default value is ''. 
 
+### `inputFileFormat`tag
+Describes the format that the input files are in. This includes formatting specific to certain data sources where a script has been specifically generated to deal with the data. For example 'AVEC'. If this is not specified then it will assume that the data files are organized in a data table with a header at the top.
 
+**Attributes:**
+
+`value`: the file format. Default value is ''. 
+
+### `componentChannels` tag
+Describes the input data channels corresponding to grid components to read into the simulation. The tuple `headerName` is the names or indices of the columns in the input data files. The tuple `componentNames` contains the corresponding names in the componentDescriptor files.
+
+**Attributes:**
+
+#### `headerName`
+
+`value`: The input file header names. Default is ''.
+
+#### `componentName`
+
+`value`: the corresponding name in the component descriptor files. 
+
+### `dataChannel` tag
+
+Describes the name or index of the data channel with the timestamps. 'value' is the name or index. 'format' is the format of the date, for example 'ordinal'.
+
+**Attributes:**
+
+`value`: the input data channel with the date. Default value is ''. 
+
+### `timeChannel` tag
+
+Describes the name or index of the data channel with the times of day. 'value' is the name or index. 'format' is the format of the time, for example 'HH:MM:SS:MS'. Also accepted is time as a fraction of 24 hours ('excel'). If this is not set, then the timestamps will be assumed to be incorporated into the dataChannel.
+
+**Attributes:**
+
+`value`: the input data channel with the time. Default value is ''. 
+
+`format`: the format of the time data. Default value is ''. 
+
+### `realLoadChannel` tag
+
+Describes the name or index of the total grid real load. If this is not set, then the load will be calculated as the difference between all input generating unit data channels and input controllable loads data channels.
+
+**Attributes:**
+
+`value`: the input data channel with the real load. Default value is ''. 
+
+
+### `minRealLoad` tag
+
+Describes the minimum real load expected.
+
+**Attributes:**
+
+`value`: Default value is ''. 
+
+
+### `maxRealLoad` tag
+
+Describes the maximum real load expected.
+
+**Attributes:**
+
+`value`: Default value is ''. 
+
+
+### `imaginaryLoadChannel` tag
+
+Describes the name or index of the total grid imaginary load. If this is not set, then the load will be calculated as the difference between all input generating unit data channels and input controllable loads data channels.
+
+**Attributes:**
+
+`value`: the input data channel with the imaginary load. Default value is ''. 
+
+### `timeStep` tag
+
+Describes the desired timestep to be used in the simulation. The data will be resampled to this value. Default is 1 second.
+
+**Attributes:**
+
+`value`: desired time step. Default value is 1. 
+
+`unit`: seconds
