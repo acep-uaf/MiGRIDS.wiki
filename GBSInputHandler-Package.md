@@ -63,3 +63,9 @@ This function upsamples the data to the desired measurement frequency.
 ### Description
 
 This function converts the dataframe to a netCDF format, including meta data from the componentDescriptor files. 
+
+# Interfaces
+
+### `inputDataInformationInterface.xml` : information on how to process input data
+The [`inputDataInformationInterface.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/inputDataInformationInterface.xml) file implements is the template to enter information on how to process input data files.
+
