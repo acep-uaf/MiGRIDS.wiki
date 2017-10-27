@@ -66,6 +66,6 @@ This function converts the dataframe to a netCDF format, including meta data fro
 
 # Interfaces
 
-### `inputDataInformationInterface.xml` : information on how to process input data
+### `inputDataInformationInterface.xml` : input data information
 The [`inputDataInformationInterface.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/inputDataInformationInterface.xml) file implements is the template to enter information on how to process input data files.
 
