@@ -29,7 +29,7 @@ Describes the format that the input files are in. This includes formatting speci
 `value`: the file format. Default value is ''. 
 
 ### `componentChannels` tag
-Describes the input data channels corresponding to grid components to read into the simulation. The tuple `headerName` is the names or indices of the columns in the input data files. The tuple `componentNames` contains the corresponding names in the componentDescriptor files.
+Describes the input data channels corresponding to grid components to read into the simulation. The tuple `headerName` is the names or indices of the columns in the input data files. The tuple `componentNames` contains the corresponding names in the componentDescriptor files. The tuple `componentAttribute` describes what attribute of the component is stored in the data channel and what its units are. 
 
 **Attributes:**
 
@@ -40,6 +40,12 @@ Describes the input data channels corresponding to grid components to read into 
 #### `componentName`
 
 `value`: the corresponding name in the component descriptor files. 
+
+#### `componentAttribute`
+
+`value`: what is being measured. Possible values for componentAttribute include 'P' (real power), 'Q' (reactive power), 'S' (apparent power), 'pf' (power factor), 'V' (voltage), 'I' (current), 'f' (frequency), 'Tamb' (ambient temperature), 'Tstorage' (internal temperature for thermal storatge), 'WS' (windspeed), 'IR' (solar irradiation), 'WF' (water flow), 'Pavail' (available real power), 'Qavail' (available reactive power), 'Savail' (available apparent power). Default is ''. 
+
+`unit`: the unit that the component attribute was measured in. Available units for power include 'W', 'kW', 'MW', 'var', 'kvar', 'Mvar', 'VA', 'kVA', 'MVA'. Available units for voltage includes 'V' and 'kV'. Available units for current are 'A' and 'kA'. Available units for frequency is 'Hz'. Available units for temperature are 'C', 'F' and 'K'. Available units for speed are 'm/s', 'ft/s', 'km/hr' and 'mi/hr'. Available units for irradiation is 'W/m2'. Available units for flow include 'm3/s', 'L/s', 'cfm' and 'gal/min'. Default is ''. 
 
 ### `dataChannel` tag
 
