@@ -26,18 +26,18 @@ The WindPowerCurve class contains methods to determine a wind power curve from d
 
 * __cutOutWindSpeedMax__: float, the wind speed beyond which the turbine is stopped for protection, units are m/s.
 
-    * __POutMaxPa__: float, nameplate power of the turbine, units are kW.
+* __POutMaxPa__: float, nameplate power of the turbine, units are kW.
 
 **Output Variables**:
 
-    * __powerCurve__: list of tuples of floats, with a defined range ws = 0 m/s to ws = cutOutWindSpeedMax and some fixed points powerCurve = [(0,0), (cutOutWindSpeedMin, 0), ..., (cutOutWindSpeedMax, PCutOutWindSpeedMax), (>cutOutWindSpeedMax, 0)]
-    Wind speeds are reported in increments of 0.1 m/s, power values are in kW.
+* __powerCurve__: list of tuples of floats, with a defined range ws = 0 m/s to ws = cutOutWindSpeedMax and some fixed points powerCurve = [(0,0), (cutOutWindSpeedMin, 0), ..., (cutOutWindSpeedMax, PCutOutWindSpeedMax), (>cutOutWindSpeedMax, 0)]
+Wind speeds are reported in increments of 0.1 m/s, power values are in kW.
 
-    * __powerCurveInt__: list of tuples of integers derived from the float values in `powerCurve` by rounding to the nearest integer and typecasting from float to int. Wind speed data, to preserve resolution, is multiplied by 10, e.g., 3.6 m/s is now reported as 36, and power data is rounded to the next kW. 
+* __powerCurveInt__: list of tuples of integers derived from the float values in `powerCurve` by rounding to the nearest integer and typecasting from float to int. Wind speed data, to preserve resolution, is multiplied by 10, e.g., 3.6 m/s is now reported as 36, and power data is rounded to the next kW. 
      
 
 **Methods**:
 
-    * __checkInputs__: **Internal method**. Checks input data for basic consistency and ensures that there are no duplicate data points which could interfere with some of the curve approximations that assume there is a unique power value for each wind speed. 
+* __checkInputs__: **Internal method**. Checks input data for basic consistency and ensures that there are no duplicate data points which could interfere with some of the curve approximations that assume there is a unique power value for each wind speed. 
 
-    * __cubicSplineCurveEstimator__: calculates a cubic spline for the given input data set with the constraints given by the power curve, cut-in and cut-out wind speeds, a condition that the boundary conditions be `clamped`, i.e., that the first derivative at the end points be zero, and with the condition that the spline not extrapolate to points outside the input interval. This method uses [`scipy.interpolate.CubicSpline`](https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.interpolate.CubicSpline.html) for the cubic spline calculation. 
+* __cubicSplineCurveEstimator__: calculates a cubic spline for the given input data set with the constraints given by the power curve, cut-in and cut-out wind speeds, a condition that the boundary conditions be `clamped`, i.e., that the first derivative at the end points be zero, and with the condition that the spline not extrapolate to points outside the input interval. This method uses [`scipy.interpolate.CubicSpline`](https://docs.scipy.org/doc/scipy-0.18.1/reference/generated/scipy.interpolate.CubicSpline.html) for the cubic spline calculation. 
