@@ -16,7 +16,7 @@ calculation of via cubic splines. For a source discussing splines and other meth
 The WindPowerCurve class contains methods to determine a wind power curve from data provided in the wtgDescriptor.xml file. 
 
 **Input Variables**: 
-    * __powerCurveDataPoints__: list of tuples of floats, e.g., [(ws0, p0), ... , (wsN, pN)], where ws and p are wind speed (m/s) and power (kW) respectively.
+    * __powerCurveDataPoints__ : list of tuples of floats, e.g., [(ws0, p0), ... , (wsN, pN)], where ws and p are wind speed (m/s) and power (kW) respectively.
     * __cutInWindSpeed__: float, wind speed at which a stopped turbine begins to produce power again, m/s
     * __cutOutWindSpeedMin__: float, the wind speed at which the turbine does not produce power anymore due to lack of wind power, units are m/s
     * __cutOutWindSpeedMax__: float, the wind speed beyond which the turbine is stopped for protection, units are m/s.
