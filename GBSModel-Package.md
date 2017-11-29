@@ -7,3 +7,12 @@ During a time-step in the TSEMB the system calculates the energy balance, then c
 ![Conceptual Flow of a TSEBM time-step](https://user-images.githubusercontent.com/11688057/33266158-aa96e566-d374-11e7-8747-8fd723c3db8a.png)
 
 A detailed list of operating conditions and triggers is compiled in [this Wiki-page](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package-Triggers/)
+
+The core of the GBSModel Package is a hierarchy of classes which define the power system and control its operation:
+* [SystemOperations Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/SystemOperations-Class)
+* [Powerhouse Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/Powerhouse-Class)
+* [Windfarm Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/Windfarm-Class)
+* [Solarfarm Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/Solarfarm-Class)
+* [ElectricalStorage Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/ElectricalStorage-Class)
+* [ThermalSystems Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/ThermalSystems-Class)
+* [Demand Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/Demand-Class)
