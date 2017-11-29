@@ -9,10 +9,10 @@ During a time-step in the TSEMB the system calculates the energy balance, then c
 A detailed list of operating conditions and triggers is compiled in [this Wiki-page](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package-Triggers/)
 
 The core of the GBSModel Package is a hierarchy of classes which define the power system and control its operation:
-* [SystemOperations Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/SystemOperations-Class)
-* [Powerhouse Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/Powerhouse-Class)
-* [Windfarm Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/Windfarm-Class)
-* [Solarfarm Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/Solarfarm-Class)
-* [ElectricalStorage Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/ElectricalStorage-Class)
-* [ThermalSystems Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/ThermalSystems-Class)
-* [Demand Class](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package/Demand-Class)
+* [SystemOperations Class](https://github.com/mmuellerstoffels/GBSTools/wiki/SystemOperations-Class)
+* [Powerhouse Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Powerhouse-Class)
+* [Windfarm Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Windfarm-Class)
+* [Solarfarm Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Solarfarm-Class)
+* [ElectricalStorage Class](https://github.com/mmuellerstoffels/GBSTools/wiki/ElectricalStorage-Class)
+* [ThermalSystems Class](https://github.com/mmuellerstoffels/GBSTools/wiki/ThermalSystems-Class)
+* [Demand Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Demand-Class)
