@@ -46,7 +46,9 @@ This function compares the data that was read in the input files with the compon
 
 ### Inputs
 `df`: A pandas dataframe with the data read from the input files.
+
 `string`: path to set up directory with setup.xml
+
 `string`: project name
 
 ### Output
