@@ -45,9 +45,12 @@ This function reads the xml component descriptor files and converts them to netC
 This function compares the data that was read in the input files with the component parameters specified in the xml componentDescriptor files. 
 
 ### Inputs
+`df`: A pandas dataframe with the data read from the input files.
+`string`: path to set up directory with setup.xml
+`string`: project name
 
 ### Output
-
+`df`: dataframe of 'cleaned' data.
 ## `fixDataInterval`
 
 ### Description
