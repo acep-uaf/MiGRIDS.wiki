@@ -62,16 +62,6 @@ Figure 1 shows the general flow of the input handler.
 
 `offset`: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
 
-## `getComponentDescriptor`
-
-### Description
-
-This function reads the xml component descriptor files and converts them to netCDF format
-
-### Inputs
-
-### Output
-
 ## `fixBadData`
 
 ### Description
@@ -102,6 +92,20 @@ This function upsamples the data to the desired measurement frequency.
 ### Description
 
 This function converts the dataframe to a netCDF format, including meta data from the componentDescriptor files. 
+
+### Inputs
+
+`df`: Is the data frame to be converted to netCDF. The first channel must be the timestamps. Timestamps must be in Unix time. 
+
+`units`: Is a list of the units for each channel of the dataframe except for the timestamps. 
+
+`scale`: Is a list of the scaling used on each channel, other than the timestamps. 
+
+`offset`: Is a list of the offsets used on each channel, other than the timestamps. 
+
+`varnames`: If different names for the netCDF files are desired, this is a list of those names. 
+
+`saveLocation`: Where to save the netCDF files. If this is left empty, the user will be prompted to select a location. 
 
 # Interfaces
 
