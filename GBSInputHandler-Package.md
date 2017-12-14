@@ -7,10 +7,33 @@ Figure 1 shows the general flow of the input handler.
 
 # Functions 
 
+## `getUnits` 
+### Description
+
+`getUnits` reads information about the input time series data from the projectSetup.xml file. 
+
+### Inputs
+
+`projectName`: is used to get the name of the setup file, which is `fileName = projectName + 'Setup.xml'`
+
+`projectDir`: is the location where the setup file is located
+
+### Outputs
+
+`headerNames`: the header names of columns in the input time series data files. Only the columns to be used by the model are named. 
+
+`componentUnits`: the units corresponding to `headerNames` of the input data. 
+
+`componentAttributes`: the attribute being measured, for example, `P` (power) 'WS` (wind speed) etc. The naming convention is listed in the 'netCDF Naming Conventions.pdf' file located in `GBSTool\Resources\Conventions`
+
+`componentNames`: the names of the components, using the naming convention listed in the 'netCDF Naming Conventions.pdf' file located in `GBSTool\Resources\Conventions`. For example `gen1` is used for the first diesel generator.
+
+`newHeaderNames`: combines the `componentNames` and componentAttributes` into a unique name for that channel. For example, `gen1P`. 
+
 ## `readDataFile` 
 ### Description
 
-`readDataFile` reads the input data files from the user and outputs a standardized data frame. It recieves 
+`readDataFile` reads the input data files from the user and outputs a standardized data frame.
 
 ### Inputs
 
@@ -24,9 +47,20 @@ Figure 1 shows the general flow of the input handler.
 
 `useNames`: Is a list of the same size as `columnNames`. It has a list of the variable names to be used instead of the names in the header from the files. These names must correspond to implementations of the componentDescriptor files. 
 
+`componentUnits`: Is a list of the units corresponding to the `columnNames` for the input data. It is used to convert the data to the standard units used internally in the model. 
+
+`componentAttributes`: Is the attribute being measured, for example, `P` (power) 'WS` (wind speed) etc. The naming convention is listed in the 'netCDF Naming Conventions.pdf' file located in `GBSTool\Resources\Conventions`
+
+
 ### Output
 
 `df`: A pandas dataframe with the data read from the input files. 
+
+`units`: A list of the updated units for each column of the data frame. 
+
+`scale`: A list of the scaling used for each column of the data frame. The column values are multiplied by the scale to get the true values. For example, with a scale of 0.001, the column would have to be multiplied by 0.001 to get the true values. 
+
+`offset`: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
 
 ## `getComponentDescriptor`
 
