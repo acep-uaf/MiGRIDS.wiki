@@ -90,3 +90,16 @@ time stamps of data.
 `offset`: 0 
 
 `datatype`: int32
+
+### `FF` tag
+Fuel flow .
+
+***Attributes:***
+
+`units`: kg/s
+
+`scale`: 10,000 
+
+`offset`: 0 
+
+`datatype`: int32
