@@ -16,3 +16,6 @@ The core of the GBSModel Package is a hierarchy of classes which define the powe
 * [ElectricalStorage Class](https://github.com/mmuellerstoffels/GBSTools/wiki/ElectricalStorage-Class)
 * [ThermalSystems Class](https://github.com/mmuellerstoffels/GBSTools/wiki/ThermalSystems-Class)
 * [Demand Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Demand-Class)
+* [Generator Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Generator-Class)
+* [WindTurbine Class](https://github.com/mmuellerstoffels/GBSTools/wiki/WindTurbine-Class)
+* [PvSystem Class](https://github.com/mmuellerstoffels/GBSTools/wiki/PvSystem-Class)
