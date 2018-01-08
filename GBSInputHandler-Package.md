@@ -71,9 +71,9 @@ This function replaces data that is considered erroneous based on comparison wit
 ### Inputs
 `df`: A pandas dataframe with the data read from the input files sorted in chronological order.
 
-`string`: Path to set up directory with setup.xml.
+`setupDir`: Path to set up directory with setup.xml.
 
-`list`: A list of components in the dataframe.
+`componentList`: A list of components in the dataframe.
 
 ### Output
 `df`: A dataframe of 'cleaned' data.
@@ -87,7 +87,7 @@ This function upsamples or downsamples the data to the desired measurement frequ
 ### Inputs
 'df' A dataframe of clean data in which datetime is in the first column and all other columns are to be upsampled.
 
-'string' A string specifying the desired sampling interval following pandas time interval specifications.
+'interval' A string specifying the desired sampling interval following pandas time interval specifications. Interval is a string with time units. (i.e. '30s' for 30 seconds, '1T' for 1 minute)
 
 ### Output
 'df' A dataframe that is either upsampled or downsampled based on the specified input time interval and original sampling interval.
