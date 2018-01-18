@@ -66,7 +66,7 @@ Figure 1 shows the general flow of the input handler.
 
 ### Description
 
-This function replaces data that is considered erroneous based on comparison with the component parameters specified in the xml component Descriptor files. Values that are beyond the limits specified for a component are replaced using linear interpolation of the nearest surrounding values. Blocks of data that have repeated values are replaced with blocks of data having a similar distribution based on a Two-sample Kolmogorov-Smirnov test of the surrounding data and subsets of these data at a prior sampling time. If no similar distributions are found linear interpolation is used to replace blocks of repeated values.  
+This function replaces data that is considered erroneous based on comparison with the component parameters specified in the xml component Descriptor files. Values that are beyond the limits specified for a component are replaced using linear interpolation of the nearest surrounding values. Blocks of data that have repeated values are replaced with blocks of data having a similar distribution based on a Two-sample Kolmogorov-Smirnov test of the surrounding data and subsets of these data at a prior sampling time. If no similar distributions are found linear interpolation is used to replace blocks of repeated values that have fewer than 20 missing values.  
 
 ### Inputs
 `df`: A pandas dataframe with the data read from the input files sorted in chronological order.
@@ -78,11 +78,19 @@ This function replaces data that is considered erroneous based on comparison wit
 ### Output
 `df`: A dataframe of 'cleaned' data.
 
+'baddata': A dictionary of bad records.
+
+'baddata.log': a log file of data that has been replaced.
+
+'compare_data.pdf': A pdf showing graphical comparison of raw and fixed dataframes.
+
+'fixed_data.pkl': A copy of the fixed dataframe that can be unpickled and turned into netcdf files.
+
 ## `fixDataInterval`
 
 ### Description
 
-This function upsamples or downsamples the data to the desired measurement frequency. Values between sampling events will be replaced using linear interpolation. 
+This function upsamples or downsamples the data to the desired measurement frequency. Values between sampling events will be replaced using linear interpolation. Large blocks of missing data generated through upsampling are filled with subsets of data from elsewhere in the dataset. 
 
 ### Inputs
 'df' A dataframe of clean data in which datetime is in the first column and all other columns are to be upsampled.
