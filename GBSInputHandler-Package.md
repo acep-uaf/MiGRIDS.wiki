@@ -47,6 +47,7 @@ Figure 1 shows the general flow of the input handler.
 
 `useNames`: Is a list of the same size as `columnNames`. It has a list of the variable names to be used instead of the names in the header from the files. These names must correspond to implementations of the componentDescriptor files. 
 
+
 `componentUnits`: Is a list of the units corresponding to the `columnNames` for the input data. It is used to convert the data to the standard units used internally in the model. 
 
 `componentAttributes`: Is the attribute being measured, for example, `P` (power) 'WS` (wind speed) etc. The naming convention is listed in the 'netCDF Naming Conventions.pdf' file located in `GBSTool\Resources\Conventions`
@@ -55,12 +56,13 @@ Figure 1 shows the general flow of the input handler.
 ### Output
 
 `df`: A pandas dataframe with the data read from the input files. 
+'componentDictionary' :dictionary of component attributes including names, units, attribute, scale and offset.
 
-`units`: A list of the updated units for each column of the data frame. 
+    `units`: A list of the updated units for each column of the data frame. 
 
-`scale`: A list of the scaling used for each column of the data frame. The column values are multiplied by the scale to get the true values. For example, with a scale of 0.001, the column would have to be multiplied by 0.001 to get the true values. 
+    `scale`: A list of the scaling used for each column of the data frame. The column values are multiplied by the scale to get the true values. For example, with a scale of 0.001, the column would have to be multiplied by 0.001 to get the true values. 
 
-`offset`: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
+    `offset`: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
 
 ## `fixBadData`
 
@@ -73,18 +75,19 @@ This function replaces data that is considered erroneous based on comparison wit
 
 `setupDir`: Path to set up directory with setup.xml.
 
-`componentList`: A list of components in the dataframe.
+`componentDictionary`: A dictionary of components in the dataframe.
 
 ### Output
-`df`: A dataframe of 'cleaned' data.
+`data`: A DataClass object consisting of a dataframe of fixed data. The DataClass object has original raw timeseries data, fixed data, a dictionary of baddata, list of power components and methods for viewing and archiving data. The DataClass includes:
+    'raw' : The original input timeseries dataframe
 
-'baddata': A dictionary of bad records.
+    'fixed': A cleaned version of the timeseries dataframe in which gaps in data collection or invalid values have been replaced.
+
+    'baddata': A dictionary of bad records consisting of the reason the record was invalid and a list of time indices of the invalid records for each type of bad record.
+     
+    'powerComponents': A list of the components producing kw's. The sum output of these components is used to evaluate the total power output of the system.
 
 'baddata.log': a log file of data that has been replaced.
-
-'compare_data.pdf': A pdf showing graphical comparison of raw and fixed dataframes.
-
-'fixed_data.pkl': A copy of the fixed dataframe that can be unpickled and turned into netcdf files.
 
 ## `fixDataInterval`
 
@@ -93,12 +96,12 @@ This function replaces data that is considered erroneous based on comparison wit
 This function upsamples or downsamples the data to the desired measurement frequency. Values between sampling events will be replaced using linear interpolation. Large blocks of missing data generated through upsampling are filled with subsets of data from elsewhere in the dataset. 
 
 ### Inputs
-'df' A dataframe of clean data in which datetime is in the first column and all other columns are to be upsampled.
+'data' A DataClass object with dataframe of clean data in which datetime is the row index and all other columns will be up or downsampled.
 
 'interval' A string specifying the desired sampling interval following pandas time interval specifications. Interval is a string with time units. (i.e. '30s' for 30 seconds, '1T' for 1 minute)
 
 ### Output
-'df' A dataframe that is either upsampled or downsampled based on the specified input time interval and original sampling interval.
+'data' A DataClass object in which the cleaned dataframe is now either upsampled or downsampled based on the specified input time interval and original sampling interval.
 
 ## `dataframe2netcdf` 
 
@@ -110,11 +113,12 @@ This function converts the dataframe to a netCDF format, including meta data fro
 
 `df`: Is the data frame to be converted to netCDF. The first channel must be the timestamps. Timestamps must be in Unix time. 
 
-`units`: Is a list of the units for each channel of the dataframe except for the timestamps. 
+'componentDictionary': A dictionary of component attributes. Consisting of:
+    `units`: Is a list of the units for each channel of the dataframe except for the timestamps. 
 
-`scale`: Is a list of the scaling used on each channel, other than the timestamps. 
+    `scale`: Is a list of the scaling used on each channel, other than the timestamps. 
 
-`offset`: Is a list of the offsets used on each channel, other than the timestamps. 
+    `offset`: Is a list of the offsets used on each channel, other than the timestamps. 
 
 `varnames`: If different names for the netCDF files are desired, this is a list of those names. 
 
