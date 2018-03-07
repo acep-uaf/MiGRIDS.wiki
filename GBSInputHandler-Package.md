@@ -57,13 +57,19 @@ Figure 1 shows the general flow of the input handler.
 
 `df`: A pandas dataframe with the data read from the input files. 
 
-`componentDictionary` : A Dictionary of component attributes including names, units, attribute, scale and offset.
+`listOfComponents` : A list of Components including names, units, attribute, scale and offset.
 
-    units: A list of the updated units for each column of the data frame. 
+    'Component': A class that bundles component attributes into a single object and provides methods for scaling a dataframe to match the components scale and conversion to a dictionary for passing to dataframe2netCDF function.
 
-    scale: A list of the scaling used for each column of the data frame. The column values are multiplied by the scale to get the true values. For example, with a scale of 0.001, the column would have to be multiplied by 0.001 to get the true values. 
+        units: A list of the updated units for each column of the data frame. 
 
-    offset: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
+        scale: A list of the scaling used for each column of the data frame. The column values are multiplied by the scale to get the true values. For example, with a scale of 0.001, the column would have to be multiplied by 0.001 to get the true values. 
+
+        offset: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
+        scaleData: A method to scale values in a dataframe to each components scale and offset specification
+     
+        toDictionary: Collects all components into a dictionary.
+    
 
 ## `fixBadData`
 
@@ -76,7 +82,7 @@ This function replaces data that is considered erroneous based on comparison wit
 
 `setupDir`: Path to set up directory with setup.xml.
 
-`componentDictionary`: A dictionary of components in the dataframe.
+`listOfComponents`: A list of Components in the dataframe.
 
 ### Output
 `data`: A DataClass object consisting of a dataframe of fixed data. The DataClass object has original raw timeseries data, fixed data, a dictionary of baddata, list of power components and methods for viewing and archiving data. The DataClass includes:
