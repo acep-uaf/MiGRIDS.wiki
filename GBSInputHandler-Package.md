@@ -59,11 +59,11 @@ Figure 1 shows the general flow of the input handler.
 
 `componentDictionary` :dictionary of component attributes including names, units, attribute, scale and offset.
 
-    `units`: A list of the updated units for each column of the data frame. 
+    units: A list of the updated units for each column of the data frame. 
 
-    `scale`: A list of the scaling used for each column of the data frame. The column values are multiplied by the scale to get the true values. For example, with a scale of 0.001, the column would have to be multiplied by 0.001 to get the true values. 
+    scale: A list of the scaling used for each column of the data frame. The column values are multiplied by the scale to get the true values. For example, with a scale of 0.001, the column would have to be multiplied by 0.001 to get the true values. 
 
-    `offset`: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
+    offset: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
 
 ## `fixBadData`
 
@@ -81,13 +81,13 @@ This function replaces data that is considered erroneous based on comparison wit
 ### Output
 `data`: A DataClass object consisting of a dataframe of fixed data. The DataClass object has original raw timeseries data, fixed data, a dictionary of baddata, list of power components and methods for viewing and archiving data. The DataClass includes:
 
-    `raw` : The original input timeseries dataframe
+    raw : The original input timeseries dataframe
 
-    `fixed`: A cleaned version of the timeseries dataframe in which gaps in data collection or invalid values have been replaced.
+    fixed: A cleaned version of the timeseries dataframe in which gaps in data collection or invalid values have been replaced.
 
-    `baddata`: A dictionary of bad records consisting of the reason the record was invalid and a list of time indices of the invalid records for each type of bad record.
+    baddata: A dictionary of bad records consisting of the reason the record was invalid and a list of time indices of the invalid records for each type of bad record.
      
-    `powerComponents`: A list of the components producing kw's. The sum output of these components is used to evaluate the total power output of the system.
+    powerComponents: A list of the components producing kw's. The sum output of these components is used to evaluate the total power output of the system.
 
 `baddata.log`: a log file of data that has been replaced.
 
