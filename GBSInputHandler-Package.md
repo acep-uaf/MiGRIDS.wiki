@@ -57,7 +57,7 @@ Figure 1 shows the general flow of the input handler.
 
 `df`: A pandas dataframe with the data read from the input files. 
 
-`componentDictionary` :dictionary of component attributes including names, units, attribute, scale and offset.
+`componentDictionary` : A Dictionary of component attributes including names, units, attribute, scale and offset.
 
     units: A list of the updated units for each column of the data frame. 
 
