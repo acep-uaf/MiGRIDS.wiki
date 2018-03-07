@@ -57,7 +57,7 @@ Figure 1 shows the general flow of the input handler.
 
 `df`: A pandas dataframe with the data read from the input files. 
 
-'componentDictionary' :dictionary of component attributes including names, units, attribute, scale and offset.
+`componentDictionary` :dictionary of component attributes including names, units, attribute, scale and offset.
 
     `units`: A list of the updated units for each column of the data frame. 
 
@@ -81,15 +81,15 @@ This function replaces data that is considered erroneous based on comparison wit
 ### Output
 `data`: A DataClass object consisting of a dataframe of fixed data. The DataClass object has original raw timeseries data, fixed data, a dictionary of baddata, list of power components and methods for viewing and archiving data. The DataClass includes:
 
-    'raw' : The original input timeseries dataframe
+    `raw` : The original input timeseries dataframe
 
-    'fixed': A cleaned version of the timeseries dataframe in which gaps in data collection or invalid values have been replaced.
+    `fixed`: A cleaned version of the timeseries dataframe in which gaps in data collection or invalid values have been replaced.
 
-    'baddata': A dictionary of bad records consisting of the reason the record was invalid and a list of time indices of the invalid records for each type of bad record.
+    `baddata`: A dictionary of bad records consisting of the reason the record was invalid and a list of time indices of the invalid records for each type of bad record.
      
-    'powerComponents': A list of the components producing kw's. The sum output of these components is used to evaluate the total power output of the system.
+    `powerComponents`: A list of the components producing kw's. The sum output of these components is used to evaluate the total power output of the system.
 
-'baddata.log': a log file of data that has been replaced.
+`baddata.log`: a log file of data that has been replaced.
 
 ## `fixDataInterval`
 
