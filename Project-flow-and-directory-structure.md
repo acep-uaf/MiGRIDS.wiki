@@ -24,9 +24,18 @@ Contains the processed time-series data files. These are created by running `run
 ### /SetX:
 Contains the setup and output data for a set of simulations. `X` refers to the set number. Files include:
 * `ProjectNameSetXAtributes.xml`: This file contains the changes to attributes in the xml component descriptor files in the project input (`GBSTools/GBSProjects/ProjectName/InputData/Components`) will be run for this set of simulations. Multiple values can be given for each attribute. It also lists changes to the xml project setup file (located in `GBSTools/GBSProjects/ProjectName/InputData/Setup`). Multiple values are not allowed to vary between simulations in one set. Multiple values are allowed when it is required by the attribute, such as `componentNames`. Running the function `generateRuns.py` will generate a set of simulation runs using the information in this file. 
-* `setXComponentAttributes.db`: Running `generateRuns.py` will generate this SQL database with the table `compAttributes`. The columns in the table correspond to the component attributes that were changed from the base case values listed in the xml component descriptor files in `GBSTools/GBSProjects/ProjectName/InputData/Components`. The rows correspond to the run number. Each row has the values used for the attributes that are different from base case. 
+* `setXComponentAttributes.db`: Running `generateRuns.py` will generate this SQL database with the table `compAttributes`. The columns in the table correspond to the component attributes that were changed from the base case values listed in the xml component descriptor files in `GBSTools/GBSProjects/ProjectName/InputData/Components`. Column headers list the component name, tags and attributes separated by `.`, for example `ees0.PInMaxPa.value`. The rows correspond to the run number. Each row has the values used for the attributes that are different from base case. The last two columns are called `started` and `finished`. A `1`/`0` in each column indicates the simulation run has/has not started and finished, respectively.
 
 ### /SetX/RunY/Components:
-This contains the xml descriptor files for the components used in 
+This contains the xml descriptor files for the components used this simulation run. These files are identical to the base case xml descriptor files, located in `GBSTools/GBSProjects/ProjectName/InputData/Components`, except for the changes specified in `/SetX/ProjectNameSetXAtributes.xml` and summarized for each run in `/SetX/setXComponentAttributes.db`. Files are named `componentNameSetXRunYDescriptor.xml`. For example `ees0Set2Run5Descriptor.xml`
+
+### /SetX/RunY/OutputData:
+This contains the net cdf time-series output files for this simulation run. They are named `componentNameVariableNameSetXRunY.nc` for example `powerhousePSet2Run5.nc` and `gen0PSet2Run5.nc`. 
+
+### /SetX/RunY/Figs:
+This contains figures of plots of the time series for this run. 
+
+
+
 
 
