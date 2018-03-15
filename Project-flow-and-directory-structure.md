@@ -30,7 +30,7 @@ Contains the setup and output data for a set of simulations. `X` refers to the s
 This contains the xml descriptor files for the components used this simulation run. These files are identical to the base case xml descriptor files, located in `GBSTools/GBSProjects/ProjectName/InputData/Components`, except for the changes specified in `/SetX/ProjectNameSetXAtributes.xml` and summarized for each run in `/SetX/setXComponentAttributes.db`. Files are named `componentNameSetXRunYDescriptor.xml`. For example `ees0Set2Run5Descriptor.xml`
 
 ### /SetX/RunY/OutputData:
-This contains the net cdf time-series output files for this simulation run. They are named `componentNameVariableNameSetXRunY.nc` for example `powerhousePSet2Run5.nc` and `gen0PSet2Run5.nc`. 
+This contains the net cdf time-series output files for this simulation run. They are named `componentNameVariableNameSetXRunY.nc` for example `gen0PSet2Run5.nc`. 
 
 ### /SetX/RunY/Figs:
 This contains figures of plots of the time series for this run. 
