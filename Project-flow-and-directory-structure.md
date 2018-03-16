@@ -57,7 +57,7 @@ Run `runSimulation0` to run each simulation. Multiple instances of this can be r
 ## Get meta data (not finished)
 Run `getRunMetaData` to get a performance summary for the simulation run. This should save the results to an SQL table in the set directory. 
 
-## Back to Controll/GBSOptimizer 
+## Back to Controller/GBSOptimizer 
 The controller or optimizer should then decide which changes to make, create a new set directory with those changes, and repeat. 
 
 
