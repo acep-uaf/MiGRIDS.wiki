@@ -35,6 +35,30 @@ This contains the net cdf time-series output files for this simulation run. They
 ### /SetX/RunY/Figs:
 This contains figures of plots of the time series for this run. 
 
+# Project flow
+
+## Import time series data
+Run `runDataImport`. This processes raw time series data and saves the processed data into the `InputData/TimeSeriesData/ProcessedData`.
+
+## Create component descriptors and project setup files
+Run `fillProjectData`. This creates xml component descriptor files and saves them in `InputData/Components` . These represent the base case for each component that is currently in the grid as well as components that will be added in the simulations. 
+
+Running `fillProjectData` also creates the xml project setup file which is saved in `InputData/Setup`. This gives the base case setup of the grid, including which components are run in the base case. 
+
+## Grid Controller/GBSOptimizer (not finished) 
+This should create a set subdirectory in `OutputData` and create a `ProjectNameSetXAtributes.xml` file listing which components to run and any changes to their attribute values from the base case. 
+
+## Generate the simulations
+Run `generateRuns` to generate all the run subdirectories in `OutputData\SetX`. It populates them with xml component descriptor files with the values for that run. 
+
+## Run the simulations
+Run `runSimulation0` to run each simulation. Multiple instances of this can be run in parallel. time series net cdf files are saved in the run directory. 
+
+## Get meta data (not finished)
+Run `getRunMetaData` to get a performance summary for the simulation run. This should save the results to an SQL table in the set directory. 
+
+## Back to Controll/GBSOptimizer 
+The controller or optimizer should then decide which changes to make, create a new set directory with those changes, and repeat. 
 
 
 
