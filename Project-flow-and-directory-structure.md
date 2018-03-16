@@ -23,17 +23,15 @@ Contains the processed time-series data files. These are created by running `run
 ## GBSTools/GBSProjects/ProjectName/OutputData:
 ### /SetX:
 Contains the setup and output data for a set of simulations. `X` refers to the set number. Files include:
-* `ProjectNameSetXAtributes.xml`: This file contains the changes to attributes in the xml component descriptor files in the project input (`GBSTools/GBSProjects/ProjectName/InputData/Components`) will be run for this set of simulations. Multiple values can be given for each attribute. Multiple values for one attribute must be separated by commas and no spaces. For example in the following code, multiple values are given for `ees0.PInMaxPa.value` and `ees0.ratedDuration.value`. The same value can be written to two attributes by writing the tag and attribute, separated by a period, to be copied in the value field. For example, in the following code, `ees0.POutMaxPa.value` will be identical to `ees0.PInMaxPa.value`. Simply copying the values `25,50,75` into the `ees0.POutMaxPa.value` field would result in 3*3=9 simulations for each possible combination of `ees0.POutMaxPa.value` and `ees0.PInMaxPa.value`. 
+* `ProjectNameSetXAtributes.xml`: This file contains the changes to attributes in the xml component descriptor files in the project input (`GBSTools/GBSProjects/ProjectName/InputData/Components`) will be run for this set of simulations. Multiple values can be given for each attribute. Multiple values for one attribute must be separated by commas and no spaces. For example in the following code, multiple values are given for `ees0.PInMaxPa.value` and `ees0.ratedDuration.value`. The same value can be written to two attributes by writing the tag and attribute, separated by a period, to be copied in the value field. For example, in the following code, `ees0.POutMaxPa.value` will be identical to `ees0.PInMaxPa.value`. Simply copying the values `25,50,75` into the `ees0.POutMaxPa.value` field would result in 3*3=9 simulations for each possible combination of `ees0.POutMaxPa.value` and `ees0.PInMaxPa.value`. Attributes that require multiple values for one instance of a component (such as a fuel curve) cannot be changed here. A new component would need to be created and placed in `GBSTools/GBSProjects/ProjectName/InputData/Components`.
 
-`
-        <compName value = "ees0 ees0 ees0 "/> 
+`       <compName value = "ees0 ees0 ees0 "/> 
 
         <compTag value = "PInMaxPa POutMaxPa ratedDuration"/> 
 
         <compAttr value = "value value value"/> 
 
-        <compValue value = "25,50,75 PInMaxPa.value 3600,1800,600,300,7200"/>
-`
+        <compValue value = "25,50,75 PInMaxPa.value 3600,1800,600,300,7200"/>`
 
 Attributes that require a list of values for one instance of the component (such as a fuel curve) cannot be specified here.  It also lists changes to the xml project setup file (located in `GBSTools/GBSProjects/ProjectName/InputData/Setup`). Multiple values are not allowed to vary between simulations in one set. Multiple values are allowed when it is required by the attribute, such as `componentNames`. Running the function `generateRuns.py` will generate a set of simulation runs using the information in this file. 
 * `setXComponentAttributes.db`: Running `generateRuns.py` will generate this SQL database with the table `compAttributes`. The columns in the table correspond to the component attributes that were changed from the base case values listed in the xml component descriptor files in `GBSTools/GBSProjects/ProjectName/InputData/Components`. Column headers list the component name, tags and attributes separated by `.`, for example `ees0.PInMaxPa.value`. The rows correspond to the run number. Each row has the values used for the attributes that are different from base case. The last two columns are called `started` and `finished`. A `1`/`0` in each column indicates the simulation run has/has not started and finished, respectively.
