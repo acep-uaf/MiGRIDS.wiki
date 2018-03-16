@@ -9,7 +9,7 @@ Has the project setup xml file. This is created by running the function `fillPro
 
 ### /Setup/UserInput:
 This contains all the csv files currently used by `fillProjectData.py` to populate the xml file used as inputs to run the simulations and by `runDataImport` to import data from the input data files. These will be replaced by the GUI at some point. The files include
-* componentInformation: a list of components and their power levels. This is used to fill the `componentsNames` tag of the `projectSetup.xml` file. 
+#### componentInformation: a list of components and their power levels. This is used to fill the `componentsNames` tag of the `projectSetup.xml` file. 
 * generalTagInformation: a list of tags, attributes and their values to fill into the `projectSetup.xml` file. 
 * timeSeriesInformation: connects columns in input data files with components specified in the `componentInformation` file. (Maybe this could be ported over to `componentInformation.csv`)
 * `componentInformation.csv`: These have tag, attribute and value information to fill into the xml component descriptor files (save in `/Components`). For example `ees0TagInformation.csv`. 
