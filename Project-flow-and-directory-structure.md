@@ -23,7 +23,7 @@ Contains the processed time-series data files. These are created by running `run
 ## GBSTools/GBSProjects/ProjectName/OutputData:
 ### /SetX:
 Contains the setup and output data for a set of simulations. `X` refers to the set number. Files include:
-#### `ProjectNameSetXAtributes.xml`: 
+#### `ProjectNameSetXAttributes.xml`: 
 This file contains the changes to attributes in the xml component descriptor files in the project input (`GBSTools/GBSProjects/ProjectName/InputData/Components`) will be run for this set of simulations. Multiple values can be given for each attribute. Multiple values for one attribute must be separated by commas and no spaces. For example in the following code, multiple values are given for `ees0.PInMaxPa.value` and `ees0.ratedDuration.value`. The same value can be written to two attributes by writing the tag and attribute, separated by a period, to be copied in the value field. For example, in the following code, `ees0.POutMaxPa.value` will be identical to `ees0.PInMaxPa.value`. Simply copying the values `25,50,75` into the `ees0.POutMaxPa.value` field would result in 3*3=9 simulations for each possible combination of `ees0.POutMaxPa.value` and `ees0.PInMaxPa.value`. Attributes that require multiple values for one instance of a component (such as a fuel curve) cannot be changed here. A new component would need to be created and placed in `GBSTools/GBSProjects/ProjectName/InputData/Components`. 
 
        `<compName value = "ees0 ees0 ees0 "/> 
@@ -40,7 +40,7 @@ It also lists changes to the xml project setup file (located in `GBSTools/GBSPro
 Running `generateRuns.py` will generate this SQL database with the table `compAttributes`. The columns in the table correspond to the component attributes that were changed from the base case values listed in the xml component descriptor files in `GBSTools/GBSProjects/ProjectName/InputData/Components`. Column headers list the component name, tags and attributes separated by `.`, for example `ees0.PInMaxPa.value`. The rows correspond to the run number. Each row has the values used for the attributes that are different from base case. The last two columns are called `started` and `finished`. A `1`/`0` in each column indicates the simulation run has/has not started and finished, respectively.
 
 ### /SetX/RunY/Components:
-This contains the xml descriptor files for the components used this simulation run. These files are identical to the base case xml descriptor files, located in `GBSTools/GBSProjects/ProjectName/InputData/Components`, except for the changes specified in `/SetX/ProjectNameSetXAtributes.xml` and summarized for each run in `/SetX/setXComponentAttributes.db`. Files are named `componentNameSetXRunYDescriptor.xml`. For example `ees0Set2Run5Descriptor.xml`
+This contains the xml descriptor files for the components used this simulation run. These files are identical to the base case xml descriptor files, located in `GBSTools/GBSProjects/ProjectName/InputData/Components`, except for the changes specified in `/SetX/ProjectNameSetXAttributes.xml` and summarized for each run in `/SetX/setXComponentAttributes.db`. Files are named `componentNameSetXRunYDescriptor.xml`. For example `ees0Set2Run5Descriptor.xml`
 
 ### /SetX/RunY/OutputData:
 This contains the net cdf time-series output files for this simulation run. They are named `componentNameVariableNameSetXRunY.nc` for example `gen0PSet2Run5.nc`. 
@@ -59,7 +59,7 @@ Run `fillProjectData`. This creates xml component descriptor files and saves the
 Running `fillProjectData` also creates the xml project setup file which is saved in `InputData/Setup`. This gives the base case setup of the grid, including which components are run in the base case. 
 
 ## Grid Controller/GBSOptimizer (not finished) 
-This should create a set subdirectory in `OutputData` and create a `ProjectNameSetXAtributes.xml` file listing which components to run and any changes to their attribute values from the base case. 
+This should create a set subdirectory in `OutputData` and create a `ProjectNameSetXAttributes.xml` file listing which components to run and any changes to their attribute values from the base case. 
 
 ## Generate the simulations
 Run `generateRuns` to generate all the run subdirectories in `OutputData\SetX`. It populates them with xml component descriptor files with the values for that run. 
