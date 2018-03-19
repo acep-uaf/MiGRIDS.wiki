@@ -68,7 +68,7 @@ Run `generateRuns` to generate all the run subdirectories in `OutputData\SetX`. 
 Run `runSimulation0` to run each simulation. Multiple instances of this can be run in parallel. time series net cdf files are saved in the run directory. 
 
 ## Get meta data (not finished)
-Run `getRunMetaData` to get a performance summary for the simulation run. This should save the results to an SQL table in the set directory. 
+Run `getRunMetaData` to get a performance summary for the simulation run. This saves the results into an SQL database in the set directory named `setXResults.db`. Inside the database, there is a table called `Results` which has the column headers: 'Generator Import kWh','Generator Charging kWh','Generator Switching','Generator Loading','Generator Fuel Consumption kg','Wind Power Import kWh','Wind Power Spill kWh','Wind Power Charging kWh','Energy Storage Discharge kWh','Energy Storage Charge kWh','Energy Storage SRC kWh'. As other components are added to the simulation, they will need to be added to this table. A possible change in the future is to make separate tables for each component. The row indices correspond to the simulation run number. 
 
 ## Back to Controller/GBSOptimizer 
 The controller or optimizer should then decide which changes to make, create a new set directory with those changes, and repeat. 
