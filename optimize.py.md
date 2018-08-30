@@ -35,3 +35,43 @@ Currently only the an adapted hill climber method is implemented. Other methods 
 
 ## Adaptive Hill Climber
 The hill climbing algorithm uses the history of fitness values, i.e., the renewable power penetration or fuel utilization, of its iterations to determine the direction in which to search for the next pairing of energy and power capacities. It does this until either, it has not found a better pairing for a set number of iterations (`convergenceRepeatNum`) or until a maximum number of iterations (`maxIterNum`) is reached. The history of the iterations is written to the object-wide variable `fl` (for fitnessLog) that can be accessed by the code that created the optimize object. 
+
+The algorithm flow diagram is shown below. Key subroutines called by it are described further below. 
+
+[hillClimber Flow Diagram]
+
+### setupSet Method
+Generates the specific `projectSetAttributes.xml` file, and the necessary folder in the project's output folder. Returns the name of the specific set and it's absolute path. Set naming follows the convention of 'Set[iterationNumber].[snippetNumber].[currentUNIXEpoch]', where iterationNumber is the current iteration of the of the optimizer.doOptimization-algorithm that is running (e.g., hillClimber), snippetNumber is the numerical identifier of the abbreviated data snippet, and the currentUNIXEpoch is the current local machine unix time to the second in int format.
+
+**Inputs:**
+* iterIdx: [int] current iteration of optimization algorithm
+* setIdx: [int] numerical identifier of the snippet of time-series to be run here.
+* identifier: [int] current local machine UNIX time to the second, could be any other integer
+* eesIdx: [int] index of the ees to be added to the system, e.g., ees0. This is necessary should the system already have an ees that is not part of the optimization.
+* eesPPa: [float] nameplate power capacity of the ees, assumed to be symmetrical in and out.
+* eesEPa: [float] nameplate energy capacity of the ees, necessary to calculate ratedDuration, which is the actual parameter used in the setup.
+* startTimeIdx: [int] index of the time stamp in the master-time series where the snippet of data starts that is to be run here.
+* endTimeIdx: [int] index of the time stamp in the master-time series where the snippet of data ends that is to be run here.
+
+**Outputs:**
+* setPath: [os.path] path to the set folder
+* setName: [String] name of the set
+
+### getFitness Interface
+This interface is described here [`getFitness.py`](../wiki/getFitness.py).
+
+### getNextGuess Method
+This method determines the next values for `essPPa` and `essEPa` that are to be tested in an iteration of the hill climber. It uses the historical fitness values from previous iterations and determines the direction of the steepest gradient away from the best fitness value. It then biases the random selection for new power and energy capacity values in the _opposite_ direction of the steepest gradient with the hope that this is the most likely direction to find a better value pair at. If new selections are outside of the constraints put on the search space, i.e., maximum and minimum power and energy capacities, and/or minimum duration (at the essPPa selected), it corrects selections back to the edges of the search envelope as set by the constraints. 
+
+If the more iterations in the past the best found fitness lies, the stronger the random element in picking new values. The idea being that the algorithm might be stuck and larger jumps might get it unstuck.
+
+**Note:** this approach to a hill climber was tested with several test functions (found in getFitness.py->getTestFitness). With these test functions the algorithm generally converges well. The caveat is, that recent results seem to suggest that the actual search space for the optimal GBS may not be smooth, while the test cases used smooth test functions. This should be investigated further. 
+
+**Inputs:**
+* fl: [Pandas.DataFrame] fitnessLog with historical fitness values from previous iterations
+* pBest: [float] explicit best power capacity value from previous iterations [from the iteration with the best overall fitness] 
+* eBest: [float] explicit best energy capacity value from previous iterations [from the iteration with the best overall fitness] 
+* iterNumParam: [float] parameter describing the randomness of the next value pair selection, fraction of iteration number and count since the last improved fitness value was found.
+
+**Outputs**
+newESSPPa, newESSEPa: [float] new pair of energy and power capacities to run the next iteration with
