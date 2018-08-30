@@ -76,7 +76,7 @@ Additional configuration passed through to calcSRCMethodBoundaries.
 **`mode` Tag**
 The attribute 'mode' describes how to reconcile the estimated envelope with the sizing constraints (minESSP/E, maxESSP/E); options are 'tight', which uses the narrower band of values, or 'relaxed' which uses the wider band of values. **NOTE:** this is currently not used. 
 
-** `minDynSRC` Tag**
+**`minDynSRC` Tag**
 Fraction of total load that always should be kept as SRC. Default value is 0.15.
 
 **`minDuration` Tag** 
@@ -85,10 +85,10 @@ Time in seconds that the GBS has to cover SRC. Units: seconds. Default value is 
 **`minPercent` Tag**
 Minimum percentile as a fraction that the GBS has to be able to cover SRC. Units: none. Default value is 0.7. 
 
-** `maxPercent` Tag**
+**`maxPercent` Tag**
 Maximum percentile as a fraction that the GBS has to be able to cover SRC. Units: none. Default value is 0.99.
 
-** `maxMargin` Tag**
+**`maxMargin` Tag**
 The margin put on the maximum power calculated as a fraction. Units: none. Default value: 1.10.
     
 ## `dataReductionMethod` Tag
@@ -116,22 +116,22 @@ Selects from the available optimization algorithms.
 ### `hillClimberConfig` Tag
 Configuration parameters for the hillClimber algorithm. **Note: some configuration values are currently hardcoded, if these are desired to be configured they should be added here as child tags.**
 
-**`minRunNumber` Tag **
+**`minRunNumber` Tag**
 Minimum number of iterations to dispatch. Default value is 3.  
             
-**`maxRunNumber` Tag ** 
-Maximum number of iterations to dispatch. Default value is 50. ** Note that 50 iterations might create considerable amounts of data and may require significant (>days) compute time **.
+**`maxRunNumber` Tag** 
+Maximum number of iterations to dispatch. Default value is 50. **Note that 50 iterations might create considerable amounts of data and may require significant (>days) compute time**.
 
 
 **`convergenceVariance` Tag **
-Fraction of variance from best so far considered convergent. Default value is 0.1. ** Note: this is not used currently. Convergence is only achieved if the exact best fitness value is found repeatedly.** 
+Fraction of variance from best so far considered convergent. Default value is 0.1. **Note: this is not used currently. Convergence is only achieved if the exact best fitness value is found repeatedly.** 
 
 **`convergenceRepeatNum` Tag** 
 Number of consecutive repeats at convergence variance to terminate. Default value is 3. 
 
 **`dispatchFullRunAtConvergence` Tag** 
-If true, the best found configuration is dispatched for a full length simulation. Default value is False. ** Note: due to the total time requirement for dispatch of a full simulation, this is currently not implemented.** 
+If true, the best found configuration is dispatched for a full length simulation. Default value is False. **Note: due to the total time requirement for dispatch of a full simulation, this is currently not implemented.** 
 
 ### `geneticAlgorithmConfig` Tag
-**Place holder only. Note implemented. **
+**Place holder only. Note implemented.**
             
