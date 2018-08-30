@@ -12,3 +12,10 @@ Next, shorter time-series are calculated based on the configuration in `self.dat
 Lastly, `__init__` calculates the fitness of the base case based on the method designated in `self.optimizationObjective`. The value, stored in `self.basePerformance` can be used as a benchmark for further optimization. 
 
 **Note: it is not recommended to use `self.basePerformance` as direct benchmark for the results of the optimization run on shorter time-series. While trends relative to the base case may be discernible, absolute values may not be comparable. In the future, it would be recommended to calculate a proxy base case performance using the shorter time-series calculated in `getDataSubsets` and available in `self.abbrevDatasets` and `self.abbrevDataWeights`.**
+
+# Optimization
+The `doOptimization` method has to be called to dispatch an optimization run. `doOptimization` itself is an interface method, that reads the value in `self.searchMethod` and dispatches the desired actual optimization method. 
+
+Currently only the an adapted hill climber method is implemented. Other methods should be considered while keeping in mind the significant run-time required per simulation (between 2 and 4 minutes per week of real-time at 1 Sample/second). 
+
+## Adaptive Hill Climber
