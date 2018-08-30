@@ -30,35 +30,35 @@ are discarded.
         
 ### `minESSP` Tag
 Lowest ESS power capacity to be considered. Units: kW. If 'active' is true, enforce this constraint. Default value is 0.
-** NOTE: the setting in this tag may be overridden by the selection in `optimizationEnvelopeEstimator`**
+**NOTE: the setting in this tag may be overridden by the selection in `optimizationEnvelopeEstimator`**
 
-** Default value:** 0
+**Default value:** 0
 
-** Default setting:** `active="True"`
+**Default setting:** `active="True"`
 
 ### `maxESSP` Tag 
 Highest ESS power capacity to be considered. Units: kW. If 'active' is true, enforce this constraint. Default value is 10000.
-** NOTE: the setting in this tag may be overridden by the selection in `optimizationEnvelopeEstimator`** 
+**NOTE: the setting in this tag may be overridden by the selection in `optimizationEnvelopeEstimator`** 
 
-** Default value:** 10000
+**Default value:** 10000
 
-** Default setting:** `active="True"`
+**Default setting:** `active="True"`
 
 ### `minESSE` Tag 
 Lowest ESS energy capacity to be considered. Units: kWh. If 'active' is true, enforce this constraint. Default value is 0.
-** NOTE: the setting in this tag may be overridden by the selection in `optimizationEnvelopeEstimator`**
+**NOTE: the setting in this tag may be overridden by the selection in `optimizationEnvelopeEstimator`**
 
-** Default value:** 0
+**Default value:** 0
 
-** Default setting:** `active="True"`
+**Default setting:** `active="True"`
 
 ### `maxESSE` Tag
 Highest ESS energy capacity to be considered. Units: kWh. If 'active' is true, enforce this constraint. Default value is 10000.
-** NOTE: the setting in this tag may be overridden by the selection in `optimizationEnvelopeEstimator`**
+**NOTE: the setting in this tag may be overridden by the selection in `optimizationEnvelopeEstimator`**
 
-** Default value:** 10000
+**Default value:** 10000
 
-** Default setting:** `active="True"`
+**Default setting:** `active="True"`
 
 ## `optimizationEnvelopeEstimator` Tag
 Configuration for [`getOptimizationBoundaries.py`](../wiki/getOptimizationBoundaries.py) interface. Based on the value given here the interface passes on to a specific boundary value estimation. Any new method to estimate boundaries needs to be registered with the `choices` attribute here. 
@@ -104,9 +104,9 @@ Choices of methods used to reduce the long time series, in order to reduce algor
         
 ## `optimizationMethod` Tag
 Selects from the available optimization algorithms.
-** NOTE: the only functioning algorithm at this time is the `hillClimber` choice.** 
+**NOTE: the only functioning algorithm at this time is the `hillClimber` choice.** 
 
-** Default value:** hillClimber
+**Default value:** hillClimber
 
 **Availble choices:** 
 
@@ -116,20 +116,20 @@ Selects from the available optimization algorithms.
 ### `hillClimberConfig` Tag
 Configuration parameters for the hillClimber algorithm. **Note: some configuration values are currently hardcoded, if these are desired to be configured they should be added here as child tags.**
 
-** `minRunNumber` Tag **
+**`minRunNumber` Tag **
 Minimum number of iterations to dispatch. Default value is 3.  
             
 **`maxRunNumber` Tag ** 
 Maximum number of iterations to dispatch. Default value is 50. ** Note that 50 iterations might create considerable amounts of data and may require significant (>days) compute time **.
 
 
-** `convergenceVariance` Tag **
+**`convergenceVariance` Tag **
 Fraction of variance from best so far considered convergent. Default value is 0.1. ** Note: this is not used currently. Convergence is only achieved if the exact best fitness value is found repeatedly.** 
 
-** `convergenceRepeatNum` Tag** 
+**`convergenceRepeatNum` Tag** 
 Number of consecutive repeats at convergence variance to terminate. Default value is 3. 
 
-** `dispatchFullRunAtConvergence` Tag** 
+**`dispatchFullRunAtConvergence` Tag** 
 If true, the best found configuration is dispatched for a full length simulation. Default value is False. ** Note: due to the total time requirement for dispatch of a full simulation, this is currently not implemented.** 
 
 ### `geneticAlgorithmConfig` Tag
