@@ -22,7 +22,7 @@ A container for various possible constraints on the optimization. Simulations fa
 are discarded. 
 
 ### `maxAnnualGenConfigChanges` Tag 
-** NOTE: this tag currently is not used in the optimization.
+**NOTE: this tag currently is not used in the optimization.**
 
 **Default value:** 2000
 
