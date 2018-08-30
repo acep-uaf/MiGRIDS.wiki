@@ -1,5 +1,20 @@
 optimize.py contains a single class called `optimize` which is used to generate an optimization object. The main methods of this class are described below. 
 
+Typically, the following lines of code are used to initiate, and execute the optimization, and retrieve results for further study. 
+
+```
+from GBSOptimizer.optimize import optimize
+
+# Create optimize object and initialize. 
+myOptimizationObject = optimize(<myOptimizationProjectName>, []) # empty second argument is place holder for later addition of other args
+
+# Execute optimization
+myOptimizationObject.doOptimization() 
+
+# Retrieve log of results. This can be analyzed to determine which iteration yielded the best result, and what the power and energy values for the EES were. 
+fitnessLog = myOptimizationLog.fl
+```
+
 # Initialization
 `__init__` is the constructor for the optimizer object and contains vital configuration and initial configurations tasks. An optimization object is created by calling `myOptimizationObject = optimize('myProjectName', inputArgs)`, where `myProjectName` has to be identical to the project folder name in the `GBSProjects` folder, and `inputArgs` is a spare input argument to pass additional information as needed. It currently is unused, other than that it's contents is written to the global variable `self.inputArgs` which can be passed on and then unravelled in interfacing methods. 
 
@@ -19,3 +34,4 @@ The `doOptimization` method has to be called to dispatch an optimization run. `d
 Currently only the an adapted hill climber method is implemented. Other methods should be considered while keeping in mind the significant run-time required per simulation (between 2 and 4 minutes per week of real-time at 1 Sample/second). 
 
 ## Adaptive Hill Climber
+The hill climbing algorithm uses the history of fitness values, i.e., the renewable power penetration or fuel utilization, of its iterations to determine the direction in which to search for the next pairing of energy and power capacities. It does this until either, it has not found a better pairing for a set number of iterations (`convergenceRepeatNum`) or until a maximum number of iterations (`maxIterNum`) is reached. The history of the iterations is written to the object-wide variable `fl` (for fitnessLog) that can be accessed by the code that created the optimize object. 
