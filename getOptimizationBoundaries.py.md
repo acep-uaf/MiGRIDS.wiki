@@ -1,6 +1,8 @@
 This method represents an interface for optimization boundary calculation. Connected methods are meant to narrow down the ranges of power and energy capacity of an energy storage system that should be considered during optimization in order to reduce compute time and help optimization algorithms to find physically realistic solutions. 
 
-The configuration of the actually connected calculation method should be declared in the pertinent [`optimizerConfig.xml`](../wiki/optimizerConfig.xml) file, in the tag `optimizationEnvelopeMethod`.
+The configuration of the actually connected calculation method should be declared in the pertinent [`optimizerConfig.xml`](../wiki/optimizerConfig.xml) file, in the tag `optimizationEnvelopeMethod`. 
+
+**Note:** new entries added to `optimizationEnvelopeMethod` and implemented as methods need to be registered in this interface to become available. 
 
 ## Method inputs
 * boundaryMethod: [String] the actual method to be used 
@@ -16,6 +18,9 @@ The configuration of the actually connected calculation method should be declare
 * maxESSPPa: [float] maximum ESS real power capacity, kW. 
 * minESSEPa: [float] minimum ESS energy capacity, kWh.
 * maxESSEPa: [float] maximum ESS energy capacity, kWh. 
+
+## Exception
+May terminate with UserWarning if input string `boundaryMethod` does not contain a valid entry. 
 
 The below flow diagram depicts how the interface works. 
 
