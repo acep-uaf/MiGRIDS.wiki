@@ -28,26 +28,18 @@ The `SystemsOperations` class is used to load the required files and run one sim
 
 **genDescriptor**: A list of [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for the respective generators listed in `genIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/gen1Descriptor.xml`. 
 
-**genDispatch**: Currently no inputs are accepted for this parameter. This is a placeholder for a future implementation. 
-
-
 **wtgIDS**: A list of wind turbine IDs, which should be integers.
 
-**wtgP**: list of wtg real power levels for respective wtg listed in genIDS
+**wtgStates**: A list of the initial wind turbine operating states 0 - off, 1 - starting, 2 - online.
 
-**wtgQ**: list of wtg reactive power levels for respective wtg listed in wtgIDS
+**wtgDescriptors**: A list of [wind turbine descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/wtgDescriptor.xml-:-Wind-Turbine-Generator) for the respective wind turbines listed in `wtgIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/wtg1Descriptor.xml`. 
 
-**wtgStates**: list of wind turbine operating states 0 - off, 1 - starting, 2 - online.
+**eesIDS**: A list of integers for identification of electrical energy storage units.
 
-**wtgDescriptor**: list of generator descriptor XML files for the respective generators listed in genIDS, this should be a string with a relative path and file name, e.g., /InputData/Components/wtg1Descriptor.xml
+**eesStates**: A list of the initial operating state, 0 - off, 1 - starting, 2 - online.
 
-**eesIDS**: list of integers for identification of Energy Storage units.
+**eesSOCs**: A list of initial states of charge of the electrical energy storage units.
 
-**eesSOC**: list of initial state of charge.
+**eesDescriptors**: A list of [electrical energy storage descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/eesDescriptor.xml-:-Electrical-Energy-Storage-System) for the respective electrical energy storage units listed in `eesIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/ees1Descriptor.xml`.
 
-**eesState**: list of the initial operating state, 0 - off, 1 - starting, 2 - online.
-
-**eesDescriptor**: list of relative path and file name of eesDescriptor-files used to populate static information.
-
-**eesDispatch**: If a user defines their own dispatch, it is the path and filename of the dispatch class used
-to dispatch the energy storage units. Otherwise, it is the name of the dispatch filename included in the software package. Options include: eesDispatch0. The class name in the file must be 'eesDispatch'
+**eesDispatch**: The path to the class that dispatches the electrical energy storage units in the grid. Options included in the software package include: [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch). A user can also write their own class. It needs to follow the instructions listed in [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch).
