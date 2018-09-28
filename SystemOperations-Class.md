@@ -43,3 +43,5 @@ The `SystemsOperations` class is used to load the required files and run one sim
 **eesDescriptors**: A list of [electrical energy storage descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/eesDescriptor.xml-:-Electrical-Energy-Storage-System) for the respective electrical energy storage units listed in `eesIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/ees1Descriptor.xml`.
 
 **eesDispatch**: The path to the class that dispatches the electrical energy storage units in the grid. Options included in the software package include: [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch). A user can also write their own class. It needs to follow the instructions listed in [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch).
+
+# Methods
