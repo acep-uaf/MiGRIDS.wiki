@@ -20,17 +20,18 @@ The `SystemsOperations` class is used to load the required files and run one sim
 
 **reDispatchFile**: The path to the class that dispatches the renewable energy in the grid. Options included in the software package include: [reDispatch0](https://github.com/acep-uaf/GBSTools/wiki/reDispatch0.py) and [reDispatch1](https://github.com/acep-uaf/GBSTools/wiki/reDispatch1.py). A user can also write their own class. It needs to follow the instructions listed in either [reDispatch0](https://github.com/acep-uaf/GBSTools/wiki/reDispatch0.py) or [reDispatch1](https://github.com/acep-uaf/GBSTools/wiki/reDispatch1.py). 
 
-**loadReactive**: the net cdf file with the reactive load time series
+**reDispatchInputsFile**: The path to the xml file that provides the inputs to the reDispatch. For the two dispatches provided in this software ([reDispatch0](https://github.com/acep-uaf/GBSTools/wiki/reDispatch0.py) and [reDispatch1](https://github.com/acep-uaf/GBSTools/wiki/reDispatch1.py)) the files [projectReDispatch0Inputs.xml](https://github.com/acep-uaf/GBSTools/wiki/projectReDispatch0Inputs.xml) and [projectReDispatch1Inputs.xml](https://github.com/acep-uaf/GBSTools/wiki/projectReDispatch1Inputs.xml) are provided in `GBSTool/GBSModel/Resources/Setup`. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameReDispatch0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `reDispatch` class, then they will need to create their own `projectReDispatchInput.xml` file as well. 
 
 **genIDS**: list of generator IDs, which should be integers
 
-**genP**: list of generator real power levels for respective generators listed in genIDS
+**genStates**: A list of the operating states of each generator at the start of the simulation, where `0` represents offline, `1` represents starting up and `2` represents running. Not having adequate capacity running at the start could cause an overloading situation on the generators. 
 
-**genQ**: list of generator reactive power levels for respective generators listed in genIDS
+**genDescriptor**: A list of [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for the respective generators listed in `genIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/gen1Descriptor.xml`. 
 
-**genDescriptor**: list of generator descriptor XML files for the respective generators listed in genIDS, this should be a string with a relative path and file name, e.g., /InputData/Components/gen1Descriptor.xml
+**genDispatch**: Currently no inputs are accepted for this parameter. This is a placeholder for a future implementation. 
 
-**wtgIDS**: list of wtg IDs, which should be integers
+
+**wtgIDS**: A list of wind turbine IDs, which should be integers.
 
 **wtgP**: list of wtg real power levels for respective wtg listed in genIDS
 
