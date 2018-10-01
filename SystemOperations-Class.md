@@ -45,4 +45,5 @@ The `SystemsOperations` class is used to load the required files and run one sim
 **eesDispatch**: The path to the class that dispatches the electrical energy storage units in the grid. Options included in the software package include: [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch). A user can also write their own class. It needs to follow the instructions listed in [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch).
 
 # Methods
-**runSimulation**: this is the only method that needs to be called by the user. STUB
+**runSimulation(self)**: This is the only method that needs to be called by the user. This will run the simulations and save the output files in the project directory. There are no inputs. 
+
