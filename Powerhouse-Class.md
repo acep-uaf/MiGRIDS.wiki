@@ -1,1 +1,17 @@
-Stub
+The Powerhouse class contains a group of [diesel generators](https://github.com/acep-uaf/GBSTools/wiki/Generator-Class) that operate together to supply a firm power source into the grid. They are dispatched each time step to supply the difference required between the different generating sources and the load. The generator scheduler is called to when there is either too much or too little generation capacity online compared to the load. The scheduler switches generators on and off-line. 
+
+Note that a future feature for this class is to make the generator dispatch and scheduler separate modules that allow different dispatch and schedule schemes. 
+
+# Input Variables
+**genIDS**: A list of generator IDs representing each [diesel generator](https://github.com/acep-uaf/GBSTools/wiki/Generator-Class) in the powerhouse. The IDs should be intergers. 
+
+**genStates**: A list of the operating states of each generator at the start of the simulation, where `0` represents offline, `1` represents starting up and `2` represents running. Not having adequate capacity running at the start could cause an overloading situation on the generators.
+
+**timeStep**: the time step the simlation is being run at, in seconds. 
+
+**genDescriptor**: A list of [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for the respective generators listed in `genIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/gen1Descriptor.xml`. 
+
+# Methods
+**combFuelCurves(self, genIDs)**: This combines the fuel curves for different combinations of generators. In other words, this is the effective fuel curve for when a particular group of generators are running online. `genIDs` are the IDs of the generators whose fuel curves are being combined. 
+
+**combMaxDiesCapCharge(self, genIDs)**: This combines the `maximum diesel capacity charging` of the diesel generators 
