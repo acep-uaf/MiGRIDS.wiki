@@ -47,3 +47,15 @@ The `SystemsOperations` class is used to load the required files and run one sim
 # Methods
 **runSimulation(self)**: This is the only method that needs to be called by the user. This will run the simulations and save the output files in the project directory. There are no inputs. 
 
+** dumpVariable(self,var,varName,snippetIdx)**: This dumps the specified variable into a pickle. This is used when a simulation is broken up and run in segments in order to reduce the memory required. `var` is the variable, `varName` is the name used in the pickle file name and `snippetIdx` identifies which simulation segment this variable was saved for. 
+
+**dumpAllVariables(self,snippetIdx,resultLenght)**: This dumps all simulation variables from a specific simulation segment into pickles. `snippetIdx` identifies which segment the variables come from and `resultLength` is used to initiate new data channels for the variables in the next simulation segment. 
+
+**stitchVariable(self, varName)**: This stitches together the pickled variable time series from the different simulation segments into one time series.
+
+** initDataChannels(self, varLength)**: This Initializes all data channels that are being tracked with a given length (`varLength`). This function is called by runSimulation() and by dumpAllTSVars().
+
+**runSimMainLoop(self)**: This is the main loop that is iterated through to run a simulation. It is called by `runSimulation`. 
+
+
+
