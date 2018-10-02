@@ -18,7 +18,9 @@ The Windfarm class contains WindTurbine objects that it dispatches based on powe
 **wtgDispatchInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/wtgDispatchInputs) that provides the inputs to the wtgDispatch. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameWtgDispatch0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `wtgDispatch` class, then they will need to create their own `projectWtgDispatchInput` xml file as well.
 
 **runTimeSteps**: The timesteps to run. This can be 'all', an integer that the simulation runs up till, a list
-        of two values of the start and stop indices, or a list of indices of length greater than 2 to use directly.
+        of two values of the start and stop indices, or a list of indices of length greater than 2 to use directly. Defualt is 'all'. 
 
 # Methods
-Stub
+**runWtgDispatch(self, newWtgP, newWtgQ, tIndex)**: This runs the [wind turbine dispatch](https://github.com/acep-uaf/GBSTools/wiki/wtgDispatch) and then checks the operating conditions of each wind turbine.
+
+**getWtgPAvail(self, idx)**: This updates the power available from each wind turbine based on the simulation time step. 
