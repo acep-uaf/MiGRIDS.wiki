@@ -54,7 +54,21 @@ The `SystemsOperations` class is used to load the required files and run one sim
 
 **eesDescriptors**: A list of [electrical energy storage descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/eesDescriptor.xml-:-Electrical-Energy-Storage-System) for the respective electrical energy storage units listed in `eesIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/ees1Descriptor.xml`.
 
-**eesDispatch**: The path to the class that dispatches the electrical energy storage units in the grid. Options included in the software package include: [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch). A user can also write their own class. It needs to follow the instructions listed in [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch).
+**eesDispatchFile**: The path to the class that dispatches the electrical energy storage units in the grid. Options included in the software package include: [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch). A user can also write their own class. It needs to follow the instructions listed in [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch).
+
+**eesDispatchInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/eesDispatchInputs) that provides the inputs to the eesDispatch. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameEesDispatch0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `eesDispatch` class, then they will need to create their own `projectEesDispatchInput` xml file as well.
+
+**tesIDS**: A list of integers for identification of thermal energy storage units.
+
+**tesStates**: A list of the initial operating state, 0 - off, 1 - starting, 2 - online.
+
+**tesTs**: A list of initial temperatures of the thermal energy storage units.
+
+**tesDescriptors**: A list of [thermal energy storage descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/tesDescriptor) for the respective thermal energy storage units listed in `tesIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/tes1Descriptor.xml`.
+
+**tesDispatchFile**: The path to the class that dispatches the thermal energy storage units in the grid. Options included in the software package include: [tesDispatch](https://github.com/acep-uaf/GBSTools/wiki/tesDispatch). A user can also write their own class. It needs to follow the instructions listed in the previous link. 
+
+**tesDispatchInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/tesDispatchInputs) that provides the inputs to the tesDispatch. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameTesDispatch0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `tesDispatch` class, then they will need to create their own `projectTesDispatchInput` xml file as well.
 
 # Methods
 **runSimulation(self)**: This is the only method that needs to be called by the user. This will run the simulations and save the output files in the project directory. There are no inputs. 
