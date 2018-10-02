@@ -3,7 +3,7 @@ The Windfarm class contains WindTurbine objects that it dispatches based on powe
 # Inputs
 **wtgIDS**: A list of wind turbine IDs, which should be integers.
 
-**wtgSpeedFiles**: A list of the netCDF files containing the wind speeds at each time step in the simulation. The length of these files must correspond with the length of the load time series file that is in input to the [Demand](https://github.com/acep-uaf/GBSTools/wiki/Demand-Class) class. 
+**wtgSpeedDir**: The directory (or list of directories the same length as `wtgIDS`) where the netCDF file containing the time series of wind speeds is located. 
 
 **wtgStates**: A list of the initial wind turbine operating states 0 - off, 1 - starting, 2 - online.
 
