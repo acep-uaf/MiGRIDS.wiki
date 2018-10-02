@@ -11,9 +11,9 @@ Note that a future feature for this class is to make the generator dispatch and 
 
 **genDescriptor**: A list of [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for the respective generators listed in `genIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/gen1Descriptor.xml`. 
 
-**genDispatchFile**:
+**genDispatchFile**:The path to the class that dispatches the generators energy in the powerhouse. Options included in the software package are listed [here](https://github.com/acep-uaf/GBSTools/wiki/genDispatch.py).  A user can also write their own class which needs to follow the rules listed in the previous link. 
 
-**genScheduleFile**:
+**genScheduleFile**: The path to the class that schedules the generators energy in the powerhouse. Options included in the software package are listed [here](https://github.com/acep-uaf/GBSTools/wiki/genSchedule).  A user can also write their own class which needs to follow the rules listed in the previous link. 
 
 **genDispatchInputsFile**:
 
