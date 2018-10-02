@@ -11,7 +11,17 @@ Note that a future feature for this class is to make the generator dispatch and 
 
 **genDescriptor**: A list of [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for the respective generators listed in `genIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/gen1Descriptor.xml`. 
 
+**genDispatchFile**:
+
+**genScheduleFile**:
+
+**genDispatchInputsFile**:
+
+**genScheduleInputsFile**: 
+
 # Methods
 **combFuelCurves(self, genIDs)**: This combines the fuel curves for different combinations of generators. In other words, this is the effective fuel curve for when a particular group of generators are running online. `genIDs` are the IDs of the generators whose fuel curves are being combined. 
 
-**combMaxDiesCapCharge(self, genIDs)**: This combines the `maximum diesel capacity charging` of the diesel generators 
+**combMaxDiesCapCharge(self, genIDs)**: This combines the `maximum diesel capacity charging` for different combinations of diesel generators. This sets the limit on how high the loading on the diesel generators can go in order to charge the energy storage system. See the [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for a more thorough description. 
+
+**runGenDispatch(self, newGenP, newGenQ)**: This runs the [generator dispatch](https://github.com/acep-uaf/GBSTools/wiki/genDispatch.py) and then checks the operating conditions of each generator. 
