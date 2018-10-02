@@ -3,7 +3,7 @@ The `SystemsOperations` class is used to load the required files and run one sim
 # Input Variables
 **timeStep:** the length of time steps the simulation is run at in seconds.
 
-**runTimeSteps**: the timesteps to run. This can be 'all', an interger that the simulation runs up till, a list
+**runTimeSteps**: the timesteps to run. This can be 'all', an integer that the simulation runs up till, a list
         of two values of the start and stop indices, or a list of indices of length greater than 2 to use directly.
 
 **loadRealFiles**: list of the paths to netCDF files that add up to the full real load
@@ -41,6 +41,8 @@ The `SystemsOperations` class is used to load the required files and run one sim
 **wtgStates**: A list of the initial wind turbine operating states 0 - off, 1 - starting, 2 - online.
 
 **wtgDescriptors**: A list of [wind turbine descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/wtgDescriptor.xml-:-Wind-Turbine-Generator) for the respective wind turbines listed in `wtgIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/wtg1Descriptor.xml`. 
+
+**wtgSpeedFiles**: A list of the netCDF files containing the wind speeds at each time step in the simulation. The length of these files must correspond with the length of the load time series file that is in input to the [Demand](https://github.com/acep-uaf/GBSTools/wiki/Demand-Class) class. 
 
 **wtgDispatchFile**: The path to the class that dispatches the wind turbines in the wind farm. Options included in the software package are listed [here](https://github.com/acep-uaf/GBSTools/wiki/wtgDispatch).  A user can also write their own class which needs to follow the rules listed in the previous link.
 
