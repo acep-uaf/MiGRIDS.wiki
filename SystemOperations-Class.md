@@ -26,13 +26,25 @@ The `SystemsOperations` class is used to load the required files and run one sim
 
 **genStates**: A list of the operating states of each generator at the start of the simulation, where `0` represents offline, `1` represents starting up and `2` represents running. Not having adequate capacity running at the start could cause an overloading situation on the generators. 
 
-**genDescriptor**: A list of [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for the respective generators listed in `genIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/gen1Descriptor.xml`. 
+**genDescriptors**: A list of [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for the respective generators listed in `genIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/gen1Descriptor.xml`. 
+
+**genDispatchFile**:The path to the class that dispatches the generators energy in the powerhouse. Options included in the software package are listed [here](https://github.com/acep-uaf/GBSTools/wiki/genDispatch).  A user can also write their own class which needs to follow the rules listed in the previous link. 
+
+**genScheduleFile**: The path to the class that schedules the generators energy in the powerhouse. Options included in the software package are listed [here](https://github.com/acep-uaf/GBSTools/wiki/genSchedule).  A user can also write their own class which needs to follow the rules listed in the previous link. 
+
+**genDispatchInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/projectGenDispatchInputs) that provides the inputs to the genDispatch. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameGenDispatch0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `genDispatch` class, then they will need to create their own `projectGenDispatchInput` xml file as well.
+
+**genScheduleInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/projectGenScheduleInputs) that provides the inputs to the genSchedule. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameGenSchedule0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `genSchedule` class, then they will need to create their own `projectGenScheduleInput` xml file as well.
 
 **wtgIDS**: A list of wind turbine IDs, which should be integers.
 
 **wtgStates**: A list of the initial wind turbine operating states 0 - off, 1 - starting, 2 - online.
 
 **wtgDescriptors**: A list of [wind turbine descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/wtgDescriptor.xml-:-Wind-Turbine-Generator) for the respective wind turbines listed in `wtgIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/wtg1Descriptor.xml`. 
+
+**wtgDispatchFile**: The path to the class that dispatches the wind turbines in the wind farm. Options included in the software package are listed [here](https://github.com/acep-uaf/GBSTools/wiki/wtgDispatch).  A user can also write their own class which needs to follow the rules listed in the previous link.
+
+**wtgDispatchInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/wtgDispatchInputs) that provides the inputs to the wtgDispatch. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameWtgDispatch0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `wtgDispatch` class, then they will need to create their own `projectWtgDispatchInput` xml file as well.
 
 **eesIDS**: A list of integers for identification of electrical energy storage units.
 
