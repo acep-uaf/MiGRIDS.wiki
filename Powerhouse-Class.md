@@ -11,13 +11,13 @@ Note that a future feature for this class is to make the generator dispatch and 
 
 **genDescriptor**: A list of [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for the respective generators listed in `genIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/gen1Descriptor.xml`. 
 
-**genDispatchFile**:The path to the class that dispatches the generators energy in the powerhouse. Options included in the software package are listed [here](https://github.com/acep-uaf/GBSTools/wiki/genDispatch.py).  A user can also write their own class which needs to follow the rules listed in the previous link. 
+**genDispatchFile**:The path to the class that dispatches the generators energy in the powerhouse. Options included in the software package are listed [here](https://github.com/acep-uaf/GBSTools/wiki/genDispatch).  A user can also write their own class which needs to follow the rules listed in the previous link. 
 
 **genScheduleFile**: The path to the class that schedules the generators energy in the powerhouse. Options included in the software package are listed [here](https://github.com/acep-uaf/GBSTools/wiki/genSchedule).  A user can also write their own class which needs to follow the rules listed in the previous link. 
 
-**genDispatchInputsFile**:
+**genDispatchInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/projectGenDispatchInputs) that provides the inputs to the genDispatch. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameGenDispatch0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `genDispatch` class, then they will need to create their own `projectGenDispatchInput` xml file as well.
 
-**genScheduleInputsFile**: 
+**genScheduleInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/projectGenScheduleInputs) that provides the inputs to the genSchedule. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameGenSchedule0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `genSchedule` class, then they will need to create their own `projectGenScheduleInput` xml file as well.
 
 # Methods
 **combFuelCurves(self, genIDs)**: This combines the fuel curves for different combinations of generators. In other words, this is the effective fuel curve for when a particular group of generators are running online. `genIDs` are the IDs of the generators whose fuel curves are being combined. 
@@ -25,3 +25,17 @@ Note that a future feature for this class is to make the generator dispatch and 
 **combMaxDiesCapCharge(self, genIDs)**: This combines the `maximum diesel capacity charging` for different combinations of diesel generators. This sets the limit on how high the loading on the diesel generators can go in order to charge the energy storage system. See the [generator descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) for a more thorough description. 
 
 **runGenDispatch(self, newGenP, newGenQ)**: This runs the [generator dispatch](https://github.com/acep-uaf/GBSTools/wiki/genDispatch.py) and then checks the operating conditions of each generator. 
+
+**runGenSchedule(self, futureLoad, futureRE, scheduledSRCSwitch, scheduledSRCStay, powerAvailToSwitch, powerAvailToStay,underSRC)**: This runs the [generator schedule](https://github.com/acep-uaf/GBSTools/wiki/genSchedule). 
+
+**switchGenComb(self,GenSwOn, GenSwOff)**: Switches generators on and offline. `GenSwOn` and `GenSwOff` are the IDs of the generators to switch on and offline. 
+
+**startGenComb(self, GenSwOn)**: This starts warming up diesel generators so that they can be brought online. 
+
+**isfloat(self,x)**: Checks if `x` can be converted to float. 
+
+**isint(self,x)**: Checks if `x` can be converted to int. 
+
+**isbool(self,x)**: Checks if `x` can be converted to bool. 
+
+**returnObjectValue(self, obj)**: returns the value of an object, either as an int, float, bool or string, depending on what it can be converted to. 
