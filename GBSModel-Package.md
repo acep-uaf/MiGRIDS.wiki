@@ -9,7 +9,8 @@ During a time-step in the TSEMB the system calculates the energy balance, then c
 A detailed list of operating conditions and triggers is compiled in [this Wiki-page](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package-Triggers/)
 
 * [Control Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-Package)
-
+* [Components Package)(https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Components-Package)
+* [Operational Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Operational-Package)
 
 The core of the GBSModel Package is a hierarchy of classes which define the power system and control its operation:
 * [SystemOperations Class](https://github.com/mmuellerstoffels/GBSTools/wiki/SystemOperations-Class)
