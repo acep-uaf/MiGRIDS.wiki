@@ -6,7 +6,7 @@ bulleted list for major packages; + for first level subpackages; * for second le
 - [**GBSModel Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package)
 +[Resources](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resources-Package)
 *[Components](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resource-Components-Package)
-*[Controllers](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Resource-Controllers-Package)
+*[Setup](https://github.com/acep-uaf/GBSTools/wiki/Setup)
 - [**GBSAnalyzer Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-Package)
 +[CurveAssemblers](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-CurveAssemblers-Package)
 +[UnitConverters](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-UnitConverters-Package)
