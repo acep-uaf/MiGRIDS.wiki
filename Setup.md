@@ -1,5 +1,5 @@
 # Introduction
-Multiple XML files are located in the `projectName/InputData/Setup` directory of a project that determine which modules are run in the simulations and their input configuration values. 
+Multiple XML files are located in the `projectName/InputData/Setup` directory of a project that determine which components and control modules are run in the simulations as well as their input configuration values. 
 
 ![A diagram showing the relationship between setup xml files.](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/Resources/documentationImages/Setup_xml_files.png)
 
