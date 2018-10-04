@@ -73,6 +73,9 @@ Run `getRunMetaData` to get a performance summary for the simulation run. This s
 ## Back to Controller/GBSOptimizer 
 The controller or optimizer should then decide which changes to make, create a new set directory with those changes, and repeat. 
 
+# Directory structure
+
+![Directory layout of a project. ](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/Resources/documentationImages/project_folder_structure.png)
 
 
 
