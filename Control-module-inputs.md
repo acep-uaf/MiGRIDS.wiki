@@ -1,7 +1,7 @@
 # Introduction
-Control module input xml files are used to pass parameters to the control modules being run in a simulation. For example, parameters in `projectNameSetxGenDispatch0Inputs.xml` would be passed to the module `genDispatch0` (in `genDispatch0.py`) assuming that the [projectNameSetxSetup.xml](https://github.com/acep-uaf/GBSTools/wiki/projectSetup-XML) indicated that `genDispatch0` was to be used instead of another generator dispatch such as `genDispatch1`, where `projectName` and `x` are the project name and set identifier respectively. 
+Control module input xml files are used to pass parameters to the control modules being run in a simulation. For example, parameters in `projectNameSetxGenDispatch0Inputs.xml` would be passed to the module `genDispatch0` (in `genDispatch0.py`) assuming that the [projectNameSetxSetup.xml](https://github.com/acep-uaf/GBSTools/wiki/projectSetup-XML) indicated that `genDispatch0` was to be used instead of another generator dispatch such as `genDispatch1`, and where `projectName` and `x` are the project name and set identifier respectively. 
 
-Each control module
+Each control module has 
 
 Control module input files included are: 
 * [projectGenDispatchInputs.xml](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Setup-projectGenDispatchInputs)
