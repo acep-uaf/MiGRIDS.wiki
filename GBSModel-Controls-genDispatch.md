@@ -18,4 +18,4 @@ Input variables depend on which `genDispatch` module is being used. The input va
 
 # Modules
 The `genDispatch` modules included in this software include: 
-* [genDispatch0](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-eesDispatch0): proportional dispatch
+* [genDispatch0](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-genDispatch0): proportional dispatch
