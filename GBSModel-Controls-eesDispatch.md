@@ -22,4 +22,5 @@ Input variables depend on which `eesDispatch` module is being used. The input va
 
 # Modules
 The `eesDispatch` modules included in this software include: 
-* 
+* [eesDispatch0](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-eesDispatch0)
+* [eesDispatch1](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-eesDispatch1)
