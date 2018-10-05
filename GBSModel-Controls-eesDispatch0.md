@@ -1,0 +1,2 @@
+# Introduction
+[eesDispatch0](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Controls/eesDispatch0.py) proportionally charges and discharges [EES](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorage-Class) based on the maximum power they are able to be charged or discharged by at that simulation step. This is calculated by each `EES` and takes into account their state of charge. 
