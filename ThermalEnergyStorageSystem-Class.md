@@ -1,25 +1,23 @@
-This describes a system of one or more [electrical energy storage units](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorage-Class). 
+This thermal energy storage system (`tess`) class describes a system of one or more [thermal energy storage units]https://github.com/acep-uaf/GBSTools/wiki/ThermalEnergyStorage-Class) (`tes`). 
 
 # Input Variables
-**eesIDS**: A list of integers for identification of electrical energy storage units.
+**tesIDS**: A list of integers for identification of the `tes` that make up this `tess`.
 
-**eesSOCs**: A list of initial states of charge of the electrical energy storage units.
+**tesT**: A list of initial temperaturs in Kelvin of the `tes` units.
 
-**eesStates**: A list of the initial operating state, 0 - off, 1 - starting, 2 - online.
+**tesStates**: An integer list of the initial operating states, 0 - off, 1 - starting, 2 - online.
 
 **timeStep**: The length of the simulation steps in seconds. 
 
-**eesDescriptors**: A list of [electrical energy storage descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/eesDescriptor.xml-:-Electrical-Energy-Storage-System) for the respective electrical energy storage units listed in `eesIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/ees1Descriptor.xml`.
+**tesDescriptors**: A list of [thermal energy storage descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/tesDescriptor.xml-:-Thermal-Energy-Storage-System) for the respective `tes` units listed in `tesIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/tes1Descriptor.xml`.
 
-**eesDispatchFile**: The path to the class that dispatches the electrical energy storage units in the grid. Options included in the software package are listed in [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch). A user can also write their own class. It needs to follow the instructions listed in [eesDispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch).
+**tesDispatchFile**: The path to the class that dispatches the thermal energy storage units in the grid. Options included in the software package are listed in [tesDispatch](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-tesDispatch). A user can also write their own class. It needs to follow the instructions listed in [tesDispatch](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-tesDispatch).
 
-**eesDispatchInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/eesDispatchInputs) that provides the inputs to the eesDispatch. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. The file name will change to `projectNameEesDispatch0.py`, for example, where `projectName` is the name of the project.  If the user writes their own `eesDispatch` class, then they will need to create their own `projectEesDispatchInput` xml file as well.
-
-**timeSeriesLength**: the number of steps in the simulation. 
+**tesDispatchInputsFile**: The path to the [xml file](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Setup-projectTesDispatchInputs) that provides the inputs to the `tesDispatch`. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. If `tesDispatch0` is used, the file name will change to `projectNameTesDispatch0Inputs.py`, for example, where `projectName` is the name of the project.  If the user writes their own `tesDispatch` class, then they will need to create their own `projectTesDispatchInput` xml file as well.
 
 # Methods
-**runEesDispatch(self, newP, newQ, newSRC, tIndex)**: This runs the [electrical energy storage Dispatch](https://github.com/acep-uaf/GBSTools/wiki/eesDispatch) and then checks the operating conditions of each electrical energy storage unit. 
+**runTesDispatch(self, newP)**: This runs the [thermal energy storage Dispatch](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-tesDispatch) and then checks the operating conditions of each `tes` unit. 
 
-**updateEesPScheduleMax(self)**: This updates maximum power that each electrical energy storage unit is able to provide (for one time step). 
+**checkOperatingConditions(self)**: This checks if the `tes` is operating outside of its rated bounds. 
 
 
