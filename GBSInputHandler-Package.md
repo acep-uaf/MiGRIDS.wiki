@@ -1,13 +1,182 @@
 # Introduction
-The input handler takes data files from the user, parses them according to input specifications and saves standard netCDF files with the data. The input data needs to be linked to componentDescriptor files. 
+The input handler takes data files from the user, parses them according to input specifications and saves standard netCDF files with the data. The input data needs to be linked to component Descriptor files. 
 
 Figure 1 shows the general flow of the input handler. 
 
 ![Figure 1: Input Handler flow diagram. ](https://github.com/mmuellerstoffels/GBSTools/blob/master/GBSTool/Resources/documentationImages/GBS%20InputHandler.png)
-
 # Functions 
 
+### Outputs
+
+Dictionary : a dictionary with the new records added.
+
+## `buildComponentDescriptor`
+
+### Description
+
+   Builds component xml files for the specified components and saves 
+    them in the specified directory.
+### Inputs
+
+    componentNames is a list of all components to be included in the simulation
+    saveDir is where the generated component descriptor files will be saved
+
+### Outputs
+xml files.
+
+## `buildProjectSetup`
+
+### Description
+
+This builds a project setup xml file
+### Inputs    
+    `componentNames` [ListOfString] is a list of all components to be included in the simulation
+    `saveDir` [string] is where the generated setup file will be saved'''
+### Outputs
+    xml files
+
+## `createComponentDescriptor`
+
+
+### Description
+
+Build an empty descriptor file for a single component.
+ Fill the descriptor file if a soup object is provided, otherwise use defaults.
+
+### Inputs
+    `component` [String] name of the component
+    `saveDir`[String] directory to save the xml to
+    `soup`[BeautifulSoup] if provided, soup tag values will deterimin xml values
+### Outputs
+
+    [String] the name of the xml file created.
+
+
+## `dataframe2netcdf` 
+
+### Description
+
+This function converts the dataframe to a netCDF format, including meta data from the componentDescriptor files. 
+
+### Inputs
+
+`df`: Is the data frame to be converted to netCDF. The index must be a datetime index.
+
+'components': a list of Component objects
+
+`saveLocation`: Where to save the netCDF files. If this is left empty, the user will be prompted to select a location. 
+
+## `fillProjectData`
+--------------------------------------
+
+### Description
+
+Calls function to create project data files depending on what parameters are provided
+Does not interact directly with User Interface but takes object containing relevent information passed
+from user interface through controller.If setupInfo is none then csv files are assumed.
+### Inputs
+    `projectDir` [string] the directory that project data is saved in
+    `setupInfo` [ModelSetupInformation] a model of setup information collected from the user interface.
+
+### Outputs
+    None
+
+## `fillProjectDataFromCSV`
+
+### Description
+
+Fills in information about the project into the descriptor and setup xml files.
+
+### Inputs
+    `projectDir` [String] the directory containing information needed to generate the project xml files
+
+### Outputs
+
+xml files.
+
+
+## `fillProjectDataFromUI`
+
+
+### Description
+
+Fills project xml files from a model object provided from the user interface.
+Assumes the project has already been initialized throught the UI and empty setup and component xml files exist.
+
+### Inputs
+    `setupInfo` [ModelSetupInformation] contains setup information attributes.
+
+### Outputs
+
+xml files.
+
+## `findDataDateLimits`
+
+
+### Description
+
+Reads the runTimeSteps value in the setup xml and returns the value string
+
+### Inputs
+    `setupXML` the path to the project setup xml file.
+
+### Outputs
+
+    [string] string value of multiple space sepearted dates
+
+## `fixBadData`
+
+### Description
+
+This function replaces data that is considered erroneous based on comparison with the component parameters specified in the xml component Descriptor files. Values that are beyond the limits specified for a component are replaced using linear interpolation of the nearest surrounding values. Blocks of data that have repeated values are replaced with blocks of data having a similar distribution based on a Two-sample Kolmogorov-Smirnov test of the surrounding data and subsets of these data at a prior sampling time. If no similar distributions are found linear interpolation is used to replace blocks of repeated values that have fewer than 20 missing values.  
+
+### Inputs
+`df`: A pandas dataframe with the data read from the input files sorted in chronological order.
+
+`setupDir`: Path to set up directory with setup.xml.
+
+`listOfComponents`: A list of Components in the dataframe.
+
+`runTimeSteps`: the unit to up or down sample the data into.
+
+### Output
+
+## `fixDataInterval`
+
+### Description
+
+This function upsamples or downsamples the data to the desired measurement frequency. Values between sampling events will be replaced using linear interpolation. Large blocks of missing data generated through upsampling are filled with subsets of data from elsewhere in the dataset. 
+
+### Inputs
+'data' A DataClass object with dataframe of clean data in which datetime is the row index and all other columns will be up or downsampled.
+
+'interval' A string specifying the desired sampling interval following pandas time interval specifications. Interval is a string with time units. (i.e. '30s' for 30 seconds, '1T' for 1 minute)
+
+### Output
+'data' A DataClass object in which the cleaned dataframe is now either upsampled or downsampled based on the specified input time interval and original sampling interval.
+
+
+## fixDataIntervalTransitionMatrix 
+
+Not currently implemented.
+
+
+## `getSetupInformation`
+
+### Description
+
+Modifies the ModelSetupInformation object based on tags in the setup xml
+
+### Inputs
+    `setupXML` [String] path to a setup xml file
+    `setupInfo` [ModelSetupInformation] model to be updated
+
+### Outputs
+Modeifies an exiting xml file.
+
+
 ## `getUnits` 
+
 ### Description
 
 `getUnits` reads information about the input time series data from the projectSetup.xml file. 
@@ -17,7 +186,6 @@ Figure 1 shows the general flow of the input handler.
 `projectName`: is used to get the name of the setup file, which is `fileName = projectName + 'Setup.xml'`
 
 `projectDir`: is the location where the setup file is located
-
 ### Outputs
 
 `headerNames`: the header names of columns in the input time series data files. Only the columns to be used by the model are named. 
@@ -29,6 +197,117 @@ Figure 1 shows the general flow of the input handler.
 `componentNames`: the names of the components, using the naming convention listed in the 'netCDF Naming Conventions.pdf' file located in `GBSTool\Resources\Conventions`. For example `gen1` is used for the first diesel generator.
 
 `newHeaderNames`: combines the `componentNames` and componentAttributes` into a unique name for that channel. For example, `gen1P`. 
+
+
+## `initiateProject`
+
+### Description
+
+Calls buildProjectSetup to generate a project directory.
+### Inputs
+    `projectName` [String] the name of the project.
+    `componentNames` [String] the names of components (space delimited)
+    `componentDir` [String] the pathto the project directory.
+    `setupDir` [String] the setufile path.
+### Outputs
+None
+
+
+## `isInline`
+
+### Description
+
+checkDataGaps looks for gaps in the timestamp index that is greater than the median sampling interval new records will have NA for values.
+
+### Inputs
+    `s` [pandas.Series] the series to evalutate
+
+### Outputs
+    [pandas.Series] series with gaps filled with NA
+
+
+## `makeSoup`
+
+
+### Description
+
+makes either a blank template soup or filled soup from existing component descriptor file
+assumes the component type is the first three characters of the component string.
+
+### Inputs
+    `component` [String] the name of a component.
+  `saveDir` [String] the directory  to save to.
+
+### Outputs
+     BeautifulSoup object based on specified component descriptor file.
+
+## `mergeInputs` 
+
+
+### Description
+
+reads input files and merges them into a single dataframe
+
+### Inputs
+    `inputDictionary` a dictionary of input informatino pertaining to a set of files that will be imported. Input dictionary must contain a fileLocation attribute, fileType, headerNames, newHeaderNames, componentUnits,
+### Outputs
+    pandas.DataFrame a dataframe of resulting imports.
+    List of components in the resulting dataframe.
+
+## `processInputDataFrame`
+
+### Description
+
+makes sure dataframes to be merged have the same input types.
+
+### Inputs
+    `inputDict` [Dictionary] consting of date and time column names and formats
+
+### Outputs
+    pandas.Dataframe: a formatted dataframe
+
+## `readAllAvecTimeSeries`
+
+### Description
+
+Cycles through a list of files in the AVEC format and imports them into a single dataframe.: 
+
+
+### Inputs
+
+    `inputDict` [Dictionary] with attribute of fileName and attributes needed in readAvecCSV (see below).
+### Outputs
+    pandas.DataFrame with data from all input files.
+## `badDictAdd` 
+
+### Description
+
+Adds record information to a dictionary of bad record information
+
+### Inputs
+ 
+    `component` string indicating what component the bad data value is associated with.
+
+    `currentDict` the dictionary to add the new information to.
+
+    `msg` a string message associated with why the record is being added.
+
+    `loi` a list of indexes being added to the dictionary.
+
+
+## `readAvecCsv` 
+
+### Description
+
+Reads a single csv file formatted in the AVEC style
+
+### Inputs
+
+    `inputDict`[Dictionary] with attributes: fileName,fileLocation,columnNames,useNames,componentUnits, dateColumnName, dateColumnFormat, timeColumnName, dst
+
+### Outputs
+
+    pandas.DataFrame of the csv data.
 
 ## `readDataFile` 
 ### Description
@@ -59,87 +338,55 @@ Figure 1 shows the general flow of the input handler.
 
 `listOfComponents` : A list of Components including names, units, attribute, scale and offset.
 
-    'Component': A class that bundles component attributes into a single object and provides methods for scaling a dataframe to match the components scale and conversion to a dictionary for passing to dataframe2netCDF function.
-
-        units: A list of the updated units for each column of the data frame. 
-
-        scale: A list of the scaling used for each column of the data frame. The column values are multiplied by the scale to get the true values. For example, with a scale of 0.001, the column would have to be multiplied by 0.001 to get the true values. 
-
-        offset: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
-        scaleData: A method to scale values in a dataframe to each components scale and offset specification
-     
-        toDictionary: Collects all components into a dictionary.
-    
-
-## `fixBadData`
+## `readWindData`
 
 ### Description
 
-This function replaces data that is considered erroneous based on comparison with the component parameters specified in the xml component Descriptor files. Values that are beyond the limits specified for a component are replaced using linear interpolation of the nearest surrounding values. Blocks of data that have repeated values are replaced with blocks of data having a similar distribution based on a Two-sample Kolmogorov-Smirnov test of the surrounding data and subsets of these data at a prior sampling time. If no similar distributions are found linear interpolation is used to replace blocks of repeated values that have fewer than 20 missing values.  
+Imports all MET data files in a folder and converts parameters to a dataframe.
+### Inputs
+   `InputDict` [Dictionary] a dictionary containing file location, datetime and channel information.
+### Outputs
+    [Dictionary] a dictionary of files that were read.
+  [pandas.DataFrame] the resulting dataframe of values is returned.
+
+## `writeXmlTag` 
+
+### Description
+
+Writes a value to a specified tag and attribute within an xml file.
 
 ### Inputs
-`df`: A pandas dataframe with the data read from the input files sorted in chronological order.
+    `fileName`[String] name of the xml to write
+    `tag` [String] tag to write
+    `attr` [String] attribute to write
+    `value` [String] value to write
+    `fileDir` [String] path to xml file
 
-`setupDir`: Path to set up directory with setup.xml.
+### Outputs
+    None
 
-`listOfComponents`: A list of Components in the dataframe.
+# Classes
 
-### Output
-`data`: A DataClass object consisting of a dataframe of fixed data. The DataClass object has original raw timeseries data, fixed data, a dictionary of baddata, list of power components and methods for viewing and archiving data. The DataClass includes:
-
+  ##  'Component':
+### Description A class that bundles component attributes into a single object and provides methods for scaling a dataframe to match the components scale and conversion to a dictionary for passing to dataframe2netCDF function.
+#### attributes
+        units: A list of the updated units for each column of the data frame. 
+        scale: A list of the scaling used for each column of the data frame. The column values are multiplied by the scale to get the true values. For example, with a scale of 0.001, the column would have to be multiplied by 0.001 to get the true values. 
+        offset: A list of the offsets used for each column. The offset is added to the column values to get the true values. 
+        scaleData: A method to scale values in a dataframe to each components scale and offset specification
+ #### methods    
+        toDictionary: Collects all component attributes into a dictionary.
+## `DataClass`
+### Description
+The DataClass object has original raw timeseries data, fixed data, a dictionary of baddata, list of each type of components [load, environemnt, power] and methods for viewing, manipulating and archiving data. 
+#### Attributes
     raw : The original input timeseries dataframe
 
-    fixed: A cleaned version of the timeseries dataframe in which gaps in data collection or invalid values have been replaced.
+    fixed: A list of pandas.DataFrames consisting of cleaned versions of the timeseries dataframe in which gaps in data collection or invalid values have been replaced. The original dataframe gets split into multiple dataframes where ever data gaps could not be replaced. 
 
     baddata: A dictionary of bad records consisting of the reason the record was invalid and a list of time indices of the invalid records for each type of bad record.
      
     powerComponents: A list of the components producing kw's. The sum output of these components is used to evaluate the total power output of the system.
-
-`baddata.log`: a log file of data that has been replaced.
-
-## `fixDataInterval`
-
-### Description
-
-This function upsamples or downsamples the data to the desired measurement frequency. Values between sampling events will be replaced using linear interpolation. Large blocks of missing data generated through upsampling are filled with subsets of data from elsewhere in the dataset. 
-
-### Inputs
-'data' A DataClass object with dataframe of clean data in which datetime is the row index and all other columns will be up or downsampled.
-
-'interval' A string specifying the desired sampling interval following pandas time interval specifications. Interval is a string with time units. (i.e. '30s' for 30 seconds, '1T' for 1 minute)
-
-### Output
-'data' A DataClass object in which the cleaned dataframe is now either upsampled or downsampled based on the specified input time interval and original sampling interval.
-
-## `dataframe2netcdf` 
-
-### Description
-
-This function converts the dataframe to a netCDF format, including meta data from the componentDescriptor files. 
-
-### Inputs
-
-`df`: Is the data frame to be converted to netCDF. The first channel must be the timestamps. Timestamps must be in Unix time. 
-
-'componentDictionary': A dictionary of component attributes. Consisting of:
-    `units`: Is a list of the units for each channel of the dataframe except for the timestamps. 
-
-    `scale`: Is a list of the scaling used on each channel, other than the timestamps. 
-
-    `offset`: Is a list of the offsets used on each channel, other than the timestamps. 
-
-`varnames`: If different names for the netCDF files are desired, this is a list of those names. 
-
-`saveLocation`: Where to save the netCDF files. If this is left empty, the user will be prompted to select a location. 
-# Classes
-## `Component`
-A class with access to the generic characteristics of a component.
-## `DataClass`
-A class with access to both raw and fixed dataframes as well as methods for fixing and preserving data.
-
-### Attributes
-`raw` : pandas.DataFrame of imported data without any corrections.
-`fixed` : list of pandas.DataFrame generated through fixing raw dataframe. Gaps and inline data within each dataframe has been removed. Separate dataframes are generated when large chunks of data cannot be fixed.
 
 ### methods
 `summarize`
@@ -189,7 +436,6 @@ Identifies which columns in a dataframe are generator columns based on the colum
     componentList: a list of names of components to evaluate.
 #### Outputs
     List: Returns a list of component names.
-
 # Interfaces
 
 ### `inputDataInformationInterface.xml` : input data information
