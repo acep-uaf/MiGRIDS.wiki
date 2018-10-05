@@ -1,6 +1,5 @@
 # Introduction
 The GBSModel.Components Package contains a hierarchy of classes which define different grid components:
-* [SystemOperations Class](https://github.com/mmuellerstoffels/GBSTools/wiki/SystemOperations-Class)
 * [Powerhouse Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Powerhouse-Class)
 * [Generator Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Generator-Class)
 * [Windfarm Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Windfarm-Class)
