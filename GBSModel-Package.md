@@ -8,20 +8,9 @@ During a time-step in the TSEMB the system calculates the energy balance, then c
 
 A detailed list of operating conditions and triggers is compiled in [this Wiki-page](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package-Triggers/)
 
+The GBSModel packages is broken into several subpackages:
 * [Control Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-Package)
-* [Components Package)(https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Components-Package)
+* [Components Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Components-Package)
 * [Operational Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Operational-Package)
+* [Resources Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Package)
 
-The core of the GBSModel Package is a hierarchy of classes which define the power system and control its operation:
-* [SystemOperations Class](https://github.com/mmuellerstoffels/GBSTools/wiki/SystemOperations-Class)
-* [Powerhouse Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Powerhouse-Class)
-* [Generator Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Generator-Class)
-* [Windfarm Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Windfarm-Class)
-* [WindTurbine Class](https://github.com/mmuellerstoffels/GBSTools/wiki/WindTurbine-Class)
-* [Solarfarm Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Solarfarm-Class)
-* [PvSystem Class](https://github.com/mmuellerstoffels/GBSTools/wiki/PvSystem-Class)
-* [ElectricalEnergyStorageSystem Class](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorageSystem-Class)
-* [ElectricalEnergyStorage Class](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorage-Class)
-* [ThermalEnergyStorageSystem Class](https://github.com/acep-uaf/GBSTools/wiki/ThermalEnergyStorageSystem-Class)
-* [ThermalEnergyStorage Class](https://github.com/acep-uaf/GBSTools/wiki/ThermalEnergyStorage-Class)
-* [Demand Class](https://github.com/mmuellerstoffels/GBSTools/wiki/Demand-Class)
