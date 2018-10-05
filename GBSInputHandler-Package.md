@@ -131,6 +131,64 @@ This function converts the dataframe to a netCDF format, including meta data fro
 `varnames`: If different names for the netCDF files are desired, this is a list of those names. 
 
 `saveLocation`: Where to save the netCDF files. If this is left empty, the user will be prompted to select a location. 
+# Classes
+## `Component`
+A class with access to the generic characteristics of a component.
+## `DataClass`
+A class with access to both raw and fixed dataframes as well as methods for fixing and preserving data.
+
+### Attributes
+`raw` : pandas.DataFrame of imported data without any corrections.
+`fixed` : list of pandas.DataFrame generated through fixing raw dataframe. Gaps and inline data within each dataframe has been removed. Separate dataframes are generated when large chunks of data cannot be fixed.
+
+### methods
+`summarize`
+prints basic statistics describing raw and fixed data
+
+`fixGen` 
+replaces missing generator data.
+#### Inputs
+    componentList: list of strings identifying which components are being used. 
+
+`visualize` 
+
+Generates a plot of raw versus fixed data total combined power for all power components
+
+`preserve`
+
+Creates a pickle object of the current state of the DataClass
+
+'totalPower`
+
+Sums all power components into a column named 'total_p'
+
+`removeAnomolies`
+
+Removes outlier data based on a specified acceptable standard deviation.
+
+### Inputs
+    stdnum: integer specifying the acceptable number of standard deviations
+
+`fixOfflineData`
+
+Identifies when data collection was offline and replaces missing/bad values with data from another time period. If there is more than one year of data in the dateframe, data from time period in previous or following years will be prioritized as replacement values. If there is only a single year of data, only time periods up to 2 weeks can be replaced.
+
+### Inputs
+    columnsToReplace: a list of columns that will receive replacement values.
+    groupingColumn: group ids for all groups of missing/bad records.
+#### Outputs
+     pandas.DataFrame with bad values replaced.
+
+`truncateData` 
+Reduces the dataframes in 'fixed' data to be within a specified time period based on runTimeSteps attribute specified in the setup.xml file.
+
+`identifyGenColumns`
+Identifies which columns in a dataframe are generator columns based on the column name.
+
+#### Inputs
+    componentList: a list of names of components to evaluate.
+#### Outputs
+    List: Returns a list of component names.
 
 # Interfaces
 
