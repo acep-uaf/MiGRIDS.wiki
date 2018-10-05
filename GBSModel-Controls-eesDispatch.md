@@ -7,7 +7,7 @@ Input variables depend on which `eesDispatch` module is being used. The input va
 # Functions
 ## runDispatch
 ### Input variables
-**eess**: a reference to the instance of the [EESS](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorageSystem-Class) object whose EES need to be dispatched. 
+**eess**: a reference to the instance of the [EESS](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorageSystem-Class) object whose [EES](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorage-Class) need to be dispatched. 
 
 **newP**: The desired new real power setpoint. 
 
@@ -17,5 +17,9 @@ Input variables depend on which `eesDispatch` module is being used. The input va
 
 **tIndex**: The index of the current simulation step. 
 
+### Operation
+`eesDispatch` must take `newP` and split it between the individual [EES](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorage-Class) in the [EESS](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorageSystem-Class). The maximum charging and discharging (`ees.eesPinAvail` and `ees.eesPoutAvail`) should not be exceeded. The new powers should be assigned to the `EES` (`ees.eesP`). The `EES` function `checkOperatingConditions` should be called for each `EES` after being assigned their new power. The `EES` function `setSRC` should be used to assign how much SRC each `EES` will supply. Unlike for power, even if the `EES` are not able to supply all the requested `newSRC`, they should still be assigned the full `newSRC` amount. This will be tracked as under-SRC operation in the `EESS` where a counter keeps track of how much under-SRC operation there has been and will set a flag if it passes a threshold. 
 
 # Modules
+The `eesDispatch` modules included in this software include: 
+* 
