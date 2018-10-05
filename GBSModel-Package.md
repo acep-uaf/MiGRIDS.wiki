@@ -6,9 +6,9 @@ During a time-step in the TSEMB the system calculates the energy balance, then c
 
 A detailed list of operating conditions and triggers is compiled in [this Wiki-page](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSModel-Package-Triggers/)
 
-The GBSModel packages is broken into several subpackages:
-* [Control Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-Package)
-* [Components Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Components-Package)
-* [Operational Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Operational-Package)
-* [Resources Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Package)
+The GBSModel package is broken into several subpackages: 
+* The [Control Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-Package) contains the controllers that dispatch (send power setpoints), schedule (bring components on and offline) and predict future variable generation and load. 
+* The [Components Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Components-Package) contains the hierarchical classes of individual components (such as a wind turnbine of diesel generator) and systems of individual components (such as a wind farm or a powerhouse). 
+* The [Operational Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Operational-Package) contains the modules that run the simulations. 
+* The [Resources Package](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Package) contains the XML files that are copied to a project directory and contain the information on which modules are run in a simulation and their input parameters. 
 
