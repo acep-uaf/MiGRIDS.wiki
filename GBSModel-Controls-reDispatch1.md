@@ -1,1 +1,1 @@
-stub
+[reDispatch1](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Controls/reDispatch1.py) does not implement any ramp rate limitations on the wind power and does not incorporate an TESS. 
