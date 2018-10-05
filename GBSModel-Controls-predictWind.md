@@ -14,3 +14,4 @@ Input variables depend on which `predictWind` module is being used. The input va
 # Modules
 The `predictWind` modules included in this software include: 
 * [predictWind0](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-predictWind0)
+* [predictWind1](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-predictWind1)
