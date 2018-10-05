@@ -1,1 +1,1 @@
-Stub
+[tesDispatch0](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Controls/tesDispatch0.py) charges individual thermal energy storage units proportionally to their maximum power capabilities. 
