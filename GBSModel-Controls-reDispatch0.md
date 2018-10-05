@@ -1,1 +1,1 @@
-stub
+[reDispatch0](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Controls/reDispatch0.py) implements a maximum rate of change in the power output of the wind turbines and uses the TESS to balance out fluctuations in the deviations between the power set point and actual output of the wind turbines. Inputs for wind farm response rate and target loading of the thermal energy storage system are given in [projectReDispatch0Inputs](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Resources/Setup/projectReDispatch0Inputs.xml).
