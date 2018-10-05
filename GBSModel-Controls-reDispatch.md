@@ -10,8 +10,9 @@ Input variables depend on which `reDispatch` module is being used. The input var
 **SO**: a reference to the instance of the [SystemsOperations](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Operational-SystemOperations) which runs the simulation logic.  
 
 ### Operation
-`reDispatch` must determine how much wind power will be imported into the grid and how much will go into the TESS. The functions  `runWtgDispatch` and `runTesDispatch` need to be run from the [wind farm](https://github.com/acep-uaf/GBSTools/wiki/Windfarm-Class) and the [TESS](https://github.com/acep-uaf/GBSTools/wiki/ThermalEnergyStorageSystem-Class) with the power setpoints for the wind turbines import into the grid and input TESS imput, respectively. 
+`reDispatch` must determine how much wind power will be imported into the grid and how much will go into the TESS. The functions  `runWtgDispatch` and `runTesDispatch` need to be run from the [wind farm](https://github.com/acep-uaf/GBSTools/wiki/Windfarm-Class) and the [TESS](https://github.com/acep-uaf/GBSTools/wiki/ThermalEnergyStorageSystem-Class) with the power setpoints for the wind turbines import into the grid and input TESS imput, respectively. The amount available to charge the [electrical energy storage system](https://github.com/acep-uaf/GBSTools/wiki/ElectricalEnergyStorageSystem-Class) needs to be saved in the local variable `wfPch`. 
 
 # Modules
 The `reDispatch` modules included in this software include: 
 * [reDispatch0](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-reDispatch0): implements a maximum rate of change in the power output of the wind turbines and uses the TESS to balance out fluctuations in the deviations between the power set point and actual output of the wind turbines. 
+* [reDispatch1](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-reDispatch1): No ramp rate limitations on the wind farm and no TESS implemented. 
