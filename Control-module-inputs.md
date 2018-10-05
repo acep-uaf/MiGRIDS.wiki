@@ -12,4 +12,4 @@ Control module input files included are:
 * [projectPredictLoadInputs.xml](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Setup-projectPredictLoadInputs)
 * [projectPredictWindInputs.xml](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Setup-projectPredictWindInputs)
 * [projectWtgDispatchInputs.xml](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Setup-projectWtgDispatchInputs)
-* [projectGenMinSrcInputs.xml](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Setup-projectGetMinSrcInputs)
+* [projectGetMinSrcInputs.xml](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Setup-projectGetMinSrcInputs)
