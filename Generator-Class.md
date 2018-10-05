@@ -1,4 +1,4 @@
-This describe a diesel generator. 
+This describes a diesel generator. 
 
 # Input Variables
 **genID**: The integer ID of this generator
