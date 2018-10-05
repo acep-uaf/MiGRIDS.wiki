@@ -11,7 +11,7 @@ Input variables depend on which `getMinSrc` module is being used. The input vari
 **calcFuture**: A bool value that indicates whether the `SRC` value desired is the current value (`calcFuture` = False) or a predicted future value (`calcFuture` = True).  
 
 ### Operation
-`getMinSrc` must calculate the required `SRC` based on the required percentage of the [load](https://github.com/acep-uaf/GBSTools/wiki/Demand-Class) and the [wind turbines](https://github.com/acep-uaf/GBSTools/wiki/WindTurbine-Class). When other variable energy sources are implemented, such as solar-PV, then those will need to be taken into account as well.  
+`getMinSrc` must calculate the required `SRC` based on the required percentage of the [load](https://github.com/acep-uaf/GBSTools/wiki/Demand-Class) and the [wind turbines](https://github.com/acep-uaf/GBSTools/wiki/WindTurbine-Class). When other variable energy sources are implemented, such as solar-PV, then those will need to be taken into account as well. Two local variable must be updated: `minSrcToStay` and `minSrcToSwitch`. These are the minimum SRC required if keeping the current combination of diesel generators online and if switching the online combination of diesel generators, respectively. Assigning a higher SRC requirement to switch to a different generator combination can be used to reduce diesel switching.  
 
 # Modules
 The `getMinSrc` modules included in this software include: 
