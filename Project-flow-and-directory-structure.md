@@ -3,7 +3,7 @@
 ![Directory layout of a project. ](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/Resources/documentationImages/project_folder_structure.png)
 
 
-## GBSTools/GBSProjects/ProjectName/InputData:
+## GBSProjects/ProjectName/InputData:
 ### /Components: 
 All specific xml component descriptor files. For example, 'gen0Descriptor.xml'. These are created by running the function `fillProjectData.py`. This grabs user inputs from the `/Setup/UserInput` directory. 
 
