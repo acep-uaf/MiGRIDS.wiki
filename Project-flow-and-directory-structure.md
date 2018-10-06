@@ -62,13 +62,13 @@ Run `fillProjectData`. This creates xml component descriptor files and saves the
 Running `fillProjectData` also creates the xml project setup file which is saved in `InputData/Setup`. This gives the base case setup of the grid, including which components are run in the base case. 
 
 ## Grid Controller/GBSOptimizer (not finished) 
-This should create a set subdirectory in `OutputData` and create a `ProjectNameSetXAttributes.xml` file listing which components to run and any changes to their attribute values from the base case. 
+This should create a set subdirectory in `OutputData` and create a `ProjectNameSetXAttributes.xml` file listing which components to run and any changes to their attribute values from the base case. Alternatively, to manually run simulations, create a `Set` directory in the `OutputData` folder and create and fill a `ProjectNameSetXAttributes.xml` file. 
 
 ## Generate the simulations
 Run `generateRuns` to generate all the run subdirectories in `OutputData\SetX`. It populates them with xml component descriptor files with the values for that run. 
 
 ## Run the simulations
-Run `runSimulation0` to run each simulation. Multiple instances of this can be run in parallel. time series net cdf files are saved in the run directory. 
+Run `runSimulation` to run each simulation. Multiple instances of this can be run in parallel. time series net cdf files are saved in the run directory. 
 
 ## Get meta data (not finished)
 Run `getRunMetaData` to get a performance summary for the simulation run. This saves the results into an SQL database in the set directory named `setXResults.db`. Inside the database, there is a table called `Results` which has the column headers: 'Generator Import kWh','Generator Charging kWh','Generator Switching','Generator Loading','Generator Fuel Consumption kg','Wind Power Import kWh','Wind Power Spill kWh','Wind Power Charging kWh','Energy Storage Discharge kWh','Energy Storage Charge kWh','Energy Storage SRC kWh'. As other components are added to the simulation, they will need to be added to this table. A possible change in the future is to make separate tables for each component. The row indices correspond to the simulation run number. 
