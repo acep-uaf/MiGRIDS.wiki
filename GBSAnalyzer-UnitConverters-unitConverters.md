@@ -16,4 +16,4 @@ This module contains an assembly of functions used for unit conversion. The meth
 
 **f2k(f)**: Converts degrees F to degrees K using the following conversion: 1 K = (K + 459.67)*(5/9)
 
-** lph2kgps(lph)**: Volume to mass flow converter Liters/hour to kg/s. This converter works for **diesel fuel at room temperature only**. Do not use for any other liquids without adjusting the conversion factor. The conversion is 1 kg/s = 0.875/3600 l/h.
+**lph2kgps(lph)**: Volume to mass flow converter Liters/hour to kg/s. This converter works for **diesel fuel at room temperature only**. Do not use for any other liquids without adjusting the conversion factor. The conversion is 1 kg/s = 0.875/3600 l/h.
