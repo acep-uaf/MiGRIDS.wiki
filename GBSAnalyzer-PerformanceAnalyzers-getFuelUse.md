@@ -2,7 +2,7 @@ This module contains the function `getFuelUse` to calculate the fuel consumption
 
 FUTUREFEATURE: currently just tosses generator loads greater than POutMaxPa and replaces them with fuel use at 'POutMaxPa'. Better handling of overloads would be good.
 
-#Inputs
+# Inputs
 **genAllP**: [DataFrame] individual genXP channels and time channel, index is integers numbering samples
 
 **fuelCurveDataPoints**: [DataFrame] index is generator names, columns are 'fuelCurve_pPu' and 'fuelCurve_massFlow', 'POutMaxPa'
