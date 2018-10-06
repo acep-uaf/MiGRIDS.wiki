@@ -11,11 +11,11 @@ The GBSInputHandler package consists of the 5 main operations:
 
 * Data gets loaded in its raw form depending on input formats specified [mergeInputs](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-Package.DataImport).
 
-* Missing or bad data needs to get replaced with good data [fixBadData]. When possible data from another time period is used to replace bad data. If replacement data is not available new data is simulated.
+* Missing or bad data needs to get replaced with good data [fixBadData](). When possible data from another time period is used to replace bad data. If replacement data is not available new data is simulated.
 
-* The records need to be either up sampled or down sampled to the desired time step used in the GBSModel package [fixDataInterval].
+* The records need to be either up sampled or down sampled to the desired time step used in the GBSModel package [fixDataInterval]().
 
-* Once the input dataframe is generated a netcdf file is required for each column of data [dataframe2netcdf].
+* Once the input dataframe is generated a netcdf file is required for each column of data [dataframe2netcdf]().
 
 
 (https://github.com/mmuellerstoffels/GBSTools/wiki/inputDataInformationInterface.xml) file implements is the template to enter information on how to process input data files.
