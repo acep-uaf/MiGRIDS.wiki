@@ -1,26 +1,17 @@
-## `fixDataInterval`
+## `fixBadData`
 
 ### Description
 
-This function upsamples or downsamples the data to the desired measurement frequency. Values between sampling events will be replaced using linear interpolation. Large blocks of missing data generated through upsampling are filled with subsets of data from elsewhere in the dataset. 
+This function replaces data that is considered erroneous based on comparison with the component parameters specified in the xml component Descriptor files. Values that are beyond the limits specified for a component are replaced using linear interpolation of the nearest surrounding values. Blocks of data that have repeated values are replaced with blocks of data having a similar distribution based on a Two-sample Kolmogorov-Smirnov test of the surrounding data and subsets of these data at a prior sampling time. If no similar distributions are found linear interpolation is used to replace blocks of repeated values that have fewer than 20 missing values.  
 
 ### Inputs
-    data: A DataClass object with dataframe of clean data in which datetime is the row index and all other columns will be up or downsampled.
+    df: A pandas dataframe with the data read from the input files sorted in chronological order.
 
-    interval: A string specifying the desired sampling interval following pandas time interval specifications. Interval is a string with time units. (i.e. '30s' for 30 seconds, '1T' for 1 minute)
+    setupDir: Path to set up directory with setup.xml.
+
+    listOfComponents: A list of Components in the dataframe.
+
+    runTimeSteps: the unit to up or down sample the data into.
 
 ### Output
-    A DataClass object in which the cleaned dataframe is now either upsampled or downsampled based on the specified input time interval and original sampling interval.
-
-
-## `isInline`
-
-### Description
-
-checkDataGaps looks for gaps in the timestamp index that is greater than the median sampling interval new records will have NA for values.
-
-### Inputs
-     s [pandas.Series] the series to evaluate
-
-### Outputs
-    [pandas.Series] series with gaps filled with NA
+    pandas.DataFrame of fixed data.
