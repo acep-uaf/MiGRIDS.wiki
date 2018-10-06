@@ -1,10 +1,10 @@
 The package `DataRetrievers` contains routines that retrieve data from simulation input and output data files. Most of these routines are used internally while `plotSetResult` is called by the user to plot simulation results. 
-* [getBasecase](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getBasecase)
-* [getComponentTypeData](https://github.com/acep-uaf/GBSTools/wiki/getComponentTypeData)
-* [getDataChannels](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getDataChannels)
-* [getDataSubsets](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getDataSubsets)
-* [getDataSubsetsRELoadOneWeek](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getDataSubsetsRELoadOneWeek)
-* [getTimeSeriesTransitionMatrix](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getTimeSeriesTransitionMatrix)
-* [plotSetResult](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-plotSetResult): this plots one result from a set of simulations. 
-* [readNCFile](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-readNCFile)
-* [readXmlTag](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-readXmlTag)
+* [getBasecase](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getBasecase): Retrieves base case data and meta data required for initial estimate of search space boundaries and data sparsing.
+* [getComponentTypeData](https://github.com/acep-uaf/GBSTools/wiki/getComponentTypeData): Retrieves all meta-data for a given component class from the descriptor xml files.
+* [getDataChannels](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getDataChannels): Retrieves data channels based on list of channels requested. ASSUMES that all channels have a uniform time vector.
+* [getDataSubsets](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getDataSubsets):  Interface to extractors for short time-series from the overall dataset using a defined method to allow for quicker model runs during searches in the optimization space.
+* [getDataSubsetsRELoadOneWeek](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getDataSubsetsRELoadOneWeek): Selects data subsets based on RE penetration levels and load levels. It searches for the weeks with min, mean, and max absolute RE levels, and for min, mean, and max load levels.
+* [getTimeSeriesTransitionMatrix](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getTimeSeriesTransitionMatrix): This function generates the transfer function between discrete levels in a time series.
+* [plotSetResult](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-plotSetResult): This plots one result from a set of simulations. 
+* [readNCFile](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-readNCFile): reads a net cdf file that has variables time and value, where value has the attributes scale, offset and units and time has the attribute units.
+* [readXmlTag](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-readXmlTag): returns a value from an xml tag
