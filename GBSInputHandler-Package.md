@@ -9,7 +9,7 @@ The GBSInputHandler package consists of the 5 main operations:
 
 * A project needs to be initiated to establish the appropriate file structure through [initiateProject]().
 
-* Data gets loaded in its raw form depending on input formats specified [mergeInputs](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandlerData-Import).
+* Data gets loaded in its raw form depending on input formats specified [mergeInputs](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-Data-Import).
 
 * Missing or bad data needs to get replaced with good data [fixBadData](). When possible data from another time period is used to replace bad data. If replacement data is not available new data is simulated.
 
