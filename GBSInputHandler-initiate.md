@@ -36,7 +36,7 @@ Fills in information about the project into the descriptor and setup xml files.
 
 ### Outputs
 
-xml files.
+    xml files.
 
 
 ## `fillProjectDataFromUI`
@@ -51,7 +51,7 @@ Assumes the project has already been initialized through the UI and empty setup 
 
 ### Outputs
 
-xml files.
+    xml files.
 
 ## `buildComponentDescriptor`
 
@@ -65,7 +65,7 @@ xml files.
     saveDir is where the generated component descriptor files will be saved
 
 ### Outputs
-xml files.
+    xml files.
 
 ## `buildProjectSetup`
 
