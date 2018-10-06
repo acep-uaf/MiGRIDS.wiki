@@ -4,5 +4,6 @@ The following curve assemblers are implemented:
 
 * [esLossMapAssembler](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-CurveAssemblers-esLossMapAssembler)
 * [generateTimeSeriesFromTransitionMatrix](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-CurveAssemblers-generateTimeSeriesFromTransitionMatrix)
-* [`wtgCurveAssembler`](https://github.com/mmuellerstoffels/GBSTools/wiki/wtgCurveAssembler) implements methods to calculate a power curve for wind turbines based on wind speeds and sparse power information. 
+* [genFuelCurveAssembler](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-CurveAssemblers-genFuelCurveAssemblers)
+* [wtgCurveAssembler](https://github.com/mmuellerstoffels/GBSTools/wiki/wtgCurveAssembler) implements methods to calculate a power curve for wind turbines based on wind speeds and sparse power information. 
 
