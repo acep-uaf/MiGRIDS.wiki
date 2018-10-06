@@ -1,4 +1,4 @@
-The package `DataRetrievers` contains routines that retrieve data from simulation input and output data files. Most of these routines are used internally 
+The package `DataRetrievers` contains routines that retrieve data from simulation input and output data files. Most of these routines are used internally while `plotSetResult` is called by the user to plot simulation results. 
 * [getBasecase](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getBasecase)
 * [getComponentTypeData](https://github.com/acep-uaf/GBSTools/wiki/getComponentTypeData)
 * [getDataChannels](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getDataChannels)
