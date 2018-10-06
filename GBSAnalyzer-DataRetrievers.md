@@ -6,5 +6,5 @@ The package `DataRetrievers` contains routines that retrieve data from simulatio
 * [getDataSubsetsRELoadOneWeek](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getDataSubsetsRELoadOneWeek): Selects data subsets based on RE penetration levels and load levels. It searches for the weeks with min, mean, and max absolute RE levels, and for min, mean, and max load levels.
 * [getTimeSeriesTransitionMatrix](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-getTimeSeriesTransitionMatrix): This function generates the transfer function between discrete levels in a time series.
 * [plotSetResult](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-plotSetResult): This plots one result from a set of simulations. 
-* [readNCFile](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-readNCFile): reads a net cdf file that has variables time and value, where value has the attributes scale, offset and units and time has the attribute units.
-* [readXmlTag](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-readXmlTag): returns a value from an xml tag
+* [readNCFile](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-readNCFile): Reads a net cdf file that has variables `time` and `value`, where value has the attributes `scale`, `offset` and `units` and time has the attribute `units`.
+* [readXmlTag](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-readXmlTag): Returns a value from an xml tag.
