@@ -3,7 +3,7 @@
 
 ### Description
 
-Cycles through a list of files in the AVEC format and imports them into a single dataframe.: 
+Cycles through a list of files in the AVEC format and imports them into a single dataframe.
 
 
 ### Inputs
