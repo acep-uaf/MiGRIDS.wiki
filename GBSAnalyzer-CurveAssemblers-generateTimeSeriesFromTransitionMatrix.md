@@ -1,4 +1,4 @@
-This function generates a time series from a transion matrix. 
+This function generates a time series from a transition matrix. 
 
 # Inputs
 **TM**: The n x n transition matrix. 
