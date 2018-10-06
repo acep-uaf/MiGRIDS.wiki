@@ -15,7 +15,7 @@ Cycles through a list of files in the AVEC format and imports them into a single
 ## `readDataFile`
 ### Description
 
-readDataFile reads the input data files from the user and outputs a standardized data frame.
+Calls the appropriate read method (Avec CSV or MET) and compiles thse data into a standardized data frame.
 
 ### Inputs
 
@@ -45,7 +45,7 @@ inputSpecification: A string indicating the input format of the data. Currently 
 
 ### Description
 
-Imports all MET data files in a folder and converts parameters to a dataframe.
+Imports all MET data files in a folder and converts parameters to a dataframe. Assumes MET files consist of header information and data records. A Langevin estimator us used to fill in timesteps between records.
 ### Inputs
    inputDict [Dictionary] a dictionary containing file location, datetime and channel information.
 ### Outputs
