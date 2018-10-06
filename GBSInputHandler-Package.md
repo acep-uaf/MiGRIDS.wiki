@@ -18,7 +18,5 @@ The GBSInputHandler package consists of the 5 main operations:
 * Once the input dataframe is generated a netcdf file is required for each column of data [dataframe2netcdf].
 
 
-
-### `inputDataInformationInterface.xml` : input data information
-The [`inputDataInformationInterface.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/inputDataInformationInterface.xml) file implements is the template to enter information on how to process input data files.
+(https://github.com/mmuellerstoffels/GBSTools/wiki/inputDataInformationInterface.xml) file implements is the template to enter information on how to process input data files.
 
