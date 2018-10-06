@@ -5,9 +5,9 @@ Figure 1 shows the general flow of the input handler.
 
 ![Figure 1: Input Handler flow diagram. ](https://github.com/mmuellerstoffels/GBSTools/blob/master/GBSTool/Resources/documentationImages/GBS%20InputHandler.png)
 
-The GBSInputHandler package consists of the 5 main operations:
+The GBSInputHandler package consists of 5 main operations:
 
-* A project needs to be initiated to establish the appropriate file structure through [initiateProject]().
+* A project needs to be initiated to establish the appropriate file structure through [initiateProject](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-initiate).
 
 * Data gets loaded in its raw form depending on input formats specified [mergeInputs](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-Data-Import).
 
