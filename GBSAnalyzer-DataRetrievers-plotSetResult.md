@@ -1,4 +1,4 @@
-The `plotSetResult` module contains the function `plotSetResult` that will plot a single result for a set of simulations. 
+The `plotSetResult` module contains the function `plotSetResult` that will plot a single result for a set of simulations. The png and pdf plots will be saved in the `OutputData/Setx/figs`, where `x` is the set identifier. 
 
 # Inputs
 **plotRes**: the database column header of the variable to plot.
