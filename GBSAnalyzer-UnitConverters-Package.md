@@ -1,0 +1,1 @@
+* [internalUnitDefault](https://github.com/mmuellerstoffels/GBSTools/wiki/internalUnitDefault): is an xml file containing the units, scale, offset and datatype for each type of data used internally in the model. 
