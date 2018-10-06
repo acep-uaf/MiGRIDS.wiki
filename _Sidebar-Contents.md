@@ -13,7 +13,6 @@ bulleted list for major packages; + for first level subpackages; * for second le
 - [**GBSAnalyzer Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-Package)
 +[CurveAssemblers](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-CurveAssemblers-Package)
 +[UnitConverters](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-UnitConverters-Package)
-+[internalUnitDefault](https://github.com/mmuellerstoffels/GBSTools/wiki/internalUnitDefault)
 - [**GBSOptimizer Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSOptimizer-Package)
 - [**GBSUserInterface Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSUserInterface-Package)
 - [**GBSController Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSController-Package)
