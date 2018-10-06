@@ -1,4 +1,5 @@
 # Project Directory Structure
+The following figure gives a sample project directory structure. The following section go into more depth for the files stored in each section. See the [GBSModel Resources](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Package) page for more information of the setup files that go into a project directory. 
 
 ![Directory layout of a project. ](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/Resources/documentationImages/project_folder_structure.png)
 
