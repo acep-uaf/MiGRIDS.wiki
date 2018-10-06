@@ -1,0 +1,1 @@
+This is a sample implementation of the module [getRunMetaData](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-PerformanceAnalyzers-getRunMetaData). 
