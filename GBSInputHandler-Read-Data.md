@@ -21,25 +21,25 @@ readDataFile reads the input data files from the user and outputs a standardized
 
 inputSpecification: A string indicating the input format of the data. Currently the only recognized input is 'AVEC'. 
 
-fileLocation: The directory where the data files are stored. It is either absolute or relative to the GBS project InputData directory. Default is the InputData directory. 
+    fileLocation: The directory where the data files are stored. It is either absolute or relative to the GBS project InputData directory. Default is the InputData directory. 
 
-fileType: The file type of input data files. All files of this type will be read from the fileLocation directory. Default is 'csv'. 
+    fileType: The file type of input data files. All files of this type will be read from the fileLocation directory. Default is 'csv'. 
 
-columnNames: Is a list of column names (taken from the header in the input data files) that will be read and returned in the output. It can be a list of names of column indices. Note that indexing starts from 0. If not defined, all columns will be returned. 
+    columnNames: Is a list of column names (taken from the header in the input data files) that will be read and returned in the output. It can be a list of names of column indices. Note that indexing starts from 0. If not defined, all columns will be returned. 
 
-useNames: Is a list of the same size as `columnNames`. It has a list of the variable names to be used instead of the names in the header from the files. These names must correspond to implementations of the componentDescriptor files. 
+    useNames: Is a list of the same size as `columnNames`. It has a list of the variable names to be used instead of the names in the header from the files. These names must correspond to implementations of the componentDescriptor files. 
 
 
-componentUnits: Is a list of the units corresponding to the `columnNames` for the input data. It is used to convert the data to the standard units used internally in the model. 
+    componentUnits: Is a list of the units corresponding to the `columnNames` for the input data. It is used to convert the data to the standard units used internally in the model. 
 
-componentAttributes: Is the attribute being measured, for example, `P` (power) 'WS` (wind speed) etc. The naming convention is listed in the 'netCDF Naming Conventions.pdf' file located in `GBSTool\Resources\Conventions`
+    componentAttributes: Is the attribute being measured, for example, `P` (power) 'WS` (wind speed) etc. The naming convention is listed in the 'netCDF Naming Conventions.pdf' file located in `GBSTool\Resources\Conventions`
 
 
 ### Output
 
-df: A pandas dataframe with the data read from the input files. 
+    df: A pandas dataframe with the data read from the input files. 
 
-listOfComponents: A list of Components including names, units, attribute, scale and offset.
+    listOfComponents: A list of Components including names, units, attribute, scale and offset.
 
 ## `readWindData`
 
