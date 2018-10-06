@@ -2,7 +2,7 @@
 
 ### Description
 
-Merge inputs handles data import from various directories and merges these data in to a single dataframe. During the process it calls the appropriate read method [read method](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-Read-Data/_edit), and [processes](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-Process-Data) the dataframe.
+Merge inputs handles data import from various directories and merges these data in to a single dataframe. During the process it calls the appropriate read method [read method](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-Read-Data), and [processes](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-Process-Data) the dataframe.
 ### Inputs
     inputDictionary a dictionary of input information pertaining to a set of files that will be imported. Input dictionary must contain a fileLocation attribute, fileType, headerNames, newHeaderNames, componentUnits,
 ### Outputs
