@@ -2,6 +2,8 @@ For inherited tags that have not been modified please see the [`componentDescrip
 
 If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
 
+# Active tags
+
 ### `childOf` tag*
 The `childOf` tag names the direct parent. For the `genDescriptor` implementation this is `componentDescriptorInterface`. 
 
@@ -46,6 +48,42 @@ The `mol` tag describes the minimum optimal loading.
 
 `unit`: Per unit diesel generator capacity. 
 
+### `molLimit` tag
+The 'molLimit' tag describes the maximum energy measured under minimum optimal loading allowed before raising a flag. Units are in P.U. of nameplate capacity times seconds. It is measured over the past period of time indicated by `checkLoadingTime`.
+
+***Attributes:***
+
+`value`: Default value is 1 pu*s. 
+
+`unit`: integral of Per unit diesel generator capacity and time, PU*s. 
+
+### `mel` tag
+The 'mel' tag describes the minimum efficient loading. Minimum Efficient Loading is the lower limit on what the ideal loading on the diesel generator is for efficiency purposes. The diesel generator is allowed to run down to the MOL, which is lower than MEL, in normal operation. However, if it is running below MEL for more than `melLimit` in the past `checkLoadingTime`, the generator scheduler will look for a more efficient diesel generator combination to run online. Units are in P.U. of nameplate capacity.
+
+***Attributes:***
+
+`value`: Default value is 0.5 pu. 
+
+`unit`: Per unit diesel generator capacity and time, PU. 
+
+### `melLimit` tag
+The 'melLimit' tag describes the maximum energy measured under minimum efficient loading allowed before raising a flag. Units are in P.U. of nameplate capacity times seconds. It is measured over the past period of time indicated by `checkLoadingTime`.
+
+***Attributes:***
+
+`value`: Default value is 10 pu*s. 
+
+`unit`: Time integratl of per unit diesel generator capacity and time, PU*s. 
+
+### `upperNormalLoading` tag
+The 'upperNormalLoading' tag describes the the normal upper operating range of the diesel generator. If it operates more than the upperNormalLoadingLimit above the upperNormalLoading in the time defined in checkLoadingTime, then a flag is set.
+
+***Attributes:***
+
+`value`: Default value is 0.9 pu. 
+
+`unit`: Per unit diesel generator capacity and time, PU. 
+
 ### `minRunTime` tag
 The `minRunTime` tag is the minimum amount of time that the diesel generator should run online for before being brought offline. This will be followed except in situations which require the unit to be brought offline earlier to avoid critical situations.
 
@@ -81,5 +119,7 @@ The `ntaps` tag describes the number of FIR filter taps to smooth the loading on
 `value`: The number of taps. Default is 0.
 
 `unit`: NONE. 
+
+# Inactive tags
 
 
