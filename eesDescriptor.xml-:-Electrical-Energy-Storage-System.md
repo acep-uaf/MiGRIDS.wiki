@@ -22,16 +22,7 @@ The 'eesUnderSrcLimit' tag describes the maximum energy measured under the requi
 
 ***Attributes:***
 
-`value`: Default is 500s.
-
-`Unit`: kWs. 
-
-### `eesUnderSrcLimit` tag
-The 'eesUnderSrcLimit' tag describes the maximum energy measured under the required SRC that is allowed before raising a flag. Units are in kWs. It is measured over the past period of time indicated by `eesUnderSrcTime`. 
-
-***Attributes:***
-
-`value`: Default is 500s.
+`value`: Default is 500.
 
 `Unit`: kWs. 
 
