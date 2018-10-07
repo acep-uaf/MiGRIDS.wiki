@@ -4,6 +4,8 @@ If a tag is inherited, but has been modified or limited in its use it is denoted
 
 All these tags are used in the tool. 
 
+# Active tags
+
 ### `childOf` tag*
 The `childOf` tag names the direct parent. For the `esDescriptor` implementation this is `componentDescriptorInterface`implementation. 
 
