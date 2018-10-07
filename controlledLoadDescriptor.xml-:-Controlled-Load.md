@@ -2,6 +2,10 @@ For inherited tags that have not been modified please see the [`componentDescrip
 
 If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
 
+Controlled loads have not been integrated into the code yet, so all tags are inactive. 
+
+# Inactive tags
+
 ### `childOf` tag*
 The `childOf` tag names the direct parent. For the `controlledLoadDescriptor` implementation this is `loadDescriptor`. 
 
