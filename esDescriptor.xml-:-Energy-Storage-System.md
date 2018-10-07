@@ -2,6 +2,8 @@ For inherited tags that have not been modified please see the [`componentDescrip
 
 If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
 
+All these tags are used in the tool. 
+
 ### `childOf` tag*
 The `childOf` tag names the direct parent. For the `esDescriptor` implementation this is `componentDescriptorInterface`implementation. 
 
