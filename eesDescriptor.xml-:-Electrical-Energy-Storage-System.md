@@ -2,6 +2,37 @@ For inherited tags that have not been modified please see the [`esDescriptor.xml
 
 If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
 
+This descriptor contains active and inactive tags. Active tags are currently implemented in the tool. Inactive tags allow for future expansion and functionality of the tool. 
+
+# Active tags
+
+### `eesSrcTime` tag
+The `eesSrcTime` tag is the minimum amount of time that the ees must be able to discharge for at the current level of SRC that it is supplying. 
+
+***Attributes:***
+
+`value`: Default is 120 s.
+
+`Unit`: Seconds. 
+
+### `eesDispatchTime` tag
+The `eesDispatchTime` tag is the minimum amount of time that the EES must be able to supply the load for in order to be considered as an active discharge option in the diesel schedule.
+
+***Attributes:***
+
+`value`: Default is 0.5 hr. 
+
+`unit`: Hours.
+
+### `prevEesTime` tag
+The `prevEesTime` tag defines how far back is used to assess what percentage of the current EES charge came from the diesel generator. This is used in the dispatch schedule to determine the cost of discharging the EES to supply the load for peak shaving or load leveling purposes. Units are hours. 
+
+***Attributes:***
+
+`value`: Default is 24 hr.
+
+# Inactive Tags
+
 ### `childOf` tag*
 The `childOf` tag names the direct parent. For the `eesDescriptor` implementation this is `esDescriptor`implementation. 
 
@@ -99,30 +130,6 @@ This tag describes the actual number of units that are in parallel.
 
 `value`: the actual number of units that could be arranged in parallel. Default is 1.
 
-### `eesSrcTime` tag
-The `eesSrcTime` tag is the minimum amount of time that the ees must be able to discharge for at the current level of SRC that it is supplying. 
-
-***Attributes:***
-
-`value`: Default is 120 s.
-
-`Unit`: Seconds. 
-
-### `eesDispatchTime` tag
-The `eesDispatchTime` tag is the minimum amount of time that the EES must be able to supply the load for in order to be considered as an active discharge option in the diesel schedule.
-
-***Attributes:***
-
-`value`: Default is 0.5 hr. 
-
-`unit`: Hours.
-
-### `prevEesTime` tag
-The `prevEesTime` tag defines how far back is used to assess what percentage of the current EES charge came from the diesel generator. This is used in the dispatch schedule to determine the cost of discharging the EES to supply the load for peak shaving or load leveling purposes. Units are hours. 
-
-***Attributes:***
-
-`value`: Default is 24 hr.
 
 `unit`: Hours. 
 
