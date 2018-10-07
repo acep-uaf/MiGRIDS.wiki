@@ -1,1 +1,1 @@
-Stub. 
+This is a sample implementation of the module [plotSetResult](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers-plotSetResult). It can be modified and used in a project. 
