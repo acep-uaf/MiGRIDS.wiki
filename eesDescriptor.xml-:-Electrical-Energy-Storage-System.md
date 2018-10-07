@@ -17,21 +17,41 @@ The `eesSrcTime` tag is the minimum amount of time that the ees must be able to 
 
 `Unit`: Seconds. 
 
-### `eesDispatchTime` tag
-The `eesDispatchTime` tag is the minimum amount of time that the EES must be able to supply the load for in order to be considered as an active discharge option in the diesel schedule.
+### `eesUnderSrcLimit` tag
+The 'eesUnderSrcLimit' tag describes the maximum energy measured under the required SRC that is allowed before raising a flag. Units are in kWs. It is measured over the past period of time indicated by `eesUnderSrcTime`. 
 
 ***Attributes:***
 
-`value`: Default is 0.5 hr. 
+`value`: Default is 500s.
 
-`unit`: Hours.
+`Unit`: kWs. 
+
+### `eesUnderSrcLimit` tag
+The 'eesUnderSrcLimit' tag describes the maximum energy measured under the required SRC that is allowed before raising a flag. Units are in kWs. It is measured over the past period of time indicated by `eesUnderSrcTime`. 
+
+***Attributes:***
+
+`value`: Default is 500s.
+
+`Unit`: kWs. 
+
+### `eesUnderSrcTime` tag
+The `eesUnderSrcTime` tag is the amount of time that eesUnderSrcLimit is measured over.
+
+***Attributes:***
+
+`value`: Default is 300 s. 
+
+`unit`: s.
 
 ### `prevEesTime` tag
-The `prevEesTime` tag defines how far back is used to assess what percentage of the current EES charge came from the diesel generator. This is used in the dispatch schedule to determine the cost of discharging the EES to supply the load for peak shaving or load leveling purposes. Units are hours. 
+The `prevEesTime` tag defines how far back is used to assess what percentage of the current EES charge came from the diesel generator. This is used in the dispatch schedule to determine the cost of discharging the EES to supply the load for peak shaving or load leveling purposes. 
 
 ***Attributes:***
 
-`value`: Default is 24 hr.
+`value`: Default is 86400 s (24hr).
+
+`unit`: s.
 
 # Inactive Tags 
 
@@ -133,11 +153,11 @@ This tag describes the actual number of units that are in parallel.
 `unit`: Hours. 
 
 ### `eesCost` tag
-The `eesCost` tag is the cost of discharging the EES that is above the fuel cost that went into charging it. It is stated as a fuel consumption per kWh, L/kWh. It is added to the effective fuel consumption of discharging the EES resulting from chargning it with the diesel generators. The cost is used to account for non-fuel costs of discharging the EES including maintenance and lifetime costs. This should be updated to avoid overuse of the EES.
+The `eesCost` tag is the cost of discharging the EES that is above the fuel cost that went into charging it. It is stated as a fuel consumption per kWh, kg/kWh. It is added to the effective fuel consumption of discharging the EES resulting from chargning it with the diesel generators. The cost is used to account for non-fuel costs of discharging the EES including maintenance and lifetime costs. This should be updated to avoid overuse of the EES.
 
 ***Attributes:***
 
 `value`: Default is 0.
 
-`unit`: L/kWh.
+`unit`: kg/kWh.
 
