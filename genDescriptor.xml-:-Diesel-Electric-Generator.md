@@ -84,6 +84,24 @@ The 'upperNormalLoading' tag describes the the normal upper operating range of t
 
 `unit`: Per unit diesel generator capacity and time, PU. 
 
+### `upperNormalLoadingLimit` tag
+The `upperNormalLoadingLimit` tag  describes the maximum energy measured over upperNormalLoading allowed before raising a flag. Units are in P.U. of nameplate capacity times seconds. It is measured over the past period of time indicated by `checkLoadingTime`.
+
+***Attributes:***
+
+`value`: Default value is 1 pu*s. 
+
+`unit`: Time integral of per unit diesel generator capacity and time, PU*s. 
+
+### `checkLoadingTime` tag
+The 'checkLoadingTime' tag is the amount of time that `upperNormalLoadingLimit` and `molLimit` are measured over.    
+
+***Attributes:***
+
+`value`: Default value is 300 s. 
+
+`unit`: seconds. 
+
 ### `minRunTime` tag
 The `minRunTime` tag is the minimum amount of time that the diesel generator should run online for before being brought offline. This will be followed except in situations which require the unit to be brought offline earlier to avoid critical situations.
 
