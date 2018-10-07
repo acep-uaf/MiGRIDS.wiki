@@ -102,14 +102,41 @@ The 'checkLoadingTime' tag is the amount of time that `upperNormalLoadingLimit` 
 
 `unit`: seconds. 
 
-### `minRunTime` tag
-The `minRunTime` tag is the minimum amount of time that the diesel generator should run online for before being brought offline. This will be followed except in situations which require the unit to be brought offline earlier to avoid critical situations.
+### `checkLoadingTime` tag
+The 'checkLoadingTime' tag is the amount of time that `upperNormalLoadingLimit` and `molLimit` are measured over.    
 
 ***Attributes:***
 
-`value`: Default is 1 hr. 
+`value`: Default value is 300 s. 
 
-`unit`: Hours. 
+`unit`: seconds. 
+
+### `lowerLimit` tag
+The `lowerLimit` is the lower loading limit below which a flag is immediately raised. 
+    
+***Attributes:***
+
+`value`: Default is 0.1 pu. 
+
+`unit`: Generator capacity per unit, PU. 
+
+### `upperLimit` tag
+The `upperLimit` is the upper loading limit above which a flag is immediately raised. 
+    
+***Attributes:***
+
+`value`: Default is 1 pu. 
+
+`unit`: Generator capacity per unit, PU. 
+
+### `minRunTime` tag
+The `minRunTime` tag is the minimum amount of time that the diesel generator should run online for before being brought offline. This will be followed except in situations which require the unit to be brought offline earlier to avoid critical situations. Default is 3600 s (1 hr). 
+    
+***Attributes:***
+
+`value`: Default is 3600 s. 
+
+`unit`: seconds. 
 
 ### `startTime` tag
 The `startTime` tag is the amount of time it takes a hot diesel generator to be brought online. This means cranking,  synchronizing, connecting and ramping to full load capability.  
@@ -120,14 +147,7 @@ The `startTime` tag is the amount of time it takes a hot diesel generator to be 
 
 `unit`: Seconds. 
 
-### `startCost` tag
-The `startCost` tag is the equivalent of the cost associated with starting the diesel generator in liters of diesel. This is used in the dispatch schedule to decide whether to switch or not. Default is 0. This should be updated to  minimize diesel switching. This will be divided by the 'minRunTime' to get an L/hr value that will be added to the  predicted fuel consumption of the diesel generators.
 
-***Attributes:***
-
-`value`: Default is 0.
-
-`unit`: Liters. 
 
 ### `ntaps` tag
 The `ntaps` tag describes the number of FIR filter taps to smooth the loading on the diesel generator using energy storage. This is used in conjunction with FIR filter parameters specified in `generalControlParametersInterface.xml`. A value of 0 indicates no filtering.
@@ -140,4 +160,12 @@ The `ntaps` tag describes the number of FIR filter taps to smooth the loading on
 
 # Inactive tags
 
+### `startCost` tag
+The `startCost` tag is is the equivalent of the cost associated with starting the diesel generator in kg of diesel. This is used in the dispatch schedule to decide whether to switch or not. Default is 0. This should be updated to minimize diesel switching. This will be divied by the 'minRunTime' to get an kg/s value that will be added to the predicted fuel consumption of the diesel generators.
+
+***Attributes:***
+
+`value`: Default is 0.
+
+`unit`: kg. 
 
