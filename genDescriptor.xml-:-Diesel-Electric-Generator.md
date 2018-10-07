@@ -2,6 +2,8 @@ For inherited tags that have not been modified please see the [`componentDescrip
 
 If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
 
+There are active tags that are implemented in the tool and inactive tags that are not implemented yet but allow for future functionality and expansion. 
+
 # Active tags
 
 ### `childOf` tag*
