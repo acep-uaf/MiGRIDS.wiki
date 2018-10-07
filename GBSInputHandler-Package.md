@@ -1,5 +1,5 @@
 # Introduction
-The input handler takes data files from the user, parses them according to input specifications and saves standard netCDF files with the data. The input data needs to be linked to component Descriptor files. An example of the process can be found in runDataImport.py.
+The input handler takes data files from the user, parses them according to input specifications and saves standard netCDF files with the data. The input data needs to be linked to component Descriptor files. An example of the process can be found in [runDataImport.py](https://github.com/acep-uaf/GBSTools/wiki/runDataImport).
 
 Figure 1 shows the general flow of the input handler. 
 
