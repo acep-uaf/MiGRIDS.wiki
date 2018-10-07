@@ -2,6 +2,22 @@ For inherited tags that have not been modified please see the [`componentDescrip
 
 If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
 
+There are active tags that are implemented in the tool and inactive tags that are not implemented but allow for future expansion and added functionality. 
+
+# Active tags
+
+### `minSRC` tag
+The `minSRC` tag is the fraction of the load that is the minimum coverage of Spinning Reserve required when this load is supplied in the grid.
+
+***Attributes:***
+
+`value`: 0.15 pu.
+
+`unit`: the units are per unit of the load, PU. 
+
+
+# Inactive tags
+
 ### `childOf` tag*
 The `childOf` tag names the direct parent. For the `loadDescriptor` implementation this is `componentDescriptorInterface`. 
 
