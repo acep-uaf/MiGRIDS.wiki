@@ -5,6 +5,8 @@ If a tag is inherited, but has been modified or limited in its use it is denoted
 This descriptor contains active and inactive tags. Active tags are currently implemented in the tool. Inactive tags allow for future expansion and functionality of the tool. 
 
 # Active tags
+### `childOf` tag*
+The `childOf` tag names the direct parent. For the `eesDescriptor` implementation this is `esDescriptor`implementation.
 
 ### `eesSrcTime` tag
 The `eesSrcTime` tag is the minimum amount of time that the ees must be able to discharge for at the current level of SRC that it is supplying. 
@@ -31,10 +33,7 @@ The `prevEesTime` tag defines how far back is used to assess what percentage of 
 
 `value`: Default is 24 hr.
 
-# Inactive Tags
-
-### `childOf` tag*
-The `childOf` tag names the direct parent. For the `eesDescriptor` implementation this is `esDescriptor`implementation. 
+# Inactive Tags 
 
 ### `isDCBus` tag
 This tag describes if the connection interface for this EESS is a DC or AC bus. Normally this would be a DC bus except for some kinetic energy storage systems. 
