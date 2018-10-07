@@ -1,10 +1,37 @@
 The general component description interface is found in `componentDescriptorInterface.xml`. The following tags are described in this file and should exist in any child. 
 
+There are active tags that are currently implemented in the tool and inactive tags that are not yet implemented but allow for future expansion and functionality. 
+
+# Active tags
+
 ## Root tag - `component`
 The root tag has to be present in any component description. 
 
 **Attributes**:
 `name`: the name under which the particular component is known.
+
+### `PInMaxPa` tag
+Describes the maximum real power the component can receive from the grid. This should be zero if the unit is a source.
+
+**Attributes:**
+
+`value`: the actual nameplate value. Use an integer number. Default value is 0. 
+
+`units`: units of the `value` attribute. This is a string. Default is kW.
+
+### `POutMaxPa` tag
+Describes the maximum real power the component can deliver to the grid. This should be zero if the unit is a sink.
+
+**Attributes:**
+
+`value`: the actual nameplate value. Use an integer number. Default value is 0. 
+
+`units`: units of the `value` attribute. This is a string. Default is kW. 
+
+
+
+
+# Inactive tags
 
 ### `type` tag
 The type tag describes the general component type, and hence it's general capabilities. The options are `sink`, `source`, `sink-source` and `grid`.
@@ -17,14 +44,7 @@ The type tag describes the general component type, and hence it's general capabi
 
 **`grid`**: this is a component that conducts electric energy.
 
-### `PInMaxPa` tag
-Describes the maximum real power the component can receive from the grid. This should be zero if the unit is a source.
-
-**Attributes:**
-
-`value`: the actual nameplate value. Use an integer number. Default value is 0. 
-
-`units`: units of the `value` attribute. This is a string. Default is kW. 
+ 
 
 ### `QInMaxPa` tag
 Describes the maximum reactive power the component can receive from the grid. This should be zero if the unit is a source.
@@ -35,14 +55,6 @@ Describes the maximum reactive power the component can receive from the grid. Th
 
 `units`: units of the `value` attribute. This is a string. Default is kvar. 
 
-### `POutMaxPa` tag
-Describes the maximum real power the component can deliver to the grid. This should be zero if the unit is a sink.
-
-**Attributes:**
-
-`value`: the actual nameplate value. Use an integer number. Default value is 0. 
-
-`units`: units of the `value` attribute. This is a string. Default is kW. 
 
 ### `QOutMaxPa` tag
 Describes the maximum reactive power the component can deliver to the grid. This should be zero if the unit is a sink.
