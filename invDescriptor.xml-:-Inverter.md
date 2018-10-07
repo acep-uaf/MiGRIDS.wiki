@@ -2,6 +2,10 @@ For inherited tags that have not been modified please see the [`componentDescrip
 
 If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
 
+This is not implemented in the tool yet. 
+
+# Inactive tags
+
 ### `childOf` tag*
 The `childOf` tag names the direct parent. For the `invDescriptor` implementation this is `componentDescriptorInterface`implementation. 
 
