@@ -35,6 +35,15 @@ The `eesUnderSrcTime` tag is the amount of time that eesUnderSrcLimit is measure
 
 `unit`: s.
 
+### `eesDispatchTime` tag
+The 'eesDispatchTime' tag is the minimum amount of time that the ESS must be able to supply the load for in order to be considered as an active discharge option in the diesel schedule. Units are in seconds. Default is 18000 s (5 hours).
+
+***Attributes:***
+
+`value`: Default is 18000. 
+
+`unit`: s.
+
 ### `prevEesTime` tag
 The `prevEesTime` tag defines how far back is used to assess what percentage of the current EES charge came from the diesel generator. This is used in the dispatch schedule to determine the cost of discharging the EES to supply the load for peak shaving or load leveling purposes. 
 
