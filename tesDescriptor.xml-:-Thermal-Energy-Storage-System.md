@@ -2,6 +2,7 @@ The file `tesDescriptor.xml` implements a generic energy storage description.
 
 Tags denoted by \* in their header are inherited without change from the [`componentDescriptorInterface.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/Component-Specification) or intermediate parents if applicable. Tags denoted with \# in their header are inherited with modification from the parent interface. All other tags are additions specific to this implementation. 
 
+# Active tags
 ## Root tag - `component`\*
 The root tag has to be present in any component description. 
 
@@ -18,6 +19,28 @@ thermal storage systems are 'sink'. They are can only absorb power.
 **Attributes:**
 
 `value`: this should be set to 'sink'. 
+
+### `setPointResponseRampRate`
+The `setPointResponseRampRate` tag is the response rate of the renewable energy setpoint for deviations in the power input into the TES from the setpoint power. Units are kW/(kW*s) and the default is 0.1. 
+
+**Attributes:**
+
+`value`: Default is 0.1 kW/(kW*s). 
+
+`unit`: kW/J.
+
+### `setPoint`
+The `setPoint` is the desired power input when there is adequate renewable energy online.
+
+**Attributes:**
+
+`value`: Default is 0.5 pu. 
+
+`unit`: Per unit of maximum TES power.
+
+
+
+# Inactive tags
 
 ### `thermalCapacity`
 Is the thermal capacity of the thermal storage. 
