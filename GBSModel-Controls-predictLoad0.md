@@ -1,1 +1,0 @@
-[predictLoad0](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Controls/predictLoad0.py) takes the average load over the past 1 hour as the predicted value for the future load. 
