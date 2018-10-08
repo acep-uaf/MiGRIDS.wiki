@@ -1,4 +1,3 @@
-# Introduction
 SampleProject1 starts off from the point where all the necessary input data is in netCDF files in `SampleProject/InputData/TimeSeriesData/ProcessedData` and the setup XML files are in in `SampleProject1/InputData/Setup`. 
 This tutorial will help you step through how to generate simulation runs, run the simulations and analyze the results. Download the directory SampleProject1 from [here](https://drive.google.com/drive/folders/1IVR2aOC_na_DCjExuiS8RXTEEgncjZ5K?usp=sharing). To get the same project with all the output files already generated, download SampleProject1Filled. 
 
