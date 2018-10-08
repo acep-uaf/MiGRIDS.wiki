@@ -1,1 +1,0 @@
-[genDispatch0](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Controls/genDispatch0.py) proportionally charges and discharges each [diesel generator](https://github.com/acep-uaf/GBSTools/wiki/Generator-Class) based on their maximum available power. 
