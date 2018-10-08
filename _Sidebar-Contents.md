@@ -1,4 +1,4 @@
-[**MicroGRIDS Tool Home**](https://github.com/acep-uaf/GBSTools/wiki/MicroGRIDS-Tool-Home)
+[**MicroGRIDS Tool Home**](https://github.com/acep-uaf/MicroGRIDS/wiki/MicroGRIDS-Tool-Home)
 
 bulleted list for major packages; + for first level subpackages; * for second level subpackages
 
