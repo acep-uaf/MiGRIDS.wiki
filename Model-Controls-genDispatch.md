@@ -2,7 +2,7 @@
 The `gesDispatch` modules are used to dispatch the [diesel generators](https://github.com/acep-uaf/GBSTools/wiki/Generator-Class) (`gen`) in a [powerhouse](https://github.com/acep-uaf/GBSTools/wiki/Powerhouse-Class) (`ph`). If a `genDispatch` module is created, then it needs to follow the description below. 
 
 # Input Variables
-Input variables depend on which `genDispatch` module is being used. The input variables will be put into the [projectGenDispatchInputs](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Setup-projectGenDispatchInputs) XML file corresponding to that particular `genDispatch`. For example, the input variables for [genDispatch0](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Controls/genDispatch0.py) will be stored in [projectGenDispatch0Inputs](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Resources/Setup/projectGenDispatch0Inputs.xml). Note that there are no inputs for `genDispatch0`. 
+Input variables depend on which `genDispatch` module is being used. The input variables will be put into the [projectGenDispatchInputs](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Setup-projectGenDispatchInputs) XML file corresponding to that particular `genDispatch`. For example, the input variables for [genDispatch0](https://github.com/acep-uaf/GBSTools/blob/master/MicroGRIDS/Model/Controls/genDispatch0.py) will be stored in [projectGenDispatch0Inputs](https://github.com/acep-uaf/GBSTools/blob/master/MicroGRIDS/Model/Resources/Setup/projectGenDispatch0Inputs.xml). Note that there are no inputs for `genDispatch0`. 
 
 # Functions
 ## runDispatch
@@ -18,4 +18,4 @@ Input variables depend on which `genDispatch` module is being used. The input va
 
 # Modules
 The `genDispatch` modules included in this software include: 
-* [genDispatch0](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-genDispatch0): proportional dispatch
+* [genDispatch0](https://github.com/acep-uaf/GBSTools/wiki/Model-Controls-genDispatch0): proportional dispatch
