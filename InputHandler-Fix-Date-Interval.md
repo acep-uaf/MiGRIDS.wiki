@@ -10,7 +10,7 @@ This function upsamples or downsamples the data to the desired measurement frequ
 **interval**: A string specifying the desired sampling interval following pandas time interval specifications. Interval is a string with time units. (i.e. '30s' for 30 seconds, '1T' for 1 minute)
 
 ### Output
-    A DataClass object in which the cleaned dataframe is now either upsampled or downsampled based on the specified input time interval and original sampling interval.
+A DataClass object in which the cleaned dataframe is now either upsampled or downsampled based on the specified input time interval and original sampling interval.
 
 
 ## `isInline`
@@ -23,4 +23,4 @@ checkDataGaps looks for gaps in the timestamp index that is greater than the med
 **s** [pandas.Series] the series to evaluate
 
 ### Outputs
-    [pandas.Series] series with gaps filled with NA
+[pandas.Series] series with gaps filled with NA
