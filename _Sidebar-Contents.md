@@ -24,4 +24,4 @@ bulleted list for major packages; + for first level subpackages; * for second le
 
 [**TestScripts Home**](https://github.com/acep-uaf/GBSTools/wiki/TestScripts-Home)
 
-[**Project Tutorial**}(https://github.com/acep-uaf/GBSTools/wiki/Project-tutorials)
+[**Project Tutorials**](https://github.com/acep-uaf/GBSTools/wiki/Project-tutorials)
