@@ -10,7 +10,7 @@ bulleted list for major packages; + for first level subpackages; * for second le
 +[Controls](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Controls-Package)
 +[Components](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Components-Package)
 +[Operational](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Operational-Package)
-- [**GBSAnalyzer Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-Package)
+- [**Analyzer Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-Package)
 +[CurveAssemblers](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-CurveAssemblers-Package)
 +[DataRetrievers](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataRetrievers)
 +[DataWriters](https://github.com/acep-uaf/GBSTools/wiki/GBSAnalyzer-DataWriters)
