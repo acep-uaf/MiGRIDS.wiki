@@ -13,7 +13,7 @@ The InputHandler package consists of 5 main operations:
 
 * Missing or bad data needs to get replaced with good data [fixBadData](https://github.com/acep-uaf/GBSTools/wiki/InputHandler-Fix-Data). When possible data from another time period is used to replace bad data. If replacement data is not available new data is simulated.
 
-* The records need to be either up sampled or down sampled to the desired time step used in the GBSModel package [fixDataInterval](https://github.com/acep-uaf/GBSTools/wiki/InputHandler-Fix-Date-Interval).
+* The records need to be either up sampled or down sampled to the desired time step used in the Model package [fixDataInterval](https://github.com/acep-uaf/GBSTools/wiki/InputHandler-Fix-Date-Interval).
 
 * Once the input dataframe is generated a netcdf file is required for each column of data [dataframe2netcdf](https://github.com/acep-uaf/GBSTools/wiki/InputHandler-netcdf).
 
