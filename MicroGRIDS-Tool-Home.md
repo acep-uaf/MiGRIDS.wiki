@@ -16,7 +16,7 @@ This package handles data sources and ensures proper conversion to defined netCD
 This package contains the main time-series energy balance model. Sub-packages contain component and control descriptions for various units, dispatch controllers, etc. 
 
 ## Analyzer
-The [GBS Analyzer Package](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSAnalyzer-Package) contains routines to analyze input and output data, convert units, and to develop data compliant with model resolution requirements, e.g., fuel and wind power curves based on simpler inputs. 
+The [Analyzer Package](https://github.com/mmuellerstoffels/GBSTools/wiki/Analyzer-Package) contains routines to analyze input and output data, convert units, and to develop data compliant with model resolution requirements, e.g., fuel and wind power curves based on simpler inputs. 
 
 ## Optimizer
 
