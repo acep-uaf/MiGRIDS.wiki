@@ -53,6 +53,7 @@ This contains the net cdf time-series output files for this simulation run. They
 This contains figures of plots of the time series for this run. 
 
 # Project flow
+This section goes over the flow of a project. See the [tutorials page](https://github.com/acep-uaf/GBSTools/wiki/Project-tutorials) for projects that have already been set up for examples. 
 
 ## Import time series data
 Run `runDataImport`. This processes raw time series data and saves the processed data into the `InputData/TimeSeriesData/ProcessedData`.
