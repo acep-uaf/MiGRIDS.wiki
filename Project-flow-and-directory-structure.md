@@ -24,7 +24,7 @@ Contains the raw timeseries files.
 ### /TimeSeriesData/ProcessedData: 
 Contains the processed time-series data files. These are created by running `runDataImport.py`. These are used to run the simulations. 
 
-## MicroGRIDS/GBSProjects/ProjectName/OutputData:
+## MicroGRIDS/MicroGRIDSProjects/ProjectName/OutputData:
 ### /SetX:
 Contains the setup and output data for a set of simulations. `X` refers to the set number. Files include:
 #### `ProjectNameSetXAttributes.xml`: 
