@@ -1,0 +1,1 @@
+[wtgDispatch0](https://github.com/acep-uaf/GBSTools/blob/master/MicroGRIDS/Model/Controls/wtgDispatch0.py) proportionally loads the wind turbines based on their available power. 

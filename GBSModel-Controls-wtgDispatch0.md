@@ -1,1 +1,0 @@
-[wtgDispatch0](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/GBSModel/Controls/wtgDispatch0.py) proportionally loads the wind turbines based on their available power. 
