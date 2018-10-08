@@ -17,7 +17,7 @@ A DataClass object in which the cleaned dataframe is now either upsampled or dow
 
 ### Description
 
-checkDataGaps looks for gaps in the timestamp index that is greater than the median sampling interval new records will have NA for values.
+This function looks for missing data and repeated values indicating the sensor was not actually collecting data for the indicated timestamp. It calls checkDataGaps  to looks for gaps in the timestamp index that is greater than the median sampling interval and adds empty records where needed. The new records are filled with NA's and treated like inline data.
 
 ### Inputs
 **s** [pandas.Series] the series to evaluate
