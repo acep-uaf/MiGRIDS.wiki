@@ -23,7 +23,7 @@ from user interface through controller.If setupInfo is none then csv files are a
 **setupInfo**: [ModelSetupInformation] a model of setup information collected from the user interface.
 
 ### Outputs
-    None
+None
 
 ## `fillProjectDataFromCSV`
 
