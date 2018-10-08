@@ -2,7 +2,7 @@
 
 bulleted list for major packages; + for first level subpackages; * for second level subpackages
 
-- [**InputHandler Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/GBSInputHandler-Package)
+- [**InputHandler Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/InputHandler-Package)
 - [**Model Package**](https://github.com/mmuellerstoffels/GBSTools/wiki/Model-Package)
 +[Resources](https://github.com/mmuellerstoffels/GBSTools/wiki/Model-Resources-Package)
 *[Components](https://github.com/mmuellerstoffels/GBSTools/wiki/Model-Resource-Components-Package)
