@@ -3,7 +3,7 @@ The module `getRunMetaData` contains the functions `getRunMetaData` and `loadRes
 ## projectSetDir Inputs
 **projectSetDir**: the directory of the project set, such as `projectName/OutputData/Setx` where `x` is the set identifier. 
 
-**runs**: The simulation runs to analyze. This is a list of integers corresponding to the set numnbers. 
+**runs**: The simulation runs to analyze. This is a list of integers corresponding to the set numbers. 
 
 ## loadResults Input and Output
 **fileName**: The filename of the netCDF file to load results from.
