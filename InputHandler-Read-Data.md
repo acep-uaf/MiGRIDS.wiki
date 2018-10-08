@@ -8,9 +8,9 @@ Cycles through a list of files in CSV format and imports them into a single data
 
 ### Inputs
 
-    inputDict [Dictionary] with attribute of fileName and attributes needed in readAvecCSV (see below).
+**inputDict**: [Dictionary] with attribute of fileName and attributes needed in readAvecCSV (see below).
 ### Outputs
-    pandas.DataFrame with data from all input files.
+pandas.DataFrame with data from all input files.
 
 ## `readDataFile`
 ### Description
