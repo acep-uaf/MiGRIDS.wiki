@@ -4,7 +4,7 @@ The goal of runDataImport is to take data from the user, check it for bad or mis
 
 This is run after the project files have been initiated (initiateProject.py) and filled (fillProjectData.py). Or a project folder, with setup.xml and component descriptor xmls have been filled in manually. 
 
-This script runs through the following 4 steps to get your data ready for the GBSModel package.
+This script runs through the following 4 steps to get your data ready for the Model package.
 
   - Read data files into a single dataframe
   - Fix missing and bad data within the dataframe
@@ -30,7 +30,7 @@ inputDictionary = readSetupFile(fileName)
 df, listOfComponents = mergeInputs(inputDictionary)
 ```
 
-df is a pandas.DataFrame object with columns representing each component and a datetime index. listOfComponents is a list of Component objectss. Each Component contains attributes read from the component descriptor files. 
+df is a pandas.DataFrame object with columns representing each component and a datetime index. listOfComponents is a list of Component objects. Each Component contains attributes read from the component descriptor files. 
 
 You can review the imported raw data by plotting it (matplotlib) and using looking at data metrics.
 
@@ -93,7 +93,7 @@ pickle.dump(df_fixed_interval, open("df_fixed_interval.p","wb"))
 ```
 
 # Generate netCDFs.
-GBSModel package requires data inputs as netcdf files.
+Model package requires data inputs as netcdf files.
 
 [dataframe2netcdf](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-netcdf) requires component information in the form of a dictionary
 ```sh
