@@ -11,4 +11,4 @@ When creating a set of simulations to run, a [set attributes](https://github.com
 
 After generating simulation runs, [runSimulation.py](https://github.com/acep-uaf/GBSTools/wiki/runSimulation) is run to run the simulations. See the [Project flow and directory structure](https://github.com/acep-uaf/GBSTools/wiki/Project-flow-and-directory-structure) and [tutorials](https://github.com/acep-uaf/GBSTools/wiki/Project-tutorials) pages for more information on setting up and running simulations in a project. 
 
-![A diagram showing the relationship between setup xml files.](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/Resources/documentationImages/Setup%20xml%20files%201.png)
+![A diagram showing the relationship between setup xml files.](https://github.com/acep-uaf/GBSTools/blob/master/MicroGRIDS/Resources/documentationImages/Setup%20xml%20files%201.png)
