@@ -7,7 +7,7 @@ Figure 1 shows the general flow of the input handler.
 
 The InputHandler package consists of 5 main operations:
 
-* A project needs to be initiated to establish the appropriate file structure through [initiateProject](https://github.com/acep-uaf/GBSTools/wiki/InputHandler-initiate).
+* A project needs to be initiated to establish the appropriate file structure through [initiateProject](https://github.com/acep-uaf/GBSTools/wiki/InputHandler-initiateProject).
 
 * Data gets loaded in its raw form depending on input formats specified [mergeInputs](https://github.com/acep-uaf/GBSTools/wiki/InputHandler-Data-Import).
 
