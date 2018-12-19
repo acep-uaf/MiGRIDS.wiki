@@ -1,5 +1,10 @@
+Docker image development steps:
 
 * Install Docker
+* Windows users
+  * Install WSL Ubuntu 18.04
+  * Install docker within WLS environment
+  * Connect WSL linux docker to the Windows Docker service
 * Clone the repo
 * Build a microgrids docker container
 ```
