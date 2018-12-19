@@ -3,7 +3,12 @@ Docker image development steps:
 * Install Docker
 * Windows users
   * Install WSL Ubuntu 18.04
-  * Install docker within WLS environment
+    * Open Powershell as **Administrator** and run:  
+    `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+  * Open Windows App Store
+    * Search for "Ubuntu" and install Ubuntu 18.04
+* Launch WSL Ubuntu 18.04 and install docker
+  * Install docker within WLS environment - [See Details](https://gist.github.com/dayne/313981bc3ee6dbf8ee57eb3d58aa1dc0#file-2-wsl-docker-md)
   * Connect WSL linux docker to the Windows Docker service
 * Clone the repo
 * Build a microgrids docker container
