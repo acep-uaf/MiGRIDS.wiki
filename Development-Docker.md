@@ -1,7 +1,8 @@
 Docker image development steps:
 
 * Install Docker
-* Windows users
+  * [Download Docker CE Desktop for windows](https://hub.docker.com/editions/community/docker-ce-desktop-windows) and install.
+* Setup Windows Subsystem for Linux (WSL):
   * Install WSL Ubuntu 18.04
     * Open Powershell as **Administrator** and run:  
     `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
