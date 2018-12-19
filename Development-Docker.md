@@ -10,3 +10,14 @@ docker build . -t microgrids
 docker run -it -v ${PWD}:/microgrids microgrids python3 /microgrids/TestScripts/generateRunsSandbox.py
 ```
 
+---
+
+Draft user instructions for using the tutorial data to test MicroGRIDS.
+* install docker
+* download tutorial data and unzip to LOCATION
+* set environment variable MICROGRIDS_DATA=LOCATION
+* create an alias for microgrids
+  `alias microgrids='docker run -it -v $MICROGRIDS_DATA:/data -v ${PWD}:/pwd microgrids'`
+* open (powershell) to the tutorial data
+* run microgrids (set up an alias for microgrids docker run)
+
