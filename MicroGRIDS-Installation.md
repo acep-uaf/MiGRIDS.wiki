@@ -11,7 +11,8 @@ Setting up MicroGRIDS on a modern Ubuntu system is straight forward.  The follow
 ```
 sudo apt update 
 sudo apt upgrade -y
-sudo apt install python3-hd5netcdf python3-netcdf4 python3-pandas git tmate
+sudo apt install python3-hd5netcdf python3-netcdf4 python3-pandas \
+         python3-distutils git tmate
 ```
 
 **Clone latest MicroGRID:S**
