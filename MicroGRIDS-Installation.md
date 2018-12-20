@@ -27,11 +27,11 @@ echo "export PYTHONPATH=${PYTHONPATH}:${PWD}" >> ${HOME}/.bashrc
 > **Note:** Logout of this session and login again and then verify the environmental setting for MicroGRIDS was set correctly by with:  
 >  `echo $PYTHONPATH`
 
-Ready to run MicroGRIDS.  You can verify your environment is working by running:
-
+MicroGRIDS should be ready to run.  You can verify this with our test script:
 ```
 cd MicroGRIDS
-./
+./TestScripts/sanity-check.sh
+```
 
 ## Windows Setup
 
