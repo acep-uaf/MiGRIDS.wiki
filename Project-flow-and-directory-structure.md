@@ -1,7 +1,7 @@
 # Project Directory Structure
 The following figure gives a sample project directory structure. The following section go into more depth for the files stored in each section. See the [Model Resources](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Package) page for more information of the setup files that go into a project directory. 
 
-![Directory layout of a project. ](MicroGRIDS/MicroGRIDS/Resources/documentationImages/project_folder_structure.png)
+![Directory layout of a project. ](https://github.com/acep-uaf/MicroGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/project_folder_structure.png)
 
 
 ## Projects/ProjectName/InputData:
