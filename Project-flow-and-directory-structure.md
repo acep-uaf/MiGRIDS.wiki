@@ -1,7 +1,7 @@
 # Project Directory Structure
 The following figure gives a sample project directory structure. The following section go into more depth for the files stored in each section. See the [Model Resources](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Package) page for more information of the setup files that go into a project directory. 
 
-![Directory layout of a project. ](https://github.com/acep-uaf/GBSTools/blob/master/GBSTool/Resources/documentationImages/project_folder_structure.png)
+![Directory layout of a project. ](MicroGRIDS/MicroGRIDS/Resources/documentationImages/project_folder_structure.png)
 
 
 ## Projects/ProjectName/InputData:
@@ -76,7 +76,7 @@ Run `runSimulation` to run each simulation. Multiple instances of this can be ru
 Run `getRunMetaData` to get a performance summary for the simulation run. This saves the results into an SQL database in the set directory named `setXResults.db`. Inside the database, there is a table called `Results` which has the column headers: 'Generator Import kWh','Generator Charging kWh','Generator Switching','Generator Loading','Generator Fuel Consumption kg','Wind Power Import kWh','Wind Power Spill kWh','Wind Power Charging kWh','Energy Storage Discharge kWh','Energy Storage Charge kWh','Energy Storage SRC kWh'. As other components are added to the simulation, they will need to be added to this table. A possible change in the future is to make separate tables for each component. The row indices correspond to the simulation run number. 
 
 ## Back to Controller/Optimizer 
-The controller or optimizer should then decide which changes to make, create a new set directory with those changes, and repeat. 
+The controller, optimizer or user can then decide which changes to make, create a new set directory with those changes, and repeat. 
 
 
 
