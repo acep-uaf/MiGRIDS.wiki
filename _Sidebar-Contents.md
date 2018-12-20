@@ -1,4 +1,4 @@
-[MicroGRIDS Wiki](g)
+[MicroGRIDS Wiki](Home)
 [**MicroGRIDS Tool Home**](gMicroGRIDS-Tool-Home)
 
 bulleted list for major packages; + for first level subpackages; * for second level subpackages
