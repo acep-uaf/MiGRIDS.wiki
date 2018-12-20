@@ -39,7 +39,7 @@ We recommend using the new [Windows Subsystem for Linux](https://docs.microsoft.
 3) Open Ubuntu 18.04 - the first launch will take some time.  
   * Once open right click on the task bar icon and `pin to taskbar`.  
 
-Once that is completed you can follow along, exactly, the steps for an [Ubuntu Setup](ubuntu-setup).
+Once that is completed you can follow along, exactly, the steps for an [Ubuntu Setup](#ubuntu-setup).
 
 ## Mac Setup
 
