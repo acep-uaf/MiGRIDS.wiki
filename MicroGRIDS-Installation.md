@@ -24,8 +24,14 @@ cd MicroGRIDS
 echo "export PYTHONPATH=${PYTHONPATH}:${PWD}" >> ${HOME}/.bashrc
 ```
 
-> Note: Logout of this session and login again.  Then verify the environmental setting for MicroGRIDS was set correctly by with:  
+> **Note:** Logout of this session and login again and then verify the environmental setting for MicroGRIDS was set correctly by with:  
 >  `echo $PYTHONPATH`
+
+Ready to run MicroGRIDS.  You can verify your environment is working by running:
+
+```
+cd MicroGRIDS
+./
 
 ## Windows Setup
 
@@ -47,4 +53,4 @@ _Work in progress - contact us if you are interested in this_
 
 ## Docker Setup
 
-We are working on a docker package for MicroGRIDS. Currently we have a working copy for users in Mac/Linux. 
+We are working on a docker package for MicroGRIDS. Currently we have a working copy for users in Mac/Linux. Check progress on the [Development-Docker] page. 
