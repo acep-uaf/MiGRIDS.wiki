@@ -2,8 +2,8 @@ This sub-package contains methods to estimate sufficiently dense performance dat
 
 The following curve assemblers are implemented:
 
-* [esLossMapAssembler](https://github.com/acep-uaf/GBSTools/wiki/Analyzer-CurveAssemblers-esLossMapAssembler)
-* [generateTimeSeriesFromTransitionMatrix](https://github.com/acep-uaf/GBSTools/wiki/Analyzer-CurveAssemblers-generateTimeSeriesFromTransitionMatrix)
-* [genFuelCurveAssembler](https://github.com/acep-uaf/GBSTools/wiki/Analyzer-CurveAssemblers-genFuelCurveAssemblers)
-* [wtgCurveAssembler](https://github.com/mmuellerstoffels/GBSTools/wiki/wtgCurveAssembler) 
+* [esLossMapAssembler](Analyzer-CurveAssemblers-esLossMapAssembler)
+* [generateTimeSeriesFromTransitionMatrix](Analyzer-CurveAssemblers-generateTimeSeriesFromTransitionMatrix)
+* [genFuelCurveAssembler](Analyzer-CurveAssemblers-genFuelCurveAssemblers)
+* [wtgCurveAssembler](wtgCurveAssembler) 
 

@@ -1,4 +1,4 @@
-For inherited tags that have not been modified please see the [`esDescriptor.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/esDescriptor.xml-:-Energy-Storage-System) documentation. 
+For inherited tags that have not been modified please see the [`esDescriptor.xml`](esDescriptor.xml-:-Energy-Storage-System) documentation. 
 
 If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
 

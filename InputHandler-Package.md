@@ -3,7 +3,7 @@ The input handler takes data files from the user, parses them according to input
 
 Figure 1 shows the general flow of the input handler. 
 
-![Figure 1: Input Handler flow diagram. ](https://github.com/mmuellerstoffels/GBSTools/blob/master/MicroGRIDS/Resources/documentationImages/GBS%20InputHandler.png)
+![Figure 1: Input Handler flow diagram. ](https://github.com/acep-uaf/GBSTools/blob/master/MicroGRIDS/Resources/documentationImages/GBS%20InputHandler.png)
 
 The InputHandler package consists of 5 main operations:
 

@@ -8,9 +8,9 @@ The major class in Optimizer is the `optimize` in [optimize.py](https://github.c
 
 Additional sub-packages in the Optimizer package are Resources, FitnessFunctions, and OptimizationBoundaryCalculators. 
 
-The **Resources** package contains the configuration file template ([optimizerConfig.xml](https://github.com/mmuellerstoffels/GBSTools/wiki/optimizerConfig.xml)) for optimize.py configuration. A configured copy of this file has to be available for any project that optimization is intended to be performed for and should be located in `<ProjectName>/InputData/Setup/`. 
+The **Resources** package contains the configuration file template ([optimizerConfig.xml](optimizerConfig.xml)) for optimize.py configuration. A configured copy of this file has to be available for any project that optimization is intended to be performed for and should be located in `<ProjectName>/InputData/Setup/`. 
 
-The **FitnessFunctions** package contains the interface to calculate optimizer iteration fitness based on optimization objectives. The interface and current implementations are bundled in [getFitness.py](https://github.com/mmuellerstoffels/GBSTools/wiki/getFitness.py). 
+The **FitnessFunctions** package contains the interface to calculate optimizer iteration fitness based on optimization objectives. The interface and current implementations are bundled in [getFitness.py](getFitness.py). 
 
 The **OptimizationBoundaryCalculators** package contains an interface and implementations for determining initial estimates of the range of power and energy values that should be used during optimization. The interface is contained in [getOptimizationBoundaries.py](../wiki/getOptimizationBoundaries.py). 
 

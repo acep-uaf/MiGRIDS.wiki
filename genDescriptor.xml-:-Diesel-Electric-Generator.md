@@ -1,4 +1,4 @@
-For inherited tags that have not been modified please see the [`componentDescriptorInterface.xml`](https://github.com/mmuellerstoffels/GBSTools/wiki/componentDescriptorInterface.xml) documentation. 
+For inherited tags that have not been modified please see the [`componentDescriptorInterface.xml`](componentDescriptorInterface.xml) documentation. 
 
 If a tag is inherited, but has been modified or limited in its use it is denoted with an * in the title.
 
