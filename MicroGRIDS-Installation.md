@@ -15,7 +15,7 @@ sudo apt install python3-hd5netcdf python3-netcdf4 python3-pandas \
          python3-distutils git tmate
 ```
 
-**Clone latest MicroGRID:S**
+**Clone latest MicroGRIDS**
 
 The following clones the latest version of MicroGRIDS.  You will need to add the location you put MicroGRIDS to your `PYTHONPATH` environment variable, the echo line will add that to your `.bashrc`.
 
@@ -54,4 +54,4 @@ _Work in progress - contact us if you are interested in this_
 
 ## Docker Setup
 
-We are working on a docker package for MicroGRIDS. Currently we have a working copy for users in Mac/Linux. Check progress on the [Development-Docker] page. 
+We are working on a docker package for MicroGRIDS. Currently we have a working copy for users in Mac/Linux. Check progress on the [Docker Development](Development-Docker) page. 
