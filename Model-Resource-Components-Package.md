@@ -20,28 +20,26 @@ The following lists, in alphabetical order, implementations of the root interfac
 ### `controlledLoadDescriptor.xml` : Controlled Load
 The [`controlledLoadDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/controlledLoadDescriptor.xml-:-Controlled-Load) file implements a generic controlled load. 
 
-[[`controlledLoadDescriptor.xml-:-Controlled-Load`]]
-
 ### `eesDescriptor.xml` : Electrical Energy Storage System 
-The [`eesDescriptor.xml`](/eesDescriptor.xml-:-Electrical-Energy-Storage-System) file implements a generic electrical energy storage system.
+The [`eesDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/eesDescriptor.xml-:-Electrical-Energy-Storage-System) file implements a generic electrical energy storage system.
 
 ### `esDescriptor.xml` : Energy Storage System 
-The [`esDescriptor.xml`](esDescriptor.xml-:-Energy-Storage-System) file implements a generic energy storage system. It has two children that are more specific for electrical and thermal energy storage respectively. 
+The [`esDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/esDescriptor.xml-:-Energy-Storage-System) file implements a generic energy storage system. It has two children that are more specific for electrical and thermal energy storage respectively. 
 
 ### `genDescriptor.xml` : Diesel Electric Generator
 The [`genDescriptor.xml`](genDescriptor.xml-:-Diesel-Electric-Generator) file implements a generic diesel electric generator.
 
 ### `invDescriptor.xml` : Inverter
-The [`invDescriptor.xml`](invDescriptor.xml-:-Inverter) file implements a generic inverter. 
+The [`invDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/invDescriptor.xml-:-Inverter) file implements a generic inverter. 
 
 ### `loadDescriptor.xml` : Generic Load
-The [`loadDescriptor.xml`](loadDescriptor.xml-:-Generic-Load) file implements a generic non-controlled load. 
+The [`loadDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/loadDescriptor.xml-:-Generic-Load) file implements a generic non-controlled load. 
 
 ### `wtgDescriptor.xml` : Wind Turbine Generator
-The [`wtgDescriptor.xml`](wtgDescriptor.xml-:-Wind-Turbine-Generator) file implements a generic wind turbine generator.
+The [`wtgDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/wtgDescriptor.xml-:-Wind-Turbine-Generator) file implements a generic wind turbine generator.
 
 ### `tesDescriptor.xml` : Thermal Energy Storage System
-The [`tesDescriptor.xml`](tesDescriptor.xml-:-Thermal-Energy-Storage-System) file implements a generic thermal energy storage system.
+The [`tesDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/tesDescriptor.xml-:-Thermal-Energy-Storage-System) file implements a generic thermal energy storage system.
 
 
 
