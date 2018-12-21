@@ -2,7 +2,7 @@
 The `gesDispatch` modules are used to dispatch the [diesel generators](Generator-Class) (`gen`) in a [powerhouse](Powerhouse-Class) (`ph`). If a `genDispatch` module is created, then it needs to follow the description below. 
 
 # Input Variables
-Input variables depend on which `genDispatch` module is being used. The input variables will be put into the [projectGenDispatchInputs](GBSModel-Resources-Setup-projectGenDispatchInputs) XML file corresponding to that particular `genDispatch`. For example, the input variables for [genDispatch0](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Controls/genDispatch0.py) will be stored in [projectGenDispatch0Inputs](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Resources/Setup/projectGenDispatch0Inputs.xml). Note that there are no inputs for `genDispatch0`. 
+Input variables depend on which `genDispatch` module is being used. The input variables will be put into the [projectGenDispatchInputs](Model-Resources-Setup-projectGenDispatchInputs) XML file corresponding to that particular `genDispatch`. For example, the input variables for [genDispatch0](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Controls/genDispatch0.py) will be stored in [projectGenDispatch0Inputs](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Resources/Setup/projectGenDispatch0Inputs.xml). Note that there are no inputs for `genDispatch0`. 
 
 # Functions
 ## runDispatch

@@ -21,7 +21,7 @@ Calls the appropriate read method (CSV or MET) and compiles these data into a st
 
 **inputSpecification**: [String] indicating the input format of the data. Currently the only recognized input is 'AVEC'. 
 
-**fileLocation**: [String] The directory where the data files are stored. It is either absolute or relative to the GBS project InputData directory. Default is the InputData directory. 
+**fileLocation**: [String] The directory where the data files are stored. It is either absolute or relative to the MiGRIDS project InputData directory. Default is the InputData directory. 
 
 **fileType**: [String]The file type of input data files. All files of this type will be read from the fileLocation directory. Default is 'csv'. 
 

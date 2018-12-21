@@ -5,7 +5,7 @@ Where tuples of triples are concerned, each member of the multiple shall be assi
 
 The entity-relational-diagram below gives and overview of tags and inheritance.
 
-![ERD of Descriptor files](/acep-uaf/MiGRIDS/blob/master/GBSTool/Resources/documentationImages/ERD%20for%20GBSTool%20Component%20Descriptors.png)
+![ERD of Descriptor files](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/ERD%20for%20GBSTool%20Component%20Descriptors.png)
 
 The following lists and links the available **descriptor** files.
 

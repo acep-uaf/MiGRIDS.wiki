@@ -8,7 +8,7 @@ This script runs through the following 4 steps to get your data ready for the Mo
 
   - Read data files into a single dataframe
   - Fix missing and bad data within the dataframe
-  - standardize the timestep within the dataframe to the desired timestep to use in GBSModel. Default is 1 second.
+  - standardize the timestep within the dataframe to the desired timestep to use in MiGRIDS. Default is 1 second.
   - Generate netCDFs
 
 # Read data files
@@ -23,7 +23,7 @@ Create a dictionary of of input values read from the setup.xml.
 inputDictionary = readSetupFile(fileName)
 ```
 ### Import the data files.
-[mergeInputs](GBSInputHandler-Data-Import) combines files from each input folder. 
+[mergeInputs](InputHandler-Data-Import) combines files from each input folder. 
  Files of the specified format in setup.xml 'fileFormat' and specified 'fileLocation' are read into a single dataframe with the specified column names. Column names are created by cancatonating component name with its attribute.
 
 ```sh
@@ -66,7 +66,7 @@ inFile.close()
 
 # Fix missing or bad data
 Bad or missing data can occur when sensors go offline or incorrectly record data.
-[fixBadData](GBSInputHandler-Fix-Data) attempts to identify these time periods and replace the records with good data from elsewhere in the dataframe.
+[fixBadData](InputHandler-Fix-Data) attempts to identify these time periods and replace the records with good data from elsewhere in the dataframe.
 - The runTimeSteps argument can be used to truncate the dataframe to a range of target dates to model. Replacement data is drawn from the entire dataframe before it gets truncated.
 
 ```sh
@@ -85,7 +85,7 @@ If the timestep in the raw data is at a higher resolution that the desired model
 ```sh
 df_fixed_interval = fixDataInterval(df_fixed,inputDictionary['outputInterval'])
 ```
-The resulting DataClass object can be used to generate input netcdf files for GBSModel package.
+The resulting DataClass object can be used to generate input netcdf files for MiGRIDS Model package.
 ## Save the data object
 Save the resulting DataClass object in case you need it later.
 ```sh
@@ -95,7 +95,7 @@ pickle.dump(df_fixed_interval, open("df_fixed_interval.p","wb"))
 # Generate netCDFs.
 Model package requires data inputs as netcdf files.
 
-[dataframe2netcdf](GBSInputHandler-netcdf) requires component information in the form of a dictionary
+[dataframe2netcdf](InputHandler-netcdf) requires component information in the form of a dictionary
 ```sh
 d = {}
 for c in listOfComponents:

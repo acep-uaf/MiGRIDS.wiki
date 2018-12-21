@@ -1,4 +1,4 @@
-The `optimizerConfig.xml` file is the template for any configuration file for the optimization routines. The actual configuration file should be located in `GBSProjects/<myProjectName>/InputData/Setup/` and called `optimizerConfig<myProjectName>.xml`. Without such a file optimization fails. 
+The `optimizerConfig.xml` file is the template for any configuration file for the optimization routines. The actual configuration file should be located in `MicroGRIDSProjects/<myProjectName>/InputData/Setup/` and called `optimizerConfig<myProjectName>.xml`. Without such a file optimization fails. 
 
 The following describes the various tags, their function and default values where warranted. 
 
@@ -80,13 +80,13 @@ The attribute 'mode' describes how to reconcile the estimated envelope with the 
 Fraction of total load that always should be kept as SRC. Default value is 0.15.
 
 **`minDuration` Tag** 
-Time in seconds that the GBS has to cover SRC. Units: seconds. Default value is 60 seconds
+Time in seconds that the energy storage has to cover SRC. Units: seconds. Default value is 60 seconds
 
 **`minPercent` Tag**
-Minimum percentile as a fraction that the GBS has to be able to cover SRC. Units: none. Default value is 0.7. 
+Minimum percentile as a fraction that the energy storage has to be able to cover SRC. Units: none. Default value is 0.7. 
 
 **`maxPercent` Tag**
-Maximum percentile as a fraction that the GBS has to be able to cover SRC. Units: none. Default value is 0.99.
+Maximum percentile as a fraction that the energy storage has to be able to cover SRC. Units: none. Default value is 0.99.
 
 **`maxMargin` Tag**
 The margin put on the maximum power calculated as a fraction. Units: none. Default value: 1.10.

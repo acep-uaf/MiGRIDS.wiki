@@ -1,6 +1,6 @@
 Retrieve base case data and meta data required for initial estimate of search space boundaries and data sparsing.
 
-FUTUREFEATURE: Note that this does its own load calculation, which may be redundant or differ from load calculations done in the GBSInputHandler. This should be revisited in the future.
+FUTUREFEATURE: Note that this does its own load calculation, which may be redundant or differ from load calculations done in the InputHandler. This should be revisited in the future.
 
 # Inputs
 **projectName**: The name of the base case project. 
