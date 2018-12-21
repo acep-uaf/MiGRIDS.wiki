@@ -20,7 +20,7 @@ The following lists, in alphabetical order, implementations of the root interfac
 ### `controlledLoadDescriptor.xml` : Controlled Load
 The [`controlledLoadDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/controlledLoadDescriptor.xml-:-Controlled-Load) file implements a generic controlled load. 
 
-`[[controlledLoadDescriptor.xml-:-Controlled-Load]]`
+[[`controlledLoadDescriptor.xml-:-Controlled-Load`]]
 
 ### `eesDescriptor.xml` : Electrical Energy Storage System 
 The [`eesDescriptor.xml`](/eesDescriptor.xml-:-Electrical-Energy-Storage-System) file implements a generic electrical energy storage system.
