@@ -18,7 +18,7 @@ The root interface for all components is described in [`componentDescriptorInter
 The following lists, in alphabetical order, implementations of the root interface. Generally, a generic implementation for a particular component exists. Note though that for specific model runs, it is desirable to update these generic descriptors as much as possible with specifics. 
 
 ### `controlledLoadDescriptor.xml` : Controlled Load
-The [`controlledLoadDescriptor.xml`](controlledLoadDescriptor.xml-:-Controlled-Load) file implements a generic controlled load. 
+The [`controlledLoadDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/controlledLoadDescriptor.xml-:-Controlled-Load) file implements a generic controlled load. 
 
 ### `eesDescriptor.xml` : Electrical Energy Storage System 
 The [`eesDescriptor.xml`](/eesDescriptor.xml-:-Electrical-Energy-Storage-System) file implements a generic electrical energy storage system.
