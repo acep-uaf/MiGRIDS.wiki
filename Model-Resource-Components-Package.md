@@ -21,7 +21,7 @@ The following lists, in alphabetical order, implementations of the root interfac
 The [`controlledLoadDescriptor.xml`](controlledLoadDescriptor.xml-:-Controlled-Load) file implements a generic controlled load. 
 
 ### `eesDescriptor.xml` : Electrical Energy Storage System 
-The [`eesDescriptor.xml`](eesDescriptor.xml-:-Electrical-Energy-Storage-System) file implements a generic electrical energy storage system.
+The [`eesDescriptor.xml`](/eesDescriptor.xml-:-Electrical-Energy-Storage-System) file implements a generic electrical energy storage system.
 
 ### `esDescriptor.xml` : Energy Storage System 
 The [`esDescriptor.xml`](esDescriptor.xml-:-Energy-Storage-System) file implements a generic energy storage system. It has two children that are more specific for electrical and thermal energy storage respectively. 
