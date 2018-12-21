@@ -24,4 +24,4 @@ May terminate with UserWarning if input string `boundaryMethod` does not contain
 
 The below flow diagram depicts how the interface works. 
 
-![getOptimizationBoundaries flow diagram](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20getOptimizationBoundaries.png)
+![getOptimizationBoundaries flow diagram](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20getOptimizationBoundaries.png)

@@ -16,9 +16,9 @@ fitnessLog = myOptimizationLog.fl
 ```
 
 # Initialization
-`__init__` is the constructor for the optimizer object and contains vital configuration and initial configurations tasks. An optimization object is created by calling `myOptimizationObject = optimize('myProjectName', inputArgs)`, where `myProjectName` has to be identical to the project folder name in the `MicroGRIDSProjects` folder, and `inputArgs` is a spare input argument to pass additional information as needed. It currently is unused, other than that it's contents is written to the global variable `self.inputArgs` which can be passed on and then unravelled in interfacing methods. 
+`__init__` is the constructor for the optimizer object and contains vital configuration and initial configurations tasks. An optimization object is created by calling `myOptimizationObject = optimize('myProjectName', inputArgs)`, where `myProjectName` has to be identical to the project folder name in the `MiGRIDSProjects` folder, and `inputArgs` is a spare input argument to pass additional information as needed. It currently is unused, other than that it's contents is written to the global variable `self.inputArgs` which can be passed on and then unravelled in interfacing methods. 
 
-The `__init__` method sets up key project parameters by reading `optimizerConfig<myProjectName>.xml`, which is required to be located in the `../../MicroGRIDSProjects/<myProjectName>/InputData/Setup/` folder and needs to contain all tag described in [`optimizerConfig.xml`](../wiki/optimizerConfig.xml). Based on this configuration, the base case is loaded. That is, a simulation run without energy storage online. **This case is required to be available in `<myProjectName>/InputData/TimeSeriesData/ProcessedData/`**. 
+The `__init__` method sets up key project parameters by reading `optimizerConfig<myProjectName>.xml`, which is required to be located in the `../../MiGRIDSProjects/<myProjectName>/InputData/Setup/` folder and needs to contain all tag described in [`optimizerConfig.xml`](../wiki/optimizerConfig.xml). Based on this configuration, the base case is loaded. That is, a simulation run without energy storage online. **This case is required to be available in `<myProjectName>/InputData/TimeSeriesData/ProcessedData/`**. 
 
 From the base case, and based on the configuration of `self.boundaryMethod` optimization boundaries (min and max power and energy values for the energy storage system to consider) are determined by calling the interface in [`getOptimizationBoundaries.py`](../wiki/getOptimizationBoundaries.py). 
 
@@ -38,7 +38,7 @@ The hill climbing algorithm uses the history of fitness values, i.e., the renewa
 
 The algorithm flow diagram is shown below. Key subroutines called by it are described further below. 
 
-![hillClimber flow diagram](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20hillClimber.png)
+![hillClimber flow diagram](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20hillClimber.png)
 
 ### setupSet Method
 Generates the specific `projectSetAttributes.xml` file, and the necessary folder in the project's output folder. Returns the name of the specific set and it's absolute path. Set naming follows the convention of 'Set[iterationNumber].[snippetNumber].[currentUNIXEpoch]', where iterationNumber is the current iteration of the of the optimizer.doOptimization-algorithm that is running (e.g., hillClimber), snippetNumber is the numerical identifier of the abbreviated data snippet, and the currentUNIXEpoch is the current local machine unix time to the second in int format.

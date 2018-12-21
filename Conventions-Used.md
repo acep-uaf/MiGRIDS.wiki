@@ -14,4 +14,4 @@ In some cases it is more efficient to work with integers instead of floats withi
 The discretization of real, reactive and apparent power levels is done to the nearest kW, kvar, and kVA respectively. This recognizes that smaller resolution of power levels generally is not used (or measured) in utility-grade systems. 
 
 ## Mass flow
-Mass flow for fuel consumption utilizes SI units,  kg/s. For smaller generator sets, the actual values can be small (Order(-4)). Thus, when using the integer-only array of the fuel curve (generated in [genFuelCurveAssembler](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Analyzer/CurveAssemblers/genFuelCurveAssembler.py)) a multiplier of 100,000 is used. 
+Mass flow for fuel consumption utilizes SI units,  kg/s. For smaller generator sets, the actual values can be small (Order(-4)). Thus, when using the integer-only array of the fuel curve (generated in [genFuelCurveAssembler](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Analyzer/CurveAssemblers/genFuelCurveAssembler.py)) a multiplier of 100,000 is used. 
