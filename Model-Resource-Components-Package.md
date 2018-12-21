@@ -27,7 +27,7 @@ The [`eesDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/eesDescriptor.xml-:-Electrical-
 The [`esDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/esDescriptor.xml-:-Energy-Storage-System) file implements a generic energy storage system. It has two children that are more specific for electrical and thermal energy storage respectively. 
 
 ### `genDescriptor.xml` : Diesel Electric Generator
-The [`genDescriptor.xml`](genDescriptor.xml-:-Diesel-Electric-Generator) file implements a generic diesel electric generator.
+The [`genDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/genDescriptor.xml-:-Diesel-Electric-Generator) file implements a generic diesel electric generator.
 
 ### `invDescriptor.xml` : Inverter
 The [`invDescriptor.xml`](/acep-uaf/MiGRIDS/wiki/invDescriptor.xml-:-Inverter) file implements a generic inverter. 
