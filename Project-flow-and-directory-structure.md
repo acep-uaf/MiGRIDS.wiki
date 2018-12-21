@@ -4,7 +4,7 @@ The following figure gives a sample project directory structure. The following s
 ![Directory layout of a project. ](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Resources/documentationImages/project_folder_structure.png)
 
 
-## Projects/ProjectName/InputData:
+## MiGRIDSProjects/ProjectName/InputData:
 ### /Components: 
 All specific xml component descriptor files. For example, 'gen0Descriptor.xml'. These are created by running the function `fillProjectData.py`. This grabs user inputs from the `/Setup/UserInput` directory. 
 
