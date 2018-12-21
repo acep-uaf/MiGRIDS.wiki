@@ -3,7 +3,7 @@ optimize.py contains a single class called `optimize` which is used to generate 
 Typically, the following lines of code are used to initiate, and execute the optimization, and retrieve results for further study. 
 
 ```
-from GBSOptimizer.optimize import optimize
+from Optimizer.optimize import optimize
 
 # Create optimize object and initialize. 
 myOptimizationObject = optimize(<myOptimizationProjectName>, []) # empty second argument is place holder for later addition of other args
@@ -16,9 +16,9 @@ fitnessLog = myOptimizationLog.fl
 ```
 
 # Initialization
-`__init__` is the constructor for the optimizer object and contains vital configuration and initial configurations tasks. An optimization object is created by calling `myOptimizationObject = optimize('myProjectName', inputArgs)`, where `myProjectName` has to be identical to the project folder name in the `GBSProjects` folder, and `inputArgs` is a spare input argument to pass additional information as needed. It currently is unused, other than that it's contents is written to the global variable `self.inputArgs` which can be passed on and then unravelled in interfacing methods. 
+`__init__` is the constructor for the optimizer object and contains vital configuration and initial configurations tasks. An optimization object is created by calling `myOptimizationObject = optimize('myProjectName', inputArgs)`, where `myProjectName` has to be identical to the project folder name in the `MicroGRIDSProjects` folder, and `inputArgs` is a spare input argument to pass additional information as needed. It currently is unused, other than that it's contents is written to the global variable `self.inputArgs` which can be passed on and then unravelled in interfacing methods. 
 
-The `__init__` method sets up key project parameters by reading `optimizerConfig<myProjectName>.xml`, which is required to be located in the `../../GBSProjects/<myProjectName>/InputData/Setup/` folder and needs to contain all tag described in [`optimizerConfig.xml`](../wiki/optimizerConfig.xml). Based on this configuration, the base case is loaded. That is, a simulation run without energy storage online. **This case is required to be available in `<myProjectName>/InputData/TimeSeriesData/ProcessedData/`**. 
+The `__init__` method sets up key project parameters by reading `optimizerConfig<myProjectName>.xml`, which is required to be located in the `../../MicroGRIDSProjects/<myProjectName>/InputData/Setup/` folder and needs to contain all tag described in [`optimizerConfig.xml`](../wiki/optimizerConfig.xml). Based on this configuration, the base case is loaded. That is, a simulation run without energy storage online. **This case is required to be available in `<myProjectName>/InputData/TimeSeriesData/ProcessedData/`**. 
 
 From the base case, and based on the configuration of `self.boundaryMethod` optimization boundaries (min and max power and energy values for the energy storage system to consider) are determined by calling the interface in [`getOptimizationBoundaries.py`](../wiki/getOptimizationBoundaries.py). 
 
@@ -65,7 +65,7 @@ This method determines the next values for `essPPa` and `essEPa` that are to be 
 
 If the more iterations in the past the best found fitness lies, the stronger the random element in picking new values. The idea being that the algorithm might be stuck and larger jumps might get it unstuck.
 
-**Note:** this approach to a hill climber was tested with several test functions (found in getFitness.py->getTestFitness). With these test functions the algorithm generally converges well. The caveat is, that recent results seem to suggest that the actual search space for the optimal GBS may not be smooth, while the test cases used smooth test functions. This should be investigated further. 
+**Note:** this approach to a hill climber was tested with several test functions (found in getFitness.py->getTestFitness). With these test functions the algorithm generally converges well. The caveat is, that recent results seem to suggest that the actual search space for the optimal energy storage may not be smooth, while the test cases used smooth test functions. This should be investigated further. 
 
 **Inputs:**
 * fl: [Pandas.DataFrame] fitnessLog with historical fitness values from previous iterations

@@ -1,1 +1,0 @@
-The Grid Bridging System (GBS) is envisioned to be a small energy storage system intended to provide sufficient power and energy to allow for starting a larger diesel in the event of a drop in renewable power output. The main advantage of the GBS is that it will allow to operate with smaller DEG online and higher load factors, which should result in direct cost savings. 

@@ -11,7 +11,7 @@ This thermal energy storage system (`tess`) class describes a system of one or m
 
 **tesDescriptors**: A list of [thermal energy storage descriptor XML files](tesDescriptor.xml-:-Thermal-Energy-Storage-System) for the respective `tes` units listed in `tesIDS`, this should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/tes1Descriptor.xml`.
 
-**tesDispatchFile**: The path to the class that dispatches the thermal energy storage units in the grid. Options included in the software package are listed in [tesDispatch](GBSModel-Controls-tesDispatch). A user can also write their own class. It needs to follow the instructions listed in [tesDispatch](Model-Controls-tesDispatch).
+**tesDispatchFile**: The path to the class that dispatches the thermal energy storage units in the grid. Options included in the software package are listed in [tesDispatch](Model-Controls-tesDispatch). A user can also write their own class. It needs to follow the instructions listed in [tesDispatch](Model-Controls-tesDispatch).
 
 **tesDispatchInputsFile**: The path to the [xml file](Model-Resources-Setup-projectTesDispatchInputs) that provides the inputs to the `tesDispatch`. A copy of this file is saved in the `projectName/Setup/UserInput/` folder. If `tesDispatch0` is used, the file name will change to `projectNameTesDispatch0Inputs.py`, for example, where `projectName` is the name of the project.  If the user writes their own `tesDispatch` class, then they will need to create their own `projectTesDispatchInput` xml file as well.
 

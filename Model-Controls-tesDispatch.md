@@ -16,4 +16,4 @@ Input variables depend on which `tesDispatch` module is being used. The input va
 
 # Modules
 The `tesDispatch` modules included in this software include: 
-* [tesDispatch0](GBSModel-Controls-tesDispatch0): charge proportional to their maximum power capabilities. 
+* [tesDispatch0](Model-Controls-tesDispatch0): charge proportional to their maximum power capabilities. 
