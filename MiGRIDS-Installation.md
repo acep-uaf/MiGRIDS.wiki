@@ -55,13 +55,13 @@ mkdir projects
 cd projects
 ```
 
-You are now ready to run through the [download MicroGRIDS](#download-microgrids) instructions.  Once you have done that, including the logout/login step, we recommend you do the following final step to make this easy:
+You are now ready to run through the [download MiGRIDS](#download-migrids) instructions.  Once you have done that, including the logout/login step, we recommend you do the following final step to make this easy:
 
 ```
 ln -s $MICROGRIDS $HOME
 ```
 
-Once you have will have your MicroGRIDS available in Windows under your users's `Documents/project/MicroGRIDS` folder and available in your Windows Linux Subsystem as `~/MicroGRIDS`.
+Once you have will have your MiGRIDS available in Windows under your users's `Documents/project/MiGRIDS` folder and available in your Windows Linux Subsystem as `~/MiGRIDS`.
 
 ## Mac Setup
 
@@ -69,30 +69,26 @@ _Work in progress - contact us if you are interested in this_
 
 ## Docker Setup
 
-<<<<<<< HEAD:MiGRIDS-Installation.md
 We are working on a docker package for MiGRIDS. Currently we have a working copy for users in Mac/Linux. Check progress on the [Docker Development](Development-Docker) page. 
-=======
-We are working on a docker package for MicroGRIDS. Currently we have a working copy for users in Mac/Linux. Check progress on the [Docker Development](Development-Docker) page. 
 
 ## Download MicroGRIDs
 
-The following instructions downloads, via git, the latest version of MicroGRIDS.  
+The following instructions downloads, via git, the latest version of MiGRIDS.  
 
-You will need to add the location you put MicroGRIDS to your `PYTHONPATH` environment variable, the echo line will add that to your `.bashrc`.
+You will need to add the location you put MiGRIDS to your `PYTHONPATH` environment variable, the echo line will add that to your `.bashrc`.
 
 ```
-git clone https://github.com/acep-uaf/MicroGRIDS.git
-cd MicroGRIDS
+git clone https://github.com/acep-uaf/MiGRIDS.git
+cd MiGRIDS
 echo "export MICROGRIDS=${PWD}" >> ${HOME}/.bashrc
 echo 'export PYTHONPATH=${PYTHONPATH}:${MICROGRIDS}" >> ${HOME}/.bashrc
 ```
 
-> **Note:** Logout of this session and login again and then verify the environmental setting for MicroGRIDS was set correctly by with:  
+> **Note:** Logout of this session and login again and then verify the environmental setting for MiGRIDS was set correctly by with:  
 >  `echo $PYTHONPATH`
 
-MicroGRIDS should be ready to run.  You can verify this with our test script:
+MiGRIDS should be ready to run.  You can verify this with our test script:
 ```
-cd MicroGRIDS
+cd MiGRIDS
 ./TestScripts/sanity-check.sh
 ```
->>>>>>> 6ec95f7b501c197ad1f4f93b0c0683d5768e6b9f:MicroGRIDS-Installation.md

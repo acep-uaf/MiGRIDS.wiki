@@ -17,4 +17,4 @@ May terminate with ValueError is the string in `method` is unknown.
 
 Below is the flow diagram for the interface. 
 
-![getDataSubsets Flow Diagram](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20getDataSubsets.png)
+![getDataSubsets Flow Diagram](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20getDataSubsets.png)

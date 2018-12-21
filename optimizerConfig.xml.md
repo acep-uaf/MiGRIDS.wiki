@@ -1,4 +1,4 @@
-The `optimizerConfig.xml` file is the template for any configuration file for the optimization routines. The actual configuration file should be located in `MicroGRIDSProjects/<myProjectName>/InputData/Setup/` and called `optimizerConfig<myProjectName>.xml`. Without such a file optimization fails. 
+The `optimizerConfig.xml` file is the template for any configuration file for the optimization routines. The actual configuration file should be located in `MiGRIDSProjects/<myProjectName>/InputData/Setup/` and called `optimizerConfig<myProjectName>.xml`. Without such a file optimization fails. 
 
 The following describes the various tags, their function and default values where warranted. 
 

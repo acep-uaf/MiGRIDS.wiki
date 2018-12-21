@@ -2,7 +2,7 @@
 The `predictWind` modules are used to predict what the available wind power will be in the near future in order to determine which combination of diesel generators to bring online when scheduling the diesel generators. If a `predictWind` module is created, then it needs to follow the description below. 
 
 # Input Variables
-Input variables depend on which `predictWind` module is being used. The input variables will be put into the [projectPredictWindInputs](Model-Resources-Setup-projectPredictWindInputs) XML file corresponding to that particular `predictWind`. For example, the input variables for [predictWind0](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Controls/predictWind0.py) will be stored in [projectPredictWind0Inputs](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Resources/Setup/projectPredictWind0Inputs.xml). In this case there are no inputs. 
+Input variables depend on which `predictWind` module is being used. The input variables will be put into the [projectPredictWindInputs](Model-Resources-Setup-projectPredictWindInputs) XML file corresponding to that particular `predictWind`. For example, the input variables for [predictWind0](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Model/Controls/predictWind0.py) will be stored in [projectPredictWind0Inputs](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Model/Resources/Setup/projectPredictWind0Inputs.xml). In this case there are no inputs. 
 # Functions
 ## predictWind
 ### Input variables

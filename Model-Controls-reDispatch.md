@@ -2,7 +2,7 @@
 The `reDispatch` modules are used to dispatch any sources of renewable energy (at the moment only [wind power](Windfarm-Class)) and [thermal energy storage systems](ThermalEnergyStorageSystem-Class) (TESS). If an `reDispatch` module is created, then it needs to follow the description below. 
 
 # Input Variables
-Input variables depend on which `reDispatch` module is being used. The input variables will be put into the [projectReDispatchInputs](Model-Resources-Setup-projectReDispatchInputs) XML file corresponding to that particular `reDispatch`. For example, the input variables for [reDispatch0](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Controls/reDispatch0.py) will be stored in [projectReDispatch0Inputs](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Resources/Setup/projectReDispatch0Inputs.xml).
+Input variables depend on which `reDispatch` module is being used. The input variables will be put into the [projectReDispatchInputs](Model-Resources-Setup-projectReDispatchInputs) XML file corresponding to that particular `reDispatch`. For example, the input variables for [reDispatch0](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Model/Controls/reDispatch0.py) will be stored in [projectReDispatch0Inputs](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Model/Resources/Setup/projectReDispatch0Inputs.xml).
 
 # Functions
 ## reDispatch

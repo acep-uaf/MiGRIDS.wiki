@@ -11,4 +11,4 @@ When creating a set of simulations to run, a [set attributes](projectSetAttribut
 
 After generating simulation runs, [runSimulation.py](runSimulation) is run to run the simulations. See the [Project flow and directory structure](Project-flow-and-directory-structure) and [tutorials](Project-tutorials) pages for more information on setting up and running simulations in a project. 
 
-![A diagram showing the relationship between setup xml files.](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/Setup%20xml%20files%201.png)
+![A diagram showing the relationship between setup xml files.](/acep-uaf/MiGRIDS/blob/master/MiGRIDS/Resources/documentationImages/Setup%20xml%20files%201.png)
