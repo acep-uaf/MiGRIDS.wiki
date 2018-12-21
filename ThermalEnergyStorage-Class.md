@@ -9,9 +9,9 @@ This describes a thermal energy storage (`tes`) class. Note that this is only a 
 
 **timeStep**: The length of the simulation steps in seconds. 
 
-**tesDescriptor**: The [thermal energy storage descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/tesDescriptor.xml-:-Thermal-Energy-Storage-System) for the `tes`. This should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/tes1Descriptor.xml`.
+**tesDescriptor**: The [thermal energy storage descriptor XML files](tesDescriptor.xml-:-Thermal-Energy-Storage-System) for the `tes`. This should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/tes1Descriptor.xml`.
 
 # Methods
-**tesDescriptorParser(self, tesDescriptor)**: This opens and parses the [thermal energy storage descriptor XML files](https://github.com/acep-uaf/GBSTools/wiki/tesDescriptor.xml-:-Thermal-Energy-Storage-System) and saves the information in local variables. 
+**tesDescriptorParser(self, tesDescriptor)**: This opens and parses the [thermal energy storage descriptor XML files](tesDescriptor.xml-:-Thermal-Energy-Storage-System) and saves the information in local variables. 
 
 **checkOperatingConditions(self)**: Checks if the `tes` is operating within defined bounds. If it is not it will set a flag. 

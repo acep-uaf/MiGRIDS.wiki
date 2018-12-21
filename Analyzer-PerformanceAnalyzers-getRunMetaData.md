@@ -1,4 +1,4 @@
-The module `getRunMetaData` contains the functions `getRunMetaData` and `loadResults`. `getRunMetaData` saves select meta data for a set of simulations into an SQL data base and a CSV file, as `SetxResults.db` and `SetxResults.csv`, respectively. `getRunMetaData` calls `loadData` to get data from one netCDF file. This [test script](https://github.com/acep-uaf/GBSTools/wiki/TestScripts-getRunMetaDataSandbox) contains a sample implementation. 
+The module `getRunMetaData` contains the functions `getRunMetaData` and `loadResults`. `getRunMetaData` saves select meta data for a set of simulations into an SQL data base and a CSV file, as `SetxResults.db` and `SetxResults.csv`, respectively. `getRunMetaData` calls `loadData` to get data from one netCDF file. This [test script](TestScripts-getRunMetaDataSandbox) contains a sample implementation. 
 
 ## projectSetDir Inputs
 **projectSetDir**: the directory of the project set, such as `projectName/OutputData/Setx` where `x` is the set identifier. 

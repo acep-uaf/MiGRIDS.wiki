@@ -1,8 +1,8 @@
 # Introduction
-The `wtgDispatch` modules are used to dispatch the [wind turbines](https://github.com/acep-uaf/GBSTools/wiki/WindTurbine-Class) (`wtg`) in a [wind farm](https://github.com/acep-uaf/GBSTools/wiki/Windfarm-Class) (`wf`). If a`wtgDispatch` module is created, then it needs to follow the description below. 
+The `wtgDispatch` modules are used to dispatch the [wind turbines](WindTurbine-Class) (`wtg`) in a [wind farm](Windfarm-Class) (`wf`). If a`wtgDispatch` module is created, then it needs to follow the description below. 
 
 # Input Variables
-Input variables depend on which `wtgDispatch` module is being used. The input variables will be put into the [projectWtgDispatchInputs](https://github.com/acep-uaf/GBSTools/wiki/Model-Resources-Setup-projectWtgDispatchInputs) XML file corresponding to that particular `wtgDispatch`. For example, the input variables for [wtgDispatch0](https://github.com/acep-uaf/GBSTools/blob/master/MicroGRIDS/Model/Controls/wtgDispatch0.py) will be stored in [projectWtgDispatch0Inputs](https://github.com/acep-uaf/GBSTools/blob/master/MicroGRIDS/Model/Resources/Setup/projectWtgDispatch0Inputs.xml). Note that there are no inputs for `wtgDispatch0`. 
+Input variables depend on which `wtgDispatch` module is being used. The input variables will be put into the [projectWtgDispatchInputs](Model-Resources-Setup-projectWtgDispatchInputs) XML file corresponding to that particular `wtgDispatch`. For example, the input variables for [wtgDispatch0](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Controls/wtgDispatch0.py) will be stored in [projectWtgDispatch0Inputs](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Model/Resources/Setup/projectWtgDispatch0Inputs.xml). Note that there are no inputs for `wtgDispatch0`. 
 
 # Functions
 ## runDispatch
@@ -18,4 +18,4 @@ Input variables depend on which `wtgDispatch` module is being used. The input va
 
 # Modules
 The `wtgDispatch` modules included in this software include: 
-* [wtgDispatch0](https://github.com/acep-uaf/GBSTools/wiki/Model-Controls-wtgDispatch0): load wind turbines based proportionally to their maximum rated power. 
+* [wtgDispatch0](Model-Controls-wtgDispatch0): load wind turbines based proportionally to their maximum rated power. 

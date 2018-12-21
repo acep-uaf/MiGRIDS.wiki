@@ -32,7 +32,7 @@ Calls the appropriate read method (CSV or MET) and compiles these data into a st
 
 **componentUnits**: [List of String] Is a list of the units corresponding to the `columnNames` for the input data. It is used to convert the data to the standard units used internally in the model. 
 
-**componentAttributes**: [List of String] Is the attribute being measured, for example, `P` (power) 'WS` (wind speed) etc. The naming convention is listed in the 'netCDF Naming Conventions.pdf' file located in `MicroGRIDS\Resources\Conventions`
+**componentAttributes**: [List of String] Is the attribute being measured, for example, `P` (power) 'WS` (wind speed) etc. The naming convention is listed in the 'netCDF Naming Conventions.pdf' file located in `MiGRIDS\Resources\Conventions`
 
 
 ### Output

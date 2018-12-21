@@ -38,7 +38,7 @@ The hill climbing algorithm uses the history of fitness values, i.e., the renewa
 
 The algorithm flow diagram is shown below. Key subroutines called by it are described further below. 
 
-![hillClimber flow diagram](https://github.com/acep-uaf/MicroGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20hillClimber.png)
+![hillClimber flow diagram](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20hillClimber.png)
 
 ### setupSet Method
 Generates the specific `projectSetAttributes.xml` file, and the necessary folder in the project's output folder. Returns the name of the specific set and it's absolute path. Set naming follows the convention of 'Set[iterationNumber].[snippetNumber].[currentUNIXEpoch]', where iterationNumber is the current iteration of the of the optimizer.doOptimization-algorithm that is running (e.g., hillClimber), snippetNumber is the numerical identifier of the abbreviated data snippet, and the currentUNIXEpoch is the current local machine unix time to the second in int format.

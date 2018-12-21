@@ -23,7 +23,7 @@ Create a dictionary of of input values read from the setup.xml.
 inputDictionary = readSetupFile(fileName)
 ```
 ### Import the data files.
-[mergeInputs](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-Data-Import) combines files from each input folder. 
+[mergeInputs](GBSInputHandler-Data-Import) combines files from each input folder. 
  Files of the specified format in setup.xml 'fileFormat' and specified 'fileLocation' are read into a single dataframe with the specified column names. Column names are created by cancatonating component name with its attribute.
 
 ```sh
@@ -66,15 +66,15 @@ inFile.close()
 
 # Fix missing or bad data
 Bad or missing data can occur when sensors go offline or incorrectly record data.
-[fixBadData](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-Fix-Data) attempts to identify these time periods and replace the records with good data from elsewhere in the dataframe.
+[fixBadData](GBSInputHandler-Fix-Data) attempts to identify these time periods and replace the records with good data from elsewhere in the dataframe.
 - The runTimeSteps argument can be used to truncate the dataframe to a range of target dates to model. Replacement data is drawn from the entire dataframe before it gets truncated.
 
 ```sh
 df_fixed = fixBadData(df, inputDictionary['setupDir'],listOfComponents,inputDictionary['runTimeSteps'])
 ```
-df_fixed is a DataClass object that consists of raw and fixed dataframes. df_fixed.fixed is a list of fixed dataframes. If the original dataset did not have any large data gaps the list will contain only 1 dataframe.
-You can plot and review the dataset at this stage, and replace any sections of data that were not replaced correctly by editting df_fixed directly.
-* the code below would replace all wtg1P values between March 1 and March 2 with 300 in the first dataframe of fixed data.*
+df\_fixed is a DataClass object that consists of raw and fixed dataframes. df\_fixed.fixed is a list of fixed dataframes. If the original dataset did not have any large data gaps the list will contain only 1 dataframe.
+You can plot and review the dataset at this stage, and replace any sections of data that were not replaced correctly by editting df\_fixed directly.
+* the code below would replace all wtg1P values between March 1 and March 2 with 300 in the first dataframe of fixed data.
   ```sh
    plt.plot(df_fixed.fixed[0]['wtg1P'])
    df_fixed.fixed[0].loc[pd.to_datetime('2007/03/01'):pd.to_datetime('2007/03/02'),'wtg1P'] = 300
@@ -95,7 +95,7 @@ pickle.dump(df_fixed_interval, open("df_fixed_interval.p","wb"))
 # Generate netCDFs.
 Model package requires data inputs as netcdf files.
 
-[dataframe2netcdf](https://github.com/acep-uaf/GBSTools/wiki/GBSInputHandler-netcdf) requires component information in the form of a dictionary
+[dataframe2netcdf](GBSInputHandler-netcdf) requires component information in the form of a dictionary
 ```sh
 d = {}
 for c in listOfComponents:

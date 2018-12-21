@@ -14,21 +14,21 @@ Docker image development steps:
 * Clone the repo
 * Build a microgrids docker container
 ```
-docker build . -t microgrids
+docker build . -t migrids
 ```
 * Start hacking using the docker as the run environment.  For example here is a run of `TestScripts/generateRunsSandbox.py`
 ```
-docker run -it -v ${PWD}:/microgrids microgrids python3 /microgrids/TestScripts/generateRunsSandbox.py
+docker run -it -v ${PWD}:/migrids migrids python3 /migrids/TestScripts/generateRunsSandbox.py
 ```
 
 ---
 
-Draft user instructions for using the tutorial data to test MicroGRIDS.
+Draft user instructions for using the tutorial data to test MiGRIDS.
 * install docker
 * download tutorial data and unzip to LOCATION
-* set environment variable MICROGRIDS_DATA=LOCATION
+* set environment variable MIGRIDS_DATA=LOCATION
 * create an alias for microgrids
-  `alias microgrids='docker run -it -v $MICROGRIDS_DATA:/data -v ${PWD}:/pwd microgrids'`
+  `alias microgrids='docker run -it -v $MIGRIDS_DATA:/data -v ${PWD}:/pwd migrids'`
 * open (powershell) to the tutorial data
 * run microgrids (set up an alias for microgrids docker run)
 

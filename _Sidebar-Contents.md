@@ -1,5 +1,5 @@
-[MicroGRIDS Wiki](Home)
-[**MicroGRIDS Tool Home**](MicroGRIDS-Tool-Home)
+[MiGRIDS Wiki](Home)
+[**MiGRIDS Tool Home**](MiGRIDS-Tool-Home)
 
 bulleted list for major packages; + for first level subpackages; * for second level subpackages
 
@@ -21,7 +21,7 @@ bulleted list for major packages; + for first level subpackages; * for second le
 - [**UserInterface Package**](UserInterface-Package)
 - [**Controller Package**](Controller-Package)
 
-[**MicroGRIDS Projects Home**](Project-flow-and-directory-structure)
+[**MiGRIDS Projects Home**](Project-flow-and-directory-structure)
 
 [**TestScripts Home**](TestScripts-Home)
 

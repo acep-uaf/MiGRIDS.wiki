@@ -5,14 +5,14 @@ This describes a load time series. This is used to represent electrical loads in
 
 **loadRealFiles**: NetCDF files of the real load. They need to have the variables `time` and `value`. `time` needs to be in epoch time. `value` needs to have units of kW. This can be one file or a list of files that add up to the total load. 
 
-**loadDescriptor**: The [load descriptor XML file](https://github.com/acep-uaf/GBSTools/wiki/loadDescriptor.xml-:-Generic-Load). This should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/load1Descriptor.xml`. 
+**loadDescriptor**: The [load descriptor XML file](loadDescriptor.xml-:-Generic-Load). This should be a string with a path and file name  relative to the project folder, e.g., `/InputData/Components/load1Descriptor.xml`. 
 
 **loadReactiveFiles**: This is not implemented yet, it is a future feature. 
 
 **runTimeSteps**: This indicates which simulation steps to run. If "all" of ":", then all steps will be run. If a single integer, then it will run up to that index. If two integers, then it will run from the first to the second integer. If it a list of length greater than 2, then they will be read as the actual indices to run. The default value is "all". 
 
 # Methods
-**loadDescriptorParser(self, loadDescriptor)**: This opens and parses the [load descriptor XML file](https://github.com/acep-uaf/GBSTools/wiki/loadDescriptor.xml-:-Generic-Load) and saves the information in local variables. 
+**loadDescriptorParser(self, loadDescriptor)**: This opens and parses the [load descriptor XML file](loadDescriptor.xml-:-Generic-Load) and saves the information in local variables. 
 
 **loadLoadFiles(self, loadFiles)**: Reads in the load files, if there are more than one, sum them, and returns the result. 
 

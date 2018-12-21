@@ -1,6 +1,6 @@
 The file `tesDescriptor.xml` implements a generic energy storage description. 
 
-Tags denoted by \* in their header are inherited without change from the [`componentDescriptorInterface.xml`](https://github.com/acep-uaf/GBSTools/wiki/componentDescriptorInterface.xml) or intermediate parents if applicable. Tags denoted with \# in their header are inherited with modification from the parent interface. All other tags are additions specific to this implementation. 
+Tags denoted by \* in their header are inherited without change from the [`componentDescriptorInterface.xml`](componentDescriptorInterface.xml) or intermediate parents if applicable. Tags denoted with \# in their header are inherited with modification from the parent interface. All other tags are additions specific to this implementation. 
 
 There are active tags that are implemented in the tool and inactive tags that are not yet implemented but allow for future increased functionality and features. 
 

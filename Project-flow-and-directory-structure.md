@@ -1,7 +1,7 @@
 # Project Directory Structure
-The following figure gives a sample project directory structure. The following section go into more depth for the files stored in each section. See the [Model Resources](https://github.com/acep-uaf/GBSTools/wiki/GBSModel-Resources-Package) page for more information of the setup files that go into a project directory. 
+The following figure gives a sample project directory structure. The following section go into more depth for the files stored in each section. See the [Model Resources](GBSModel-Resources-Package) page for more information of the setup files that go into a project directory. 
 
-![Directory layout of a project. ](https://github.com/acep-uaf/MicroGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/project_folder_structure.png)
+![Directory layout of a project. ](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/project_folder_structure.png)
 
 
 ## Projects/ProjectName/InputData:
@@ -24,11 +24,11 @@ Contains the raw timeseries files.
 ### /TimeSeriesData/ProcessedData: 
 Contains the processed time-series data files. These are created by running `runDataImport.py`. These are used to run the simulations. 
 
-## MicroGRIDS/MicroGRIDSProjects/ProjectName/OutputData:
+## MiGRIDS/MicroGRIDSProjects/ProjectName/OutputData:
 ### /SetX:
 Contains the setup and output data for a set of simulations. `X` refers to the set number. Files include:
 #### `ProjectNameSetXAttributes.xml`: 
-This file contains the changes to attributes in the xml component descriptor files in the project input (`MicroGRIDS/MicroGRIDSProjects/ProjectName/InputData/Components`) will be run for this set of simulations. Multiple values can be given for each attribute. Multiple values for one attribute must be separated by commas and no spaces. For example in the following code, multiple values are given for `ees0.PInMaxPa.value` and `ees0.ratedDuration.value`. The same value can be written to two attributes by writing the tag and attribute, separated by a period, to be copied in the value field. For example, in the following code, `ees0.POutMaxPa.value` will be identical to `ees0.PInMaxPa.value`. Simply copying the values `25,50,75` into the `ees0.POutMaxPa.value` field would result in 3*3=9 simulations for each possible combination of `ees0.POutMaxPa.value` and `ees0.PInMaxPa.value`. Attributes that require multiple values for one instance of a component (such as a fuel curve) cannot be changed here. A new component would need to be created and placed in `MicroGRIDS/MicroGRIDSProjects//ProjectName/InputData/Components`. 
+This file contains the changes to attributes in the xml component descriptor files in the project input (`MiGRIDS/MicroGRIDSProjects/ProjectName/InputData/Components`) will be run for this set of simulations. Multiple values can be given for each attribute. Multiple values for one attribute must be separated by commas and no spaces. For example in the following code, multiple values are given for `ees0.PInMaxPa.value` and `ees0.ratedDuration.value`. The same value can be written to two attributes by writing the tag and attribute, separated by a period, to be copied in the value field. For example, in the following code, `ees0.POutMaxPa.value` will be identical to `ees0.PInMaxPa.value`. Simply copying the values `25,50,75` into the `ees0.POutMaxPa.value` field would result in `3*3=9` simulations for each possible combination of `ees0.POutMaxPa.value` and `ees0.PInMaxPa.value`. Attributes that require multiple values for one instance of a component (such as a fuel curve) cannot be changed here. A new component would need to be created and placed in `MiGRIDS/MicroGRIDSProjects//ProjectName/InputData/Components`. 
 
        `<compName value = "ees0 ees0 ees0 "/> 
 
@@ -38,13 +38,13 @@ This file contains the changes to attributes in the xml component descriptor fil
 
         <compValue value = "25,50,75 PInMaxPa.value 3600,1800,600,300,7200"/>`
 
-It also lists changes to the xml project setup file (located in `MicroGRIDS/MicroGRIDSProjects//ProjectName/InputData/Setup`). Multiple values are not allowed to vary between simulations in one set. Multiple values are allowed when it is required by the attribute, such as `componentNames`. Running the function `generateRuns.py` will generate a set of simulation runs using the information in this file.
+It also lists changes to the xml project setup file (located in `MiGRIDS/MicroGRIDSProjects/ProjectName/InputData/Setup`). Multiple values are not allowed to vary between simulations in one set. Multiple values are allowed when it is required by the attribute, such as `componentNames`. Running the function `generateRuns.py` will generate a set of simulation runs using the information in this file.
  
 #### `setXComponentAttributes.db`: 
-Running `generateRuns.py` will generate this SQL database with the table `compAttributes`. The columns in the table correspond to the component attributes that were changed from the base case values listed in the xml component descriptor files in `MicroGRIDS/MicroGRIDSProjects//ProjectName/InputData/Components`. Column headers list the component name, tags and attributes separated by `.`, for example `ees0.PInMaxPa.value`. The rows correspond to the run number. Each row has the values used for the attributes that are different from base case. The last two columns are called `started` and `finished`. A `1`/`0` in each column indicates the simulation run has/has not started and finished, respectively.
+Running `generateRuns.py` will generate this SQL database with the table `compAttributes`. The columns in the table correspond to the component attributes that were changed from the base case values listed in the xml component descriptor files in `MiGRIDS/MiGRIDSProjects/ProjectName/InputData/Components`. Column headers list the component name, tags and attributes separated by `.`, for example `ees0.PInMaxPa.value`. The rows correspond to the run number. Each row has the values used for the attributes that are different from base case. The last two columns are called `started` and `finished`. A `1`/`0` in each column indicates the simulation run has/has not started and finished, respectively.
 
 ### /SetX/RunY/Components:
-This contains the xml descriptor files for the components used this simulation run. These files are identical to the base case xml descriptor files, located in `MicroGRIDS/MicroGRIDSProjects//ProjectName/InputData/Components`, except for the changes specified in `/SetX/ProjectNameSetXAttributes.xml` and summarized for each run in `/SetX/setXComponentAttributes.db`. Files are named `componentNameSetXRunYDescriptor.xml`. For example `ees0Set2Run5Descriptor.xml`
+This contains the xml descriptor files for the components used this simulation run. These files are identical to the base case xml descriptor files, located in `MiGRIDS/MicroGRIDSProjects/ProjectName/InputData/Components`, except for the changes specified in `/SetX/ProjectNameSetXAttributes.xml` and summarized for each run in `/SetX/setXComponentAttributes.db`. Files are named `componentNameSetXRunYDescriptor.xml`. For example `ees0Set2Run5Descriptor.xml`
 
 ### /SetX/RunY/OutputData:
 This contains the net cdf time-series output files for this simulation run. They are named `componentNameVariableNameSetXRunY.nc` for example `gen0PSet2Run5.nc`. 
@@ -53,7 +53,7 @@ This contains the net cdf time-series output files for this simulation run. They
 This contains figures of plots of the time series for this run. 
 
 # Project flow
-This section goes over the flow of a project. See the [tutorials page](https://github.com/acep-uaf/GBSTools/wiki/Project-tutorials) for projects that have already been set up for examples. 
+This section goes over the flow of a project. See the [tutorials page](Project-tutorials) for projects that have already been set up for examples. 
 
 ## Import time series data
 Run `runDataImport`. This processes raw time series data and saves the processed data into the `InputData/TimeSeriesData/ProcessedData`.

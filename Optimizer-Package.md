@@ -2,9 +2,9 @@
 
 The Optimizer Package contains routines specific to the optimization algorithms for finding the ideal sized GBS. The optimizer is setup such that there are flexible interfaces for optimization algorithms, calculation of system performance (here called 'fitness') and additional methods for narrowing the data scope to run simulations for optimizations on, and for narrowing the search space for GBS Power and Energy Capacities through initial data analysis. 
 
-![MicroGRIDS Optimizer Flow Diagram](https://github.com/acep-uaf/MicroGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20Page%201.png)
+![MiGRIDS Optimizer Flow Diagram](/acep-uaf/MiGRIDS/blob/master/MicroGRIDS/Resources/documentationImages/GBSOptimizer%20Flow%20Diagram%20-%20Page%201.png)
 
-The major class in Optimizer is the `optimize` in [optimize.py](https://github.com/acep-uaf/MicroGRIDS/wiki/optimize.py). In order to initiate an optimization an _optimize_ object has to be created. For full instructions on the methods see the [optimize.py Wiki page](../wiki/optimize.py).
+The major class in Optimizer is the `optimize` in [optimize.py](/acep-uaf/MiGRIDS/wiki/optimize.py). In order to initiate an optimization an _optimize_ object has to be created. For full instructions on the methods see the [optimize.py Wiki page](../wiki/optimize.py).
 
 Additional sub-packages in the Optimizer package are Resources, FitnessFunctions, and OptimizationBoundaryCalculators. 
 
