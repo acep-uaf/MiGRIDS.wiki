@@ -89,6 +89,5 @@ echo 'export PYTHONPATH=${PYTHONPATH}:${MIGRIDS}" >> ${HOME}/.bashrc
 
 MiGRIDS should be ready to run.  You can verify this with our test script:
 ```
-cd MiGRIDS
 ./TestScripts/sanity-check.sh
 ```
