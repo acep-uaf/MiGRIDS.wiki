@@ -15,7 +15,34 @@ sudo apt install python3-h5netcdf python3-netcdf4 python3-pandas  \
          python3-distutils git tmate
 ```
 
-You are now ready to [[#download-migrids]]
+You system now has the needed dependencies for MiGRIDS.
+
+### Download MiGRIDs
+
+The following instructions downloads, via git, the latest version of MiGRIDS.  
+
+You will need to add the location you put MiGRIDS to your `PYTHONPATH` environment variable, the echo line will add that to your `.bashrc`.
+
+```
+git clone https://github.com/acep-uaf/MiGRIDS.git
+cd MiGRIDS
+echo "export MIGRIDS=${PWD}" >> ${HOME}/.bashrc
+echo 'export PYTHONPATH=${PYTHONPATH}:${MIGRIDS}" >> ${HOME}/.bashrc
+```
+
+**Note:** Logout of this session and login again to ensure PYTHONPATH is set correctly.
+
+> You can verify the environmental setting for MiGRIDS was set correctly by with: 
+> ```sh
+> echo $MIGRIDS
+> echo $PYTHONPATH
+> ```
+
+Verify MiGRIDS is able to run with our sanity check script:
+
+```
+./TestScripts/sanity-check.sh
+```
 
 ## Windows Setup
 
@@ -34,17 +61,17 @@ Once that is completed you can follow along, exactly, the steps for an [Ubuntu S
 ```
 ln -s /mnt/c/Users/WINDOWS_USERNAME_HERE/Documents .
 cd Documents
-mkdir projects
-cd projects
 ```
 
-You are now ready to run through the [download MiGRIDS](#download-migrids) instructions.  Once you have done that, including the logout/login step, we recommend you do the following final step to make this easy:
+You are now ready to run through the [download MiGRIDS](#download-migrids) instructions.  
+
+Once you have done that, including the logout/login step, we recommend you do the following final step to make access to MiGRIDS easy:
 
 ```
 ln -s $MIGRIDS $HOME
 ```
 
-Once you have will have your MiGRIDS available in Windows under your users's `Documents/project/MiGRIDS` folder and available in your Windows Linux Subsystem as `~/MiGRIDS`.
+Once you have will have your MiGRIDS available in Windows under your users's `Documents/MiGRIDS` folder and available in your Windows Linux Subsystem as `~/MiGRIDS`.
 
 ## Mac Setup
 
@@ -53,24 +80,3 @@ _Work in progress - contact us if you are interested in this_
 ## Docker Setup
 
 We are working on a docker package for MiGRIDS. Currently we have a working copy for users in Mac/Linux. Check progress on the [Docker Development](Development-Docker) page. 
-
-## Download MiGRIDs
-
-The following instructions downloads, via git, the latest version of MiGRIDS.  
-
-You will need to add the location you put MiGRIDS to your `PYTHONPATH` environment variable, the echo line will add that to your `.bashrc`.
-
-```
-git clone https://github.com/acep-uaf/MiGRIDS.git
-cd MiGRIDS
-echo "export MIGRIDS=${PWD}" >> ${HOME}/.bashrc
-echo 'export PYTHONPATH=${PYTHONPATH}:${MIGRIDS}" >> ${HOME}/.bashrc
-```
-
-> **Note:** Logout of this session and login again and then verify the environmental setting for MiGRIDS was set correctly by with:  
->  `echo $PYTHONPATH`
-
-MiGRIDS should be ready to run.  You can verify this with our test script:
-```
-./TestScripts/sanity-check.sh
-```
