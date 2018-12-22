@@ -63,7 +63,7 @@ ln -s /mnt/c/Users/WINDOWS_USERNAME_HERE/Documents .
 cd Documents
 ```
 
-You are now ready to run through the [download MiGRIDS](#download-migrids) instructions.  
+You are now ready to run through the [Ubuntu Setup](#ubuntu-setup) instructions.
 
 Once you have done that, including the logout/login step, we recommend you do the following final step to make access to MiGRIDS easy:
 
