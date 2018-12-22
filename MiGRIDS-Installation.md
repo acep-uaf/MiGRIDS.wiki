@@ -6,7 +6,7 @@ We have instructions here for [Linux (Ubuntu)](#ubuntu-setup) and [Windows](#win
 
 Setting up MiGRIDS on a modern Ubuntu system is straight forward.  The following instructions work for Ubuntu 18.04 or newer. 
 
-**Install minimum system package dependancies:**
+**Install minimum system package dependencies:**
 
 ```
 sudo apt update 
@@ -15,24 +15,7 @@ sudo apt install python3-h5netcdf python3-netcdf4 python3-pandas  \
          python3-distutils git tmate
 ```
 
-**Clone latest MiGRIDS**
-
-The following clones the latest version of MiGRIDS.  You will need to add the location you put MiGRIDS to your `PYTHONPATH` environment variable, the echo line will add that to your `.bashrc`.
-
-```
-git clone https://github.com/acep-uaf/MiGRIDS.git
-cd MiGRIDS
-echo "export PYTHONPATH=${PYTHONPATH}:${PWD}" >> ${HOME}/.bashrc
-```
-
-> **Note:** Logout of this session and login again and then verify the environmental setting for MiGRIDS was set correctly by with:  
->  `echo $PYTHONPATH`
-
-MiGRIDS should be ready to run.  You can verify this with our test script:
-```
-cd MiGRIDS
-./TestScripts/sanity-check.sh
-```
+You are now ready to [[#download-migrids]]
 
 ## Windows Setup
 
