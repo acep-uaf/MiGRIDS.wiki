@@ -58,7 +58,7 @@ cd projects
 You are now ready to run through the [download MiGRIDS](#download-migrids) instructions.  Once you have done that, including the logout/login step, we recommend you do the following final step to make this easy:
 
 ```
-ln -s $MICROGRIDS $HOME
+ln -s $MIGRIDS $HOME
 ```
 
 Once you have will have your MiGRIDS available in Windows under your users's `Documents/project/MiGRIDS` folder and available in your Windows Linux Subsystem as `~/MiGRIDS`.
@@ -71,7 +71,7 @@ _Work in progress - contact us if you are interested in this_
 
 We are working on a docker package for MiGRIDS. Currently we have a working copy for users in Mac/Linux. Check progress on the [Docker Development](Development-Docker) page. 
 
-## Download MicroGRIDs
+## Download MiGRIDs
 
 The following instructions downloads, via git, the latest version of MiGRIDS.  
 
@@ -80,8 +80,8 @@ You will need to add the location you put MiGRIDS to your `PYTHONPATH` environme
 ```
 git clone https://github.com/acep-uaf/MiGRIDS.git
 cd MiGRIDS
-echo "export MICROGRIDS=${PWD}" >> ${HOME}/.bashrc
-echo 'export PYTHONPATH=${PYTHONPATH}:${MICROGRIDS}" >> ${HOME}/.bashrc
+echo "export MIGRIDS=${PWD}" >> ${HOME}/.bashrc
+echo 'export PYTHONPATH=${PYTHONPATH}:${MIGRIDS}" >> ${HOME}/.bashrc
 ```
 
 > **Note:** Logout of this session and login again and then verify the environmental setting for MiGRIDS was set correctly by with:  
