@@ -29,7 +29,7 @@ The `setPointResponseRampRate` tag is the response rate of the renewable energy 
 
 `value`: Default is 0.1 kW/(kW*s). 
 
-`unit`: kW/J.
+`unit`: kW/kJ.
 
 ### `setPoint`
 The `setPoint` is the desired power input when there is adequate renewable energy online.
