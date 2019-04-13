@@ -27,7 +27,7 @@ You will need to add the location you put MiGRIDS to your `PYTHONPATH` environme
 git clone https://github.com/acep-uaf/MiGRIDS.git
 cd MiGRIDS
 echo "export MIGRIDS=${PWD}" >> ${HOME}/.bashrc
-echo 'export PYTHONPATH=${PYTHONPATH}:${MIGRIDS}" >> ${HOME}/.bashrc
+echo 'export PYTHONPATH=${PYTHONPATH}:${MIGRIDS}' >> ${HOME}/.bashrc
 ```
 
 **Note:** Logout of this session and login again to ensure PYTHONPATH is set correctly.
