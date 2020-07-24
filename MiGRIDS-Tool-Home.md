@@ -21,7 +21,7 @@ The [Analyzer Package](Analyzer-Package) contains routines to analyze input and 
 ## Optimizer
 
 ## UserInterface 
-The UserInterface package contains a pyqt based arrangements of wizards, windows and input fields to create xml inputs for models, import data, create model input netcdf files and display results of the data import and model simulation runs. It provides an interface to the controller package to manage data and start running analysis.
+The [UserInterface Package](UserInterface-Package) package contains a pyqt based arrangements of wizards, windows and input fields to create xml inputs for models, import data, create model input netcdf files and display results of the data import and model simulation runs. It provides an interface to the controller package to manage data and start running analysis.
 
 ## Controller
 The Controller manages project specific state data, calls upon the input handler to complete input tasks, initiates model operations and receives information and event calls from the user interface. 
